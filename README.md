@@ -1,5 +1,5 @@
 # Playlists for
-LGChannels &amp; VAV ohne Tokens
+LGChannels &amp; VAV without tokens
 
 - lg_channels is ready to use
 - all other VAV playlists without token
