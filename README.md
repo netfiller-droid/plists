@@ -1,4 +1,4 @@
-# Playlists for
+# Playlists for germany
 LGChannels &amp; VAV without tokens
 
 - lg_channels is ready to use
