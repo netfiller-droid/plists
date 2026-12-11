@@ -37,6 +37,55 @@ jobs:
           echo "Entferne veraltete M3U-Dateien..."
           printf "^%s$\n" "${valid_files[@]}" > /tmp/valid_patterns.txt
           git ls-files '*.m3u' | grep -v -F -f /tmp/valid_patterns.txt | xargs -r git rm -f || true
+name: Sync M3U files
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '5 6 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: M3U-Dateien intelligent synchronisieren
+        env:
+          SOURCES_JSON: ${{ secrets.M3U_SOURCES }}
+        run: |
+          set -uo pipefail
+
+          if [ -z "${SOURCES_JSON:-}" ]; then
+            echo "::error::Secret M3U_SOURCES ist nicht gesetzt."
+            exit 1
+          fi
+
+          # 1. JSON VOR ALLEN AKTIONEN PRÜFEN (Sicherheitsnetz)
+          if ! echo "$SOURCES_JSON" | jq empty 2>/dev/null; then
+            echo "::error::Das Secret M3U_SOURCES enthält kein valides JSON. (Prüfe auf überflüssige Kommas oder fehlende Anführungszeichen!)"
+            exit 1
+          fi
+
+          valid_filenames=$(echo "$SOURCES_JSON" | jq -r '.[].name')
+
+          if [ -z "$valid_filenames" ]; then
+            echo "::error::Keine Dateinamen in M3U_SOURCES gefunden."
+            exit 1
+          fi
+
+          # 2. Aufräumen: Lösche veraltete Dateien (Sichere Variante)
+          echo "Entferne veraltete M3U-Dateien..."
+          while IFS= read -r file; do
+            if ! grep -qxF "$file" <<< "$valid_filenames"; then
+              echo "Entferne: $file"
+              git rm -f "$file"
+            fi
+          done < <(git ls-files '*.m3u')
 
           # 3. Download-Schleife
           while IFS='|' read -r name url; do
@@ -44,25 +93,48 @@ jobs:
             
             echo "Lade $name ..."
             
-            # Download in temporäre Datei
             if ! curl -fsSL --retry 3 --retry-delay 5 -o "$tmp_file" "$url"; then
               echo "::warning::Fehler beim Laden von $name ($url). Behalte alte Datei im Repo."
               rm -f "$tmp_file"
               continue
             fi
             
-            # Prüfen, ob Datei leer ist
             if [ ! -s "$tmp_file" ]; then
               echo "::warning::Die heruntergeladene Datei $name ist leer. Behalte alte Datei."
               rm -f "$tmp_file"
               continue
             fi
             
-            # Prüfen, ob es Änderungen im Vergleich zur Repo-Datei gibt
             if [ -f "$name" ] && cmp -s "$tmp_file" "$name"; then
               echo "Keine Änderungen bei $name."
               rm -f "$tmp_file"
               continue
+            fi
+            
+            mv "$tmp_file" "$name"
+            echo "Datei $name erfolgreich aktualisiert."
+            
+          done < <(echo "$SOURCES_JSON" | jq -r '.[] | "\(.name)|\(.url)"')
+
+          echo "--- Ergebnis ---"
+          ls -la *.m3u || true
+
+      - name: Commit & Push (nur bei Änderungen)
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          
+          git add -A
+          
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen – nichts zu committen."
+            exit 0
+          fi
+          
+          git commit -m "chore: sync M3U files ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+          git push
+ntinue
             fi
             
             # Wenn alles ok ist, temporäre Datei zur echten Datei machen
