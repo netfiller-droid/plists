@@ -1,4 +1,4 @@
-# Playlists for germany
+# playlists for germany
 Fastchannels &amp; VAV without tokens
 
 - fastchannels are ready to use
