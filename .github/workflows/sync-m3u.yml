@@ -15,7 +15,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: M3U-Dateien herunterladen
+      - name: Alte Dateien aufräumen & neue herunterladen
         env:
           SOURCE_BASE: ${{ secrets.SOURCE_BASE }}
         run: |
@@ -24,17 +24,37 @@ jobs:
             echo "::error::Secret SOURCE_BASE ist nicht gesetzt."
             exit 1
           fi
+
+          # 1. Aufräumen: Alle .m3u-Dateien entfernen, AUSSER lg_channels.m3u
+          echo "Entferne veraltete M3U-Dateien..."
+          git ls-files '*.m3u' | grep -v '^lg_channels.m3u$' | xargs -r git rm -f
+
+          # 2. Die neue Liste herunterladen
           for f in \
             lg_channels.m3u \
-            vavoo_to_germany.m3u \
-            huhu_to_germany.m3u \
-            oha_to_germany.m3u \
-            kool_to_germany.m3u \
-            geil_to_germany.m3u
+            geil_to_v2_germany.m3u \
+            geil_app_v2_germany.m3u \
+            geil_win_v2_germany.m3u \
+            huhu_to_v2_germany.m3u \
+            huhu_to_mediaurl_germany.m3u \
+            oha_to_v2_germany.m3u \
+            oha_to_mediaurl_germany.m3u \
+            kool_to_v2_germany.m3u \
+            kool_to_mediahubmx_germany.m3u \
+            kool_ws_v2_germany.m3u \
+            kool_ws_mediahubmx_germany.m3u \
+            vavoo_to_v2_germany.m3u \
+            vavoo_to_mediahubmx_germany.m3u \
+            vavoo_net_v2_germany.m3u \
+            vavoo_net_mediahubmx_germany.m3u \
+            voltop_net_v2_germany.m3u \
+            voltop_net_mediahubmx_germany.m3u
           do
             echo "Lade $f ..."
             curl -fsSL --retry 3 --retry-delay 5 -o "$f" "$SOURCE_BASE/$f"
           done
+          
+          echo "--- Ergebnis ---"
           ls -la *.m3u
 
       - name: Commit & Push (nur bei Änderungen)
@@ -42,10 +62,13 @@ jobs:
           set -euo pipefail
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          
           git add *.m3u
+          
           if git diff --cached --quiet; then
             echo "Keine Änderungen – nichts zu committen."
             exit 0
           fi
+          
           git commit -m "chore: sync M3U files ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
           git push
