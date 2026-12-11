@@ -28,7 +28,7 @@ jobs:
 
           # 1. JSON VOR ALLEN AKTIONEN PRÜFEN (Sicherheitsnetz)
           if ! echo "$SOURCES_JSON" | jq empty 2>/dev/null; then
-            echo "::error::Das Secret M3U_SOURCES enthält kein valides JSON. (Prüfe auf überflüssige Kommas oder fehlende Anführungszeichen!)"
+            echo "::error::Das Secret M3U_SOURCES enthält kein valides JSON. Prüfe auf überflüssige Kommas!"
             exit 1
           fi
 
