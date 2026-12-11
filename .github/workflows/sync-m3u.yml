@@ -15,45 +15,62 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Alte Dateien aufräumen & neue herunterladen
+      - name: M3U-Dateien intelligent synchronisieren
         env:
-          SOURCE_BASE: ${{ secrets.SOURCE_BASE }}
+          SOURCES_JSON: ${{ secrets.M3U_SOURCES }}
         run: |
-          set -euo pipefail
-          if [ -z "${SOURCE_BASE:-}" ]; then
-            echo "::error::Secret SOURCE_BASE ist nicht gesetzt."
+          # Kein "set -e" hier, da wir curl-Fehler abfangen wollen
+          set -uo pipefail
+
+          if [ -z "${SOURCES_JSON:-}" ]; then
+            echo "::error::Secret M3U_SOURCES ist nicht gesetzt."
             exit 1
           fi
 
-          # 1. Aufräumen: Alle .m3u-Dateien entfernen, AUSSER lg_channels.m3u
-          echo "Entferne veraltete M3U-Dateien..."
-          git ls-files '*.m3u' | grep -v '^lg_channels.m3u$' | xargs -r git rm -f
+          # 1. Liste der gültigen Dateinamen aus dem JSON extrahieren
+          valid_files=()
+          while IFS='|' read -r name url; do
+            valid_files+=("$name")
+          done < <(echo "$SOURCES_JSON" | jq -r '.[] | "\(.name)|\(.url)"')
 
-          # 2. Die neue Liste herunterladen
-          for f in \
-            lg_channels.m3u \
-            geil_to_v2_germany.m3u \
-            geil_app_v2_germany.m3u \
-            geil_win_v2_germany.m3u \
-            huhu_to_v2_germany.m3u \
-            huhu_to_mediaurl_germany.m3u \
-            oha_to_v2_germany.m3u \
-            oha_to_mediaurl_germany.m3u \
-            kool_to_v2_germany.m3u \
-            kool_to_mediahubmx_germany.m3u \
-            kool_ws_v2_germany.m3u \
-            kool_ws_mediahubmx_germany.m3u \
-            vavoo_to_v2_germany.m3u \
-            vavoo_to_mediahubmx_germany.m3u \
-            vavoo_net_v2_germany.m3u \
-            vavoo_net_mediahubmx_germany.m3u \
-            voltop_net_v2_germany.m3u \
-            voltop_net_mediahubmx_germany.m3u
-          do
-            echo "Lade $f ..."
-            curl -fsSL --retry 3 --retry-delay 5 -o "$f" "$SOURCE_BASE/$f"
-          done
-          
+          # 2. Aufräumen: Lösche alle .m3u Dateien, die nicht in der JSON-Liste stehen
+          echo "Entferne veraltete M3U-Dateien..."
+          printf "^%s$\n" "${valid_files[@]}" > /tmp/valid_patterns.txt
+          git ls-files '*.m3u' | grep -v -F -f /tmp/valid_patterns.txt | xargs -r git rm -f || true
+
+          # 3. Download-Schleife
+          while IFS='|' read -r name url; do
+            tmp_file="${name}.tmp"
+            
+            echo "Lade $name ..."
+            
+            # Download in temporäre Datei
+            if ! curl -fsSL --retry 3 --retry-delay 5 -o "$tmp_file" "$url"; then
+              echo "::warning::Fehler beim Laden von $name ($url). Behalte alte Datei im Repo."
+              rm -f "$tmp_file"
+              continue
+            fi
+            
+            # Prüfen, ob Datei leer ist
+            if [ ! -s "$tmp_file" ]; then
+              echo "::warning::Die heruntergeladene Datei $name ist leer. Behalte alte Datei."
+              rm -f "$tmp_file"
+              continue
+            fi
+            
+            # Prüfen, ob es Änderungen im Vergleich zur Repo-Datei gibt
+            if [ -f "$name" ] && cmp -s "$tmp_file" "$name"; then
+              echo "Keine Änderungen bei $name."
+              rm -f "$tmp_file"
+              continue
+            fi
+            
+            # Wenn alles ok ist, temporäre Datei zur echten Datei machen
+            mv "$tmp_file" "$name"
+            echo "Datei $name erfolgreich aktualisiert."
+            
+          done < <(echo "$SOURCES_JSON" | jq -r '.[] | "\(.name)|\(.url)"')
+
           echo "--- Ergebnis ---"
           ls -la *.m3u
 
