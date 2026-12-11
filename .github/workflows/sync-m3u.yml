@@ -19,45 +19,6 @@ jobs:
         env:
           SOURCES_JSON: ${{ secrets.M3U_SOURCES }}
         run: |
-          # Kein "set -e" hier, da wir curl-Fehler abfangen wollen
-          set -uo pipefail
-
-          if [ -z "${SOURCES_JSON:-}" ]; then
-            echo "::error::Secret M3U_SOURCES ist nicht gesetzt."
-            exit 1
-          fi
-
-          # 1. Liste der gültigen Dateinamen aus dem JSON extrahieren
-          valid_files=()
-          while IFS='|' read -r name url; do
-            valid_files+=("$name")
-          done < <(echo "$SOURCES_JSON" | jq -r '.[] | "\(.name)|\(.url)"')
-
-          # 2. Aufräumen: Lösche alle .m3u Dateien, die nicht in der JSON-Liste stehen
-          echo "Entferne veraltete M3U-Dateien..."
-          printf "^%s$\n" "${valid_files[@]}" > /tmp/valid_patterns.txt
-          git ls-files '*.m3u' | grep -v -F -f /tmp/valid_patterns.txt | xargs -r git rm -f || true
-name: Sync M3U files
-
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: '5 6 * * *'
-
-permissions:
-  contents: write
-
-jobs:
-  sync:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: M3U-Dateien intelligent synchronisieren
-        env:
-          SOURCES_JSON: ${{ secrets.M3U_SOURCES }}
-        run: |
           set -uo pipefail
 
           if [ -z "${SOURCES_JSON:-}" ]; then
@@ -126,33 +87,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           
           git add -A
-          
-          if git diff --cached --quiet; then
-            echo "Keine Änderungen – nichts zu committen."
-            exit 0
-          fi
-          
-          git commit -m "chore: sync M3U files ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
-          git push
-ntinue
-            fi
-            
-            # Wenn alles ok ist, temporäre Datei zur echten Datei machen
-            mv "$tmp_file" "$name"
-            echo "Datei $name erfolgreich aktualisiert."
-            
-          done < <(echo "$SOURCES_JSON" | jq -r '.[] | "\(.name)|\(.url)"')
-
-          echo "--- Ergebnis ---"
-          ls -la *.m3u
-
-      - name: Commit & Push (nur bei Änderungen)
-        run: |
-          set -euo pipefail
-          git config user.name  "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          
-          git add *.m3u
           
           if git diff --cached --quiet; then
             echo "Keine Änderungen – nichts zu committen."
