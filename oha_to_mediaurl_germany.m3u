@@ -1,135 +1,21 @@
-#EXTM3U x-domain="oha.to" x-api="mediaurl" x-country="Germany" x-channels="1975"
+#EXTM3U x-domain="oha.to" x-api="mediaurl" x-country="Germany" x-channels="1819"
 # Domain: oha.to
 # API: mediaurl
 # Country: Germany
-# Channels: 1975
-# Generated: 2026-12-11T16:47:09 by vavoo_m3u_multi.py
-#EXTINF:-1 tvg-id="" tvg-name="SKY ACTION HD |D" tvg-logo="" group-title="Germany",SKY ACTION HD |D
-https://oha.to/oha-iptv/play/24734341306b29add8ee8c
-#EXTINF:-1 tvg-id="" tvg-name="13TH STREET |E" tvg-logo="https://logo.huhu.to/logo?c=247062665.png" group-title="Germany",13TH STREET |E
-https://oha.to/oha-iptv/play/247062665c8ee4496f940
-#EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 JASON STATHAM |D" tvg-logo="" group-title="Germany",FILM 24/7 JASON STATHAM |D
-https://oha.to/oha-iptv/play/3948538405cfab1b0e5ced
+# Channels: 1819
+# Generated: 2026-12-12T04:16:46 by vavoo_m3u_multi.py
 #EXTINF:-1 tvg-id="" tvg-name="[[[ TELEKOM SPORT ]]] |D" tvg-logo="" group-title="Germany",[[[ TELEKOM SPORT ]]] |D
 https://oha.to/oha-iptv/play/2183387386f97d667078
-#EXTINF:-1 tvg-id="" tvg-name="✦ ✦ NETFLIX STORE ✦ ✦ |D" tvg-logo="" group-title="Germany",✦ ✦ NETFLIX STORE ✦ ✦ |D
-https://oha.to/oha-iptv/play/69027818309cd8548d231
 #EXTINF:-1 tvg-id="" tvg-name="1-2-3.TV |E" tvg-logo="https://logo.huhu.to/logo?c=4102427354.png" group-title="Germany",1-2-3.TV |E
 https://oha.to/oha-iptv/play/4102427354a67b8df9007a
 #EXTINF:-1 tvg-id="" tvg-name="1.2.3 TV |H" tvg-logo="" group-title="Germany",1.2.3 TV |H
 https://oha.to/oha-iptv/play/512584553b29645919e5
+#EXTINF:-1 tvg-id="" tvg-name="13TH STREET |E" tvg-logo="https://logo.huhu.to/logo?c=247062665.png" group-title="Germany",13TH STREET |E
+https://oha.to/oha-iptv/play/247062665c8ee4496f940
 #EXTINF:-1 tvg-id="" tvg-name="13TH STREET |H" tvg-logo="" group-title="Germany",13TH STREET |H
 https://oha.to/oha-iptv/play/3160812963bdb334a6ed33
 #EXTINF:-1 tvg-id="" tvg-name="13TH STREET HD (BACKUP) |D" tvg-logo="" group-title="Germany",13TH STREET HD (BACKUP) |D
 https://oha.to/oha-iptv/play/1710475635dbdccfe095e4
-#EXTINF:-1 tvg-id="" tvg-name="ALLGAU TV |E" tvg-logo="https://logo.huhu.to/logo?c=2274686292.png" group-title="Germany",ALLGAU TV |E
-https://oha.to/oha-iptv/play/2274686292c20e80d06a44
-#EXTINF:-1 tvg-id="" tvg-name="ARD DAS ERSTE |H" tvg-logo="" group-title="Germany",ARD DAS ERSTE |H
-https://oha.to/oha-iptv/play/550012320efd6a0db3674
-#EXTINF:-1 tvg-id="" tvg-name="ARTE FHD |D" tvg-logo="" group-title="Germany",ARTE FHD |D
-https://oha.to/oha-iptv/play/7119163150af3c47b7e7a
-#EXTINF:-1 tvg-id="" tvg-name="AUTO MOTOR SPORT |E" tvg-logo="https://logo.huhu.to/logo?c=1834925213.png" group-title="Germany",AUTO MOTOR SPORT |E
-https://oha.to/oha-iptv/play/1834925213384bc47b2d8e
-#EXTINF:-1 tvg-id="" tvg-name="AXN BLACK |E" tvg-logo="https://logo.huhu.to/logo?c=315012507.png" group-title="Germany",AXN BLACK |E
-https://oha.to/oha-iptv/play/3150125073219c2a19e98
-#EXTINF:-1 tvg-id="" tvg-name="AXN HD |D" tvg-logo="" group-title="Germany",AXN HD |D
-https://oha.to/oha-iptv/play/33911158653e93e0edf57a
-#EXTINF:-1 tvg-id="" tvg-name="BLUETV 4K HORROR |D" tvg-logo="" group-title="Germany",BLUETV 4K HORROR |D
-https://oha.to/oha-iptv/play/37196879257c36a9aa3476
-#EXTINF:-1 tvg-id="" tvg-name="BLUETV FAMILIE 1 ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV FAMILIE 1 ʜᴅ |D
-https://oha.to/oha-iptv/play/13358372865eea8f41d49c
-#EXTINF:-1 tvg-id="" tvg-name="BLUETV FAMILIE 2 ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV FAMILIE 2 ʜᴅ |D
-https://oha.to/oha-iptv/play/35985255431338363b0c7a
-#EXTINF:-1 tvg-id="" tvg-name="BLUETV FANTASY ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV FANTASY ʜᴅ |D
-https://oha.to/oha-iptv/play/3612841292ca92d2edbc8c
-#EXTINF:-1 tvg-id="" tvg-name="BLUETV KRIEGSFILM ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV KRIEGSFILM ʜᴅ |D
-https://oha.to/oha-iptv/play/116223296907069eba8ff3
-#EXTINF:-1 tvg-id="" tvg-name="CURIOSITY CHANNEL |E" tvg-logo="https://logo.huhu.to/logo?c=2946869110.png" group-title="Germany",CURIOSITY CHANNEL |E
-https://oha.to/oha-iptv/play/29468691100c9594dc5971
-#EXTINF:-1 tvg-id="" tvg-name="DAZN 1 (MATCH TIME) HD |D" tvg-logo="" group-title="Germany",DAZN 1 (MATCH TIME) HD |D
-https://oha.to/oha-iptv/play/3579549301bfc0dab2783b
-#EXTINF:-1 tvg-id="" tvg-name="DER KLEINE PRINZ |D" tvg-logo="" group-title="Germany",DER KLEINE PRINZ |D
-https://oha.to/oha-iptv/play/337502547812e46468198f
-#EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 FINAL DESTINATION |D" tvg-logo="" group-title="Germany",FILM 24/7 FINAL DESTINATION |D
-https://oha.to/oha-iptv/play/646114151fbbb3a99bbbd
-#EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 NETFLIX ACTION |D" tvg-logo="" group-title="Germany",FILM 24/7 NETFLIX ACTION |D
-https://oha.to/oha-iptv/play/24304315344959a8d77c57
-#EXTINF:-1 tvg-id="" tvg-name="GERMANY BOX LIBIES |E" tvg-logo="" group-title="Germany",GERMANY BOX LIBIES |E
-https://oha.to/oha-iptv/play/29653030538f50f2b5a581
-#EXTINF:-1 tvg-id="" tvg-name="KINDER SENDER |D" tvg-logo="" group-title="Germany",KINDER SENDER |D
-https://oha.to/oha-iptv/play/1057265460546dbed08691
-#EXTINF:-1 tvg-id="" tvg-name="MYTEAMTV 18 |E" tvg-logo="" group-title="Germany",MYTEAMTV 18 |E
-https://oha.to/oha-iptv/play/3034416925a86fa2980c5b
-#EXTINF:-1 tvg-id="" tvg-name="NITRO HD |D" tvg-logo="" group-title="Germany",NITRO HD |D
-https://oha.to/oha-iptv/play/4230071189d9c364b8611e
-#EXTINF:-1 tvg-id="" tvg-name="NTV |D" tvg-logo="" group-title="Germany",NTV |D
-https://oha.to/oha-iptv/play/3784998028ac3492e1b4c2
-#EXTINF:-1 tvg-id="" tvg-name="PRO 7 |H" tvg-logo="" group-title="Germany",PRO 7 |H
-https://oha.to/oha-iptv/play/31099052894d1b1422ed69
-#EXTINF:-1 tvg-id="" tvg-name="QVC LIVE HD |D" tvg-logo="" group-title="Germany",QVC LIVE HD |D
-https://oha.to/oha-iptv/play/1663642536c82f9affb49e
-#EXTINF:-1 tvg-id="" tvg-name="QVC ZWEI |H" tvg-logo="" group-title="Germany",QVC ZWEI |H
-https://oha.to/oha-iptv/play/19234351419f9c1d8454ec
-#EXTINF:-1 tvg-id="" tvg-name="RTL 2 HD |D" tvg-logo="" group-title="Germany",RTL 2 HD |D
-https://oha.to/oha-iptv/play/12944845223bf68bc37f5c
-#EXTINF:-1 tvg-id="" tvg-name="RTL 2 HD+ (BACKUP) |D" tvg-logo="" group-title="Germany",RTL 2 HD+ (BACKUP) |D
-https://oha.to/oha-iptv/play/21660148183b9607a6e002
-#EXTINF:-1 tvg-id="" tvg-name="RTL 2 HD+ |D" tvg-logo="" group-title="Germany",RTL 2 HD+ |D
-https://oha.to/oha-iptv/play/1758367531e11a109c088a
-#EXTINF:-1 tvg-id="" tvg-name="RTL 2 RAW |D" tvg-logo="" group-title="Germany",RTL 2 RAW |D
-https://oha.to/oha-iptv/play/3348091094cffa114cfe19
-#EXTINF:-1 tvg-id="" tvg-name="RTL AUSTRIA |D" tvg-logo="" group-title="Germany",RTL AUSTRIA |D
-https://oha.to/oha-iptv/play/3229717765952efbe012b9
-#EXTINF:-1 tvg-id="" tvg-name="RTL COMEDY |E" tvg-logo="" group-title="Germany",RTL COMEDY |E
-https://oha.to/oha-iptv/play/165879261365822dd18630
-#EXTINF:-1 tvg-id="" tvg-name="RTL HD |D" tvg-logo="" group-title="Germany",RTL HD |D
-https://oha.to/oha-iptv/play/272895919520a1e29576cf
-#EXTINF:-1 tvg-id="" tvg-name="RTL LIVING HD |D" tvg-logo="" group-title="Germany",RTL LIVING HD |D
-https://oha.to/oha-iptv/play/4137685383816118c7c005
-#EXTINF:-1 tvg-id="" tvg-name="SILVERLINE |D" tvg-logo="" group-title="Germany",SILVERLINE |D
-https://oha.to/oha-iptv/play/909749081352862854570
-#EXTINF:-1 tvg-id="" tvg-name="VOX |D" tvg-logo="" group-title="Germany",VOX |D
-https://oha.to/oha-iptv/play/1670046236764c1ada9eca
-#EXTINF:-1 tvg-id="" tvg-name="VOX HD |D" tvg-logo="" group-title="Germany",VOX HD |D
-https://oha.to/oha-iptv/play/209976521200ac6aba7ff3
-#EXTINF:-1 tvg-id="" tvg-name="ZDF |E" tvg-logo="https://logo.huhu.to/logo?c=3630825751.png" group-title="Germany",ZDF |E
-https://oha.to/oha-iptv/play/36308257519490236eb6b4
-#EXTINF:-1 tvg-id="" tvg-name="ZDF |H" tvg-logo="" group-title="Germany",ZDF |H
-https://oha.to/oha-iptv/play/2773645708667fa9a95f8c
-#EXTINF:-1 tvg-id="" tvg-name="ZDF FHD |D" tvg-logo="" group-title="Germany",ZDF FHD |D
-https://oha.to/oha-iptv/play/2521267440c08bc725612a
-#EXTINF:-1 tvg-id="" tvg-name="ZDF HD (BACKUP) |D" tvg-logo="" group-title="Germany",ZDF HD (BACKUP) |D
-https://oha.to/oha-iptv/play/283350962575d60ce916f3
-#EXTINF:-1 tvg-id="" tvg-name="ZDF HD |D" tvg-logo="" group-title="Germany",ZDF HD |D
-https://oha.to/oha-iptv/play/235716674205c4f8770ab0
-#EXTINF:-1 tvg-id="" tvg-name="ZDF HD+ |D" tvg-logo="" group-title="Germany",ZDF HD+ |D
-https://oha.to/oha-iptv/play/2866292554d5d2d119d05c
-#EXTINF:-1 tvg-id="" tvg-name="ZDF INFO |E" tvg-logo="https://logo.huhu.to/logo?c=502933258.png" group-title="Germany",ZDF INFO |E
-https://oha.to/oha-iptv/play/50293325865ec8e7ec597
-#EXTINF:-1 tvg-id="" tvg-name="ZDF INFO |H" tvg-logo="" group-title="Germany",ZDF INFO |H
-https://oha.to/oha-iptv/play/43844815883862c9f2627
-#EXTINF:-1 tvg-id="" tvg-name="ZDF INFO HD (BACKUP) |D" tvg-logo="" group-title="Germany",ZDF INFO HD (BACKUP) |D
-https://oha.to/oha-iptv/play/20555805014fc88b6fbf4
-#EXTINF:-1 tvg-id="" tvg-name="BLUETV 4K BOLLYWOOD |D" tvg-logo="" group-title="Germany",BLUETV 4K BOLLYWOOD |D
-https://oha.to/oha-iptv/play/3384694759f439fcc9bffd
-#EXTINF:-1 tvg-id="" tvg-name="BLUETV LIEBESFILM 1 ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV LIEBESFILM 1 ʜᴅ |D
-https://oha.to/oha-iptv/play/1040893885e70ade374d16
-#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX BOLLYWOOD |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX BOLLYWOOD |E
-https://oha.to/oha-iptv/play/132631908065adab1619e3
-#EXTINF:-1 tvg-id="" tvg-name="FILMAX KIDS 2 |D" tvg-logo="" group-title="Germany",FILMAX KIDS 2 |D
-https://oha.to/oha-iptv/play/5554578285a0f1e05a2b7
-#EXTINF:-1 tvg-id="" tvg-name="FILSTALWELLE TV |E" tvg-logo="" group-title="Germany",FILSTALWELLE TV |E
-https://oha.to/oha-iptv/play/80782541198717bc81048
-#EXTINF:-1 tvg-id="" tvg-name="FIX & FOXI |E" tvg-logo="https://logo.huhu.to/logo?c=3087933134.png" group-title="Germany",FIX & FOXI |E
-https://oha.to/oha-iptv/play/30879331347bee0170a4a1
-#EXTINF:-1 tvg-id="" tvg-name="GERMANY BESONDERE 1 |E" tvg-logo="" group-title="Germany",GERMANY BESONDERE 1 |E
-https://oha.to/oha-iptv/play/28151133139a5cef6b6493
-#EXTINF:-1 tvg-id="" tvg-name="SKY BOX BOLLYWOOD |E" tvg-logo="" group-title="Germany",SKY BOX BOLLYWOOD |E
-https://oha.to/oha-iptv/play/634011442cf8d5f5570eb
-#EXTINF:-1 tvg-id="" tvg-name="SKY BOX BOLLYWOOD HD |D" tvg-logo="" group-title="Germany",SKY BOX BOLLYWOOD HD |D
-https://oha.to/oha-iptv/play/33622637227d1112da57c8
-#EXTINF:-1 tvg-id="" tvg-name="13TH STREET HD |D" tvg-logo="" group-title="Germany",13TH STREET HD |D
-https://oha.to/oha-iptv/play/38547383037656122d909d
 #EXTINF:-1 tvg-id="" tvg-name="13TH STREET HD+ |D" tvg-logo="" group-title="Germany",13TH STREET HD+ |D
 https://oha.to/oha-iptv/play/193617938338b6461b24db
 #EXTINF:-1 tvg-id="" tvg-name="13TH STREET RAW |D" tvg-logo="" group-title="Germany",13TH STREET RAW |D
@@ -146,10 +32,10 @@ https://oha.to/oha-iptv/play/1902600011720cadfebb0c
 https://oha.to/oha-iptv/play/3702637984d0af60d2367d
 #EXTINF:-1 tvg-id="" tvg-name="6EREN |D" tvg-logo="" group-title="Germany",6EREN |D
 https://oha.to/oha-iptv/play/27469220577196fcfd0f30
-#EXTINF:-1 tvg-id="" tvg-name="A&E HD |D" tvg-logo="" group-title="Germany",A&E HD |D
-https://oha.to/oha-iptv/play/2938852936f36c7dfa4a8a
 #EXTINF:-1 tvg-id="" tvg-name="ALLGAU |H" tvg-logo="" group-title="Germany",ALLGAU |H
 https://oha.to/oha-iptv/play/218702787791ce5d545b5c
+#EXTINF:-1 tvg-id="" tvg-name="ALLGAU TV |E" tvg-logo="https://logo.huhu.to/logo?c=2274686292.png" group-title="Germany",ALLGAU TV |E
+https://oha.to/oha-iptv/play/2274686292c20e80d06a44
 #EXTINF:-1 tvg-id="" tvg-name="ALTENBURG TV |E" tvg-logo="" group-title="Germany",ALTENBURG TV |E
 https://oha.to/oha-iptv/play/2096245163365635597eaf
 #EXTINF:-1 tvg-id="" tvg-name="AMASIA |E" tvg-logo="" group-title="Germany",AMASIA |E
@@ -190,12 +76,16 @@ https://oha.to/oha-iptv/play/233034297685b93385b1b5
 https://oha.to/oha-iptv/play/3255649955e33c886da914
 #EXTINF:-1 tvg-id="" tvg-name="ARD ALPHA |H" tvg-logo="" group-title="Germany",ARD ALPHA |H
 https://oha.to/oha-iptv/play/32218198390c66a7ea4e10
+#EXTINF:-1 tvg-id="" tvg-name="ARD DAS ERSTE |H" tvg-logo="" group-title="Germany",ARD DAS ERSTE |H
+https://oha.to/oha-iptv/play/550012320efd6a0db3674
 #EXTINF:-1 tvg-id="" tvg-name="ARTE |D" tvg-logo="" group-title="Germany",ARTE |D
 https://oha.to/oha-iptv/play/22637087991ba52f7d6bec
 #EXTINF:-1 tvg-id="" tvg-name="ARTE |E" tvg-logo="https://logo.huhu.to/logo?c=939454216.png" group-title="Germany",ARTE |E
 https://oha.to/oha-iptv/play/939454216620bde1e152a
 #EXTINF:-1 tvg-id="" tvg-name="ARTE |H" tvg-logo="" group-title="Germany",ARTE |H
 https://oha.to/oha-iptv/play/121685780294821d882d5e
+#EXTINF:-1 tvg-id="" tvg-name="ARTE FHD |D" tvg-logo="" group-title="Germany",ARTE FHD |D
+https://oha.to/oha-iptv/play/7119163150af3c47b7e7a
 #EXTINF:-1 tvg-id="" tvg-name="ARTE HD (BACKUP) |D" tvg-logo="" group-title="Germany",ARTE HD (BACKUP) |D
 https://oha.to/oha-iptv/play/3464278105f7a6915a2472
 #EXTINF:-1 tvg-id="" tvg-name="ARTE HD |D" tvg-logo="" group-title="Germany",ARTE HD |D
@@ -212,6 +102,8 @@ https://oha.to/oha-iptv/play/3199740391b78bf567474b
 https://oha.to/oha-iptv/play/5640369230c62380167e0
 #EXTINF:-1 tvg-id="" tvg-name="AUTO MOTO SPORT HD |D" tvg-logo="" group-title="Germany",AUTO MOTO SPORT HD |D
 https://oha.to/oha-iptv/play/777757543a5494156e30f
+#EXTINF:-1 tvg-id="" tvg-name="AUTO MOTOR SPORT |E" tvg-logo="https://logo.huhu.to/logo?c=1834925213.png" group-title="Germany",AUTO MOTOR SPORT |E
+https://oha.to/oha-iptv/play/1834925213384bc47b2d8e
 #EXTINF:-1 tvg-id="" tvg-name="AUTO MOTOR SPORT |H" tvg-logo="" group-title="Germany",AUTO MOTOR SPORT |H
 https://oha.to/oha-iptv/play/23699274574234ed91a56a
 #EXTINF:-1 tvg-id="" tvg-name="AUTO MOTOR SPORT HD (BACKUP) |D" tvg-logo="" group-title="Germany",AUTO MOTOR SPORT HD (BACKUP) |D
@@ -220,8 +112,12 @@ https://oha.to/oha-iptv/play/4381292275d66215eb9da
 https://oha.to/oha-iptv/play/2076609123887849570721
 #EXTINF:-1 tvg-id="" tvg-name="AXN |H" tvg-logo="" group-title="Germany",AXN |H
 https://oha.to/oha-iptv/play/2230270105a5c81779cebd
+#EXTINF:-1 tvg-id="" tvg-name="AXN BLACK |E" tvg-logo="https://logo.huhu.to/logo?c=315012507.png" group-title="Germany",AXN BLACK |E
+https://oha.to/oha-iptv/play/3150125073219c2a19e98
 #EXTINF:-1 tvg-id="" tvg-name="AXN HD (BACKUP) |D" tvg-logo="" group-title="Germany",AXN HD (BACKUP) |D
 https://oha.to/oha-iptv/play/3306956371a60e4cb8b5b6
+#EXTINF:-1 tvg-id="" tvg-name="AXN HD |D" tvg-logo="" group-title="Germany",AXN HD |D
+https://oha.to/oha-iptv/play/33911158653e93e0edf57a
 #EXTINF:-1 tvg-id="" tvg-name="AXN WHITE |E" tvg-logo="https://logo.huhu.to/logo?c=3805773434.png" group-title="Germany",AXN WHITE |E
 https://oha.to/oha-iptv/play/3805773434f0d4181fd3ea
 #EXTINF:-1 tvg-id="" tvg-name="BABY TV |E" tvg-logo="https://logo.huhu.to/logo?c=3056472300.png" group-title="Germany",BABY TV |E
@@ -230,8 +126,8 @@ https://oha.to/oha-iptv/play/30564723003bf567acccee
 https://oha.to/oha-iptv/play/224987862224d50268b1a7
 #EXTINF:-1 tvg-id="" tvg-name="BADEN TV |H" tvg-logo="" group-title="Germany",BADEN TV |H
 https://oha.to/oha-iptv/play/21770064108dcc4f3b8daf
-#EXTINF:-1 tvg-id="" tvg-name="BAUER SUCHT FRAU |E" tvg-logo="" group-title="Germany",BAUER SUCHT FRAU |E
-https://oha.to/oha-iptv/play/39198997251fb0b6c53b89
+#EXTINF:-1 tvg-id="" tvg-name="BALLERMANN TV |E" tvg-logo="" group-title="Germany",BALLERMANN TV |E
+https://oha.to/oha-iptv/play/33754919068b9892417780
 #EXTINF:-1 tvg-id="" tvg-name="BAYWATCH |E" tvg-logo="" group-title="Germany",BAYWATCH |E
 https://oha.to/oha-iptv/play/3598250405487bb1e28dea
 #EXTINF:-1 tvg-id="" tvg-name="BBC TOP GEAR GERMANY |E" tvg-logo="https://logo.huhu.to/logo?c=492394132.png" group-title="Germany",BBC TOP GEAR GERMANY |E
@@ -248,8 +144,6 @@ https://oha.to/oha-iptv/play/258838666964f975fef99b
 https://oha.to/oha-iptv/play/3220962426290d3b2ef558
 #EXTINF:-1 tvg-id="" tvg-name="BIBEL TV MUSIK |H" tvg-logo="" group-title="Germany",BIBEL TV MUSIK |H
 https://oha.to/oha-iptv/play/199338856009c24bd82f05
-#EXTINF:-1 tvg-id="" tvg-name="BIBEL TV WEB |E" tvg-logo="https://logo.huhu.to/logo?c=7043111.png" group-title="Germany",BIBEL TV WEB |E
-https://oha.to/oha-iptv/play/7043111ec9f3354e539
 #EXTINF:-1 tvg-id="" tvg-name="BIBELTV HD |D" tvg-logo="" group-title="Germany",BIBELTV HD |D
 https://oha.to/oha-iptv/play/22273545436f01ce915594
 #EXTINF:-1 tvg-id="" tvg-name="BILD TV |E" tvg-logo="https://logo.huhu.to/logo?c=2324017008.png" group-title="Germany",BILD TV |E
@@ -282,8 +176,6 @@ https://oha.to/oha-iptv/play/241744633204bd03f1bae0
 https://oha.to/oha-iptv/play/3600490865a44314072934
 #EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT 3 UHD HDR |D" tvg-logo="" group-title="Germany",BLUE SPORT 3 UHD HDR |D
 https://oha.to/oha-iptv/play/1300337721e11452c791b4
-#EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT 4 FHD |D" tvg-logo="" group-title="Germany",BLUE SPORT 4 FHD |D
-https://oha.to/oha-iptv/play/3002748088711b2d12acc6
 #EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT 4 UHD HDR |D" tvg-logo="" group-title="Germany",BLUE SPORT 4 UHD HDR |D
 https://oha.to/oha-iptv/play/821203553fb5fa7e8605b
 #EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT 5 FHD |D" tvg-logo="" group-title="Germany",BLUE SPORT 5 FHD |D
@@ -314,8 +206,10 @@ https://oha.to/oha-iptv/play/3452382339f9b6df64c7e9
 https://oha.to/oha-iptv/play/23931933216ac1819ac2
 #EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT DIRECT 16 HD |D" tvg-logo="" group-title="Germany",BLUE SPORT DIRECT 16 HD |D
 https://oha.to/oha-iptv/play/2413964286df0b31e568bf
-#EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT DIRECT 17 HD |D" tvg-logo="" group-title="Germany",BLUE SPORT DIRECT 17 HD |D
-https://oha.to/oha-iptv/play/1128803168ccb7aa1fb5c6
+#EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT DIRECT 18 HD |D" tvg-logo="" group-title="Germany",BLUE SPORT DIRECT 18 HD |D
+https://oha.to/oha-iptv/play/259052180485b275e2e40b
+#EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT DIRECT 2 HD |D" tvg-logo="" group-title="Germany",BLUE SPORT DIRECT 2 HD |D
+https://oha.to/oha-iptv/play/288538448db4d04dd3179
 #EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT DIRECT 2 UHD HDR |D" tvg-logo="" group-title="Germany",BLUE SPORT DIRECT 2 UHD HDR |D
 https://oha.to/oha-iptv/play/42934529963dc250c86123
 #EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT DIRECT 3 HD |D" tvg-logo="" group-title="Germany",BLUE SPORT DIRECT 3 HD |D
@@ -324,8 +218,6 @@ https://oha.to/oha-iptv/play/3717775310dd8718fd6343
 https://oha.to/oha-iptv/play/578698561410bace49c9b
 #EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT DIRECT 4 HD |D" tvg-logo="" group-title="Germany",BLUE SPORT DIRECT 4 HD |D
 https://oha.to/oha-iptv/play/36132430959e06586e9420
-#EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT DIRECT 4 UHD HDR |D" tvg-logo="" group-title="Germany",BLUE SPORT DIRECT 4 UHD HDR |D
-https://oha.to/oha-iptv/play/15947026173d09a7f5ddbc
 #EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT DIRECT 5 HD |D" tvg-logo="" group-title="Germany",BLUE SPORT DIRECT 5 HD |D
 https://oha.to/oha-iptv/play/4692188892c3a980b01bb
 #EXTINF:-1 tvg-id="" tvg-name="BLUE SPORT DIRECT 6 HD |D" tvg-logo="" group-title="Germany",BLUE SPORT DIRECT 6 HD |D
@@ -340,12 +232,16 @@ https://oha.to/oha-iptv/play/128087731888c5a880e824
 https://oha.to/oha-iptv/play/36096920901ae4008473a3
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV 4K ACTION |D" tvg-logo="" group-title="Germany",BLUETV 4K ACTION |D
 https://oha.to/oha-iptv/play/3241315611e704c1490657
+#EXTINF:-1 tvg-id="" tvg-name="BLUETV 4K BOLLYWOOD |D" tvg-logo="" group-title="Germany",BLUETV 4K BOLLYWOOD |D
+https://oha.to/oha-iptv/play/3384694759f439fcc9bffd
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV 4K DRAMA |D" tvg-logo="" group-title="Germany",BLUETV 4K DRAMA |D
 https://oha.to/oha-iptv/play/393826177961a2f85902eb
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV 4K FAMILIE |D" tvg-logo="" group-title="Germany",BLUETV 4K FAMILIE |D
 https://oha.to/oha-iptv/play/517883717889bb42c6b6d
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV 4K FANTASY |D" tvg-logo="" group-title="Germany",BLUETV 4K FANTASY |D
 https://oha.to/oha-iptv/play/279179411669838dd7e3ca
+#EXTINF:-1 tvg-id="" tvg-name="BLUETV 4K HORROR |D" tvg-logo="" group-title="Germany",BLUETV 4K HORROR |D
+https://oha.to/oha-iptv/play/37196879257c36a9aa3476
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV 4K KOM DIE |D" tvg-logo="" group-title="Germany",BLUETV 4K KOM DIE |D
 https://oha.to/oha-iptv/play/935907078eee413aa704d
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV 4K KRIMI |D" tvg-logo="" group-title="Germany",BLUETV 4K KRIMI |D
@@ -366,16 +262,24 @@ https://oha.to/oha-iptv/play/113505085229bdeabdda38
 https://oha.to/oha-iptv/play/21837495401652065c0e04
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV BOLLYWOOD ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV BOLLYWOOD ʜᴅ |D
 https://oha.to/oha-iptv/play/19968431665d7bb3121d87
-#EXTINF:-1 tvg-id="" tvg-name="BLUETV DOKU ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV DOKU ʜᴅ |D
-https://oha.to/oha-iptv/play/131425032855c0bcdbf7ad
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV DRAMA ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV DRAMA ʜᴅ |D
 https://oha.to/oha-iptv/play/324835958413d67d00fd36
+#EXTINF:-1 tvg-id="" tvg-name="BLUETV FAMILIE 1 ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV FAMILIE 1 ʜᴅ |D
+https://oha.to/oha-iptv/play/13358372865eea8f41d49c
+#EXTINF:-1 tvg-id="" tvg-name="BLUETV FAMILIE 2 ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV FAMILIE 2 ʜᴅ |D
+https://oha.to/oha-iptv/play/35985255431338363b0c7a
+#EXTINF:-1 tvg-id="" tvg-name="BLUETV FANTASY ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV FANTASY ʜᴅ |D
+https://oha.to/oha-iptv/play/3612841292ca92d2edbc8c
+#EXTINF:-1 tvg-id="" tvg-name="BLUETV HISTORIE ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV HISTORIE ʜᴅ |D
+https://oha.to/oha-iptv/play/21518326220207e9e0e683
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV KOMODIE ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV KOMODIE ʜᴅ |D
 https://oha.to/oha-iptv/play/218839796743f64dbc8134
+#EXTINF:-1 tvg-id="" tvg-name="BLUETV KRIEGSFILM ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV KRIEGSFILM ʜᴅ |D
+https://oha.to/oha-iptv/play/116223296907069eba8ff3
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV KRIMI ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV KRIMI ʜᴅ |D
 https://oha.to/oha-iptv/play/1977022741c869eb5516df
-#EXTINF:-1 tvg-id="" tvg-name="BLUETV MARVEL ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV MARVEL ʜᴅ |D
-https://oha.to/oha-iptv/play/2594145557fbbe40838768
+#EXTINF:-1 tvg-id="" tvg-name="BLUETV LIEBESFILM 1 ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV LIEBESFILM 1 ʜᴅ |D
+https://oha.to/oha-iptv/play/1040893885e70ade374d16
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV MYSTERY ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV MYSTERY ʜᴅ |D
 https://oha.to/oha-iptv/play/345631549fc190a0f63e1
 #EXTINF:-1 tvg-id="" tvg-name="BLUETV SCIENCE-FICTION ʜᴅ |D" tvg-logo="" group-title="Germany",BLUETV SCIENCE-FICTION ʜᴅ |D
@@ -402,8 +306,6 @@ https://oha.to/oha-iptv/play/1865560740c6d6288930c2
 https://oha.to/oha-iptv/play/634751182cb00e4b86620
 #EXTINF:-1 tvg-id="" tvg-name="BR TV |D" tvg-logo="" group-title="Germany",BR TV |D
 https://oha.to/oha-iptv/play/2607207133a0b54208bcc7
-#EXTINF:-1 tvg-id="" tvg-name="C+I HD |D" tvg-logo="" group-title="Germany",C+I HD |D
-https://oha.to/oha-iptv/play/22219684596f2b63df5b5
 #EXTINF:-1 tvg-id="" tvg-name="CANAL 9 HD |D" tvg-logo="" group-title="Germany",CANAL 9 HD |D
 https://oha.to/oha-iptv/play/138579749714735db8abb2
 #EXTINF:-1 tvg-id="" tvg-name="CANAL+ ACTION |E" tvg-logo="https://logo.huhu.to/logo?c=3477497568.png" group-title="Germany",CANAL+ ACTION |E
@@ -420,8 +322,6 @@ https://oha.to/oha-iptv/play/11727344055fda6911eeb7
 https://oha.to/oha-iptv/play/37903096966dcc496acf3
 #EXTINF:-1 tvg-id="" tvg-name="CARTOON NETWORK |H" tvg-logo="" group-title="Germany",CARTOON NETWORK |H
 https://oha.to/oha-iptv/play/2984717924ae2b515dc658
-#EXTINF:-1 tvg-id="" tvg-name="CARTOON NETWORK HD |D" tvg-logo="" group-title="Germany",CARTOON NETWORK HD |D
-https://oha.to/oha-iptv/play/4121674834362746b451e3
 #EXTINF:-1 tvg-id="" tvg-name="CARTOONITO |E" tvg-logo="https://logo.huhu.to/logo?c=620564549.png" group-title="Germany",CARTOONITO |E
 https://oha.to/oha-iptv/play/620564549692b0e45af89
 #EXTINF:-1 tvg-id="" tvg-name="CHEMNITZ FERNSEHEN |E" tvg-logo="https://logo.huhu.to/logo?c=750701864.png" group-title="Germany",CHEMNITZ FERNSEHEN |E
@@ -440,34 +340,30 @@ https://oha.to/oha-iptv/play/898111808ea00f541bded
 https://oha.to/oha-iptv/play/1383025134523c59ea3194
 #EXTINF:-1 tvg-id="" tvg-name="CINEDOME FAMILIE |E" tvg-logo="" group-title="Germany",CINEDOME FAMILIE |E
 https://oha.to/oha-iptv/play/40157600590cb26da7cdc3
-#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX ACTION |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX ACTION |E
-https://oha.to/oha-iptv/play/39369331324fe874ad4764
-#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX ANIMATION |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX ANIMATION |E
-https://oha.to/oha-iptv/play/11913892201ad2e304f5b2
-#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX ARNOLD SCHWARZENEGGER |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX ARNOLD SCHWARZENEGGER |E
-https://oha.to/oha-iptv/play/25175066101fdad8b3db
+#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX BOLLYWOOD |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX BOLLYWOOD |E
+https://oha.to/oha-iptv/play/132631908065adab1619e3
 #EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX BRUCE WILLIS |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX BRUCE WILLIS |E
 https://oha.to/oha-iptv/play/2174643691349697c3a4ce
 #EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX CINEMA |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX CINEMA |E
 https://oha.to/oha-iptv/play/2654011106c84f7b594e90
-#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX DENZEL WASHINGTON |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX DENZEL WASHINGTON |E
-https://oha.to/oha-iptv/play/26602246768bc58808841a
-#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX FAMILY |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX FAMILY |E
-https://oha.to/oha-iptv/play/2875038230474629146e3
+#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX COMEDY |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX COMEDY |E
+https://oha.to/oha-iptv/play/339348736732cff30cc35
 #EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX HARRY POTTER |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX HARRY POTTER |E
 https://oha.to/oha-iptv/play/916941089c3c4f8d0fc7
-#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX JASON STATHAM |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX JASON STATHAM |E
-https://oha.to/oha-iptv/play/340301675438bc1e6ffed8
-#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX STAR WARS |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX STAR WARS |E
-https://oha.to/oha-iptv/play/3360791325e5a167c4f373
-#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX THE FAST & THE FURIOUS |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX THE FAST & THE FURIOUS |E
-https://oha.to/oha-iptv/play/294015382576e1e8880f99
-#EXTINF:-1 tvg-id="" tvg-name="CINEDOME HITS |E" tvg-logo="" group-title="Germany",CINEDOME HITS |E
-https://oha.to/oha-iptv/play/4187926917b0ed77ea229f
+#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX HITS |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX HITS |E
+https://oha.to/oha-iptv/play/63172610230e7adcaac66
+#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX KURT RUSSELL |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX KURT RUSSELL |E
+https://oha.to/oha-iptv/play/326365827326d0c1bd4c0b
+#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX LEONARDO DICAPRIO |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX LEONARDO DICAPRIO |E
+https://oha.to/oha-iptv/play/10396224976b24e1aa7b5f
+#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX MARVEL |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX MARVEL |E
+https://oha.to/oha-iptv/play/1388349602a576e904d7ff
+#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX SYLVESTER STALLONE |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX SYLVESTER STALLONE |E
+https://oha.to/oha-iptv/play/20753038788995e59578a9
+#EXTINF:-1 tvg-id="" tvg-name="CINEDOME FILMAX WILL SMITH |E" tvg-logo="" group-title="Germany",CINEDOME FILMAX WILL SMITH |E
+https://oha.to/oha-iptv/play/319381643988ad97667fdf
 #EXTINF:-1 tvg-id="" tvg-name="CINEDOME HORROR |E" tvg-logo="" group-title="Germany",CINEDOME HORROR |E
 https://oha.to/oha-iptv/play/157019782492cf779f60a3
-#EXTINF:-1 tvg-id="" tvg-name="CITY TV |D" tvg-logo="" group-title="Germany",CITY TV |D
-https://oha.to/oha-iptv/play/24744607dedbe84aac63
 #EXTINF:-1 tvg-id="" tvg-name="CLASSICA |D" tvg-logo="" group-title="Germany",CLASSICA |D
 https://oha.to/oha-iptv/play/1379426871f990cbe2e95e
 #EXTINF:-1 tvg-id="" tvg-name="CLASSICA HD |D" tvg-logo="" group-title="Germany",CLASSICA HD |D
@@ -494,16 +390,12 @@ https://oha.to/oha-iptv/play/1346022487e22fd9e652d5
 https://oha.to/oha-iptv/play/199279720603fe98a85f62
 #EXTINF:-1 tvg-id="" tvg-name="CRIME INVESTIGATION |H" tvg-logo="" group-title="Germany",CRIME INVESTIGATION |H
 https://oha.to/oha-iptv/play/1929153524511c778f3e6a
-#EXTINF:-1 tvg-id="" tvg-name="CRIME+ INVESTIGATION [SAT] [] |E" tvg-logo="https://logo.huhu.to/logo?c=1473598898.png" group-title="Germany",CRIME+ INVESTIGATION [SAT] [] |E
-https://oha.to/oha-iptv/play/1473598898e0339f1f6c1e
-#EXTINF:-1 tvg-id="" tvg-name="CRIME+ INVESTIGATION |E" tvg-logo="https://logo.huhu.to/logo?c=4240478721.png" group-title="Germany",CRIME+ INVESTIGATION |E
-https://oha.to/oha-iptv/play/4240478721c92f97973037
 #EXTINF:-1 tvg-id="" tvg-name="CROTV |E" tvg-logo="https://logo.huhu.to/logo?c=1966968276.png" group-title="Germany",CROTV |E
 https://oha.to/oha-iptv/play/19669682762740ab4fd209
+#EXTINF:-1 tvg-id="" tvg-name="CURIOSITY CHANNEL |E" tvg-logo="https://logo.huhu.to/logo?c=2946869110.png" group-title="Germany",CURIOSITY CHANNEL |E
+https://oha.to/oha-iptv/play/29468691100c9594dc5971
 #EXTINF:-1 tvg-id="" tvg-name="DABEITV |E" tvg-logo="https://logo.huhu.to/logo?c=1805776893.png" group-title="Germany",DABEITV |E
 https://oha.to/oha-iptv/play/1805776893c0ced5334bb2
-#EXTINF:-1 tvg-id="" tvg-name="DAS ERSTE [SAT] [] |E" tvg-logo="https://logo.huhu.to/logo?c=2595606142.png" group-title="Germany",DAS ERSTE [SAT] [] |E
-https://oha.to/oha-iptv/play/2595606142bad9b11f343a
 #EXTINF:-1 tvg-id="" tvg-name="DAS ERSTE |H" tvg-logo="" group-title="Germany",DAS ERSTE |H
 https://oha.to/oha-iptv/play/278162643226ba727fafef
 #EXTINF:-1 tvg-id="" tvg-name="DAS ERSTE FHD |D" tvg-logo="" group-title="Germany",DAS ERSTE FHD |D
@@ -518,6 +410,8 @@ https://oha.to/oha-iptv/play/533426354eb1081a8dc3d
 https://oha.to/oha-iptv/play/2961846095b8f7d67c62f7
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 1 -HD (LOCAL) HEVC H.265 |H" tvg-logo="" group-title="Germany",DAZN 1 -HD (LOCAL) HEVC H.265 |H
 https://oha.to/oha-iptv/play/7381458300e974d2ac60a
+#EXTINF:-1 tvg-id="" tvg-name="DAZN 1 (MATCH TIME) HD |D" tvg-logo="" group-title="Germany",DAZN 1 (MATCH TIME) HD |D
+https://oha.to/oha-iptv/play/3579549301bfc0dab2783b
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 1 [LIVE DURING EVENTS ONLY] |H" tvg-logo="" group-title="Germany",DAZN 1 [LIVE DURING EVENTS ONLY] |H
 https://oha.to/oha-iptv/play/2748335805ce23480ea551
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 1 BAR |E" tvg-logo="https://logo.huhu.to/logo?c=535114214.png" group-title="Germany",DAZN 1 BAR |E
@@ -536,8 +430,6 @@ https://oha.to/oha-iptv/play/1346436847aeb2ae29d1c5
 https://oha.to/oha-iptv/play/587539999cd9b14b26ce4
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 1 HD (BACKUP) |D" tvg-logo="" group-title="Germany",DAZN 1 HD (BACKUP) |D
 https://oha.to/oha-iptv/play/1772165478fd5e8b7ef9c4
-#EXTINF:-1 tvg-id="" tvg-name="DAZN 10 (MATCH TIME) HD |D" tvg-logo="" group-title="Germany",DAZN 10 (MATCH TIME) HD |D
-https://oha.to/oha-iptv/play/293641324554a29bcadc5f
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 11 (MATCH TIME) HD |D" tvg-logo="" group-title="Germany",DAZN 11 (MATCH TIME) HD |D
 https://oha.to/oha-iptv/play/819765155623ee09643d3
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 12(MATCH TIME) HD |D" tvg-logo="" group-title="Germany",DAZN 12(MATCH TIME) HD |D
@@ -592,14 +484,10 @@ https://oha.to/oha-iptv/play/5939250436fa8cbf0b000
 https://oha.to/oha-iptv/play/18698149418dc7589e4ebf
 #EXTINF:-1 tvg-id="" tvg-name="DAZN 9 (MATCH TIME) HD |D" tvg-logo="" group-title="Germany",DAZN 9 (MATCH TIME) HD |D
 https://oha.to/oha-iptv/play/4037648131736e857936d0
-#EXTINF:-1 tvg-id="" tvg-name="DAZN BAR 1 [] |E" tvg-logo="https://logo.huhu.to/logo?c=1474536713.png" group-title="Germany",DAZN BAR 1 [] |E
-https://oha.to/oha-iptv/play/14745367136233f546d0ff
 #EXTINF:-1 tvg-id="" tvg-name="DAZN BAR 1 FHD |H" tvg-logo="" group-title="Germany",DAZN BAR 1 FHD |H
 https://oha.to/oha-iptv/play/30757699717a56b1c5f778
 #EXTINF:-1 tvg-id="" tvg-name="DAZN BAR 1 HD |H" tvg-logo="" group-title="Germany",DAZN BAR 1 HD |H
 https://oha.to/oha-iptv/play/248779316918ee40384d45
-#EXTINF:-1 tvg-id="" tvg-name="DAZN BAR 2 [] |E" tvg-logo="https://logo.huhu.to/logo?c=3647775466.png" group-title="Germany",DAZN BAR 2 [] |E
-https://oha.to/oha-iptv/play/36477754669eae2333679a
 #EXTINF:-1 tvg-id="" tvg-name="DAZN BAR 2 FHD |H" tvg-logo="" group-title="Germany",DAZN BAR 2 FHD |H
 https://oha.to/oha-iptv/play/2396633782aa86c37f9a8a
 #EXTINF:-1 tvg-id="" tvg-name="DAZN BAR 2 HD |H" tvg-logo="" group-title="Germany",DAZN BAR 2 HD |H
@@ -626,16 +514,12 @@ https://oha.to/oha-iptv/play/2042246319c35d3c183115
 https://oha.to/oha-iptv/play/41474588921771e98f719a
 #EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 17 HD |D" tvg-logo="" group-title="Germany",DAZN EVENT 17 HD |D
 https://oha.to/oha-iptv/play/1000289234707765373d56
-#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 2 HD |D" tvg-logo="" group-title="Germany",DAZN EVENT 2 HD |D
-https://oha.to/oha-iptv/play/32529241846f783d268325
 #EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 3 HD |D" tvg-logo="" group-title="Germany",DAZN EVENT 3 HD |D
 https://oha.to/oha-iptv/play/222932870b594882be602
 #EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 4 HD |D" tvg-logo="" group-title="Germany",DAZN EVENT 4 HD |D
 https://oha.to/oha-iptv/play/126658207556e1319ce9a
 #EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 5 HD |D" tvg-logo="" group-title="Germany",DAZN EVENT 5 HD |D
 https://oha.to/oha-iptv/play/3408307713d703b925f0d7
-#EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 6 HD |D" tvg-logo="" group-title="Germany",DAZN EVENT 6 HD |D
-https://oha.to/oha-iptv/play/1168744930328aeece177f
 #EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 7 HD |D" tvg-logo="" group-title="Germany",DAZN EVENT 7 HD |D
 https://oha.to/oha-iptv/play/2298716540058493a8e275
 #EXTINF:-1 tvg-id="" tvg-name="DAZN EVENT 8 HD |D" tvg-logo="" group-title="Germany",DAZN EVENT 8 HD |D
@@ -650,8 +534,6 @@ https://oha.to/oha-iptv/play/2798700688e1e27494e73a
 https://oha.to/oha-iptv/play/378225926401b487258eff
 #EXTINF:-1 tvg-id="" tvg-name="DAZN FAST+ |E" tvg-logo="https://logo.huhu.to/logo?c=4044798259.png" group-title="Germany",DAZN FAST+ |E
 https://oha.to/oha-iptv/play/4044798259ddc0537b06ae
-#EXTINF:-1 tvg-id="" tvg-name="DAZN LFC TV HD |D" tvg-logo="" group-title="Germany",DAZN LFC TV HD |D
-https://oha.to/oha-iptv/play/28330352011de13f9de396
 #EXTINF:-1 tvg-id="" tvg-name="DAZN NBA HD |D" tvg-logo="" group-title="Germany",DAZN NBA HD |D
 https://oha.to/oha-iptv/play/674663909b27bb4ae698a
 #EXTINF:-1 tvg-id="" tvg-name="DAZN NFL NETWORK HD |D" tvg-logo="" group-title="Germany",DAZN NFL NETWORK HD |D
@@ -724,14 +606,12 @@ https://oha.to/oha-iptv/play/3962273475f98b63002a07
 https://oha.to/oha-iptv/play/4006953029cad4633309b5
 #EXTINF:-1 tvg-id="" tvg-name="DELUXE RAP |E" tvg-logo="https://logo.huhu.to/logo?c=3831613688.png" group-title="Germany",DELUXE RAP |E
 https://oha.to/oha-iptv/play/38316136880147e6aaac07
-#EXTINF:-1 tvg-id="" tvg-name="DELUXE ROCK |E" tvg-logo="" group-title="Germany",DELUXE ROCK |E
-https://oha.to/oha-iptv/play/117147960911ac04835e9
+#EXTINF:-1 tvg-id="" tvg-name="DER AKTION R TV HD |D" tvg-logo="https://logo.huhu.to/logo?c=3343252372.png" group-title="Germany",DER AKTION R TV HD |D
+https://oha.to/oha-iptv/play/33432523724f5b905c0c5e
+#EXTINF:-1 tvg-id="" tvg-name="DER KLEINE PRINZ |D" tvg-logo="" group-title="Germany",DER KLEINE PRINZ |D
+https://oha.to/oha-iptv/play/337502547812e46468198f
 #EXTINF:-1 tvg-id="" tvg-name="DER KLEINE RITTER TRENK |D" tvg-logo="" group-title="Germany",DER KLEINE RITTER TRENK |D
 https://oha.to/oha-iptv/play/38887411556029404a683f
-#EXTINF:-1 tvg-id="" tvg-name="DEUTSCHE SINEMA |D" tvg-logo="" group-title="Germany",DEUTSCHE SINEMA |D
-https://oha.to/oha-iptv/play/36477096645dfbd4b56c9
-#EXTINF:-1 tvg-id="" tvg-name="DEUTSCHE SPORT |D" tvg-logo="" group-title="Germany",DEUTSCHE SPORT |D
-https://oha.to/oha-iptv/play/369024861425eb75753afb
 #EXTINF:-1 tvg-id="" tvg-name="DEUTSCHES MUSIK FERNSEHEN |D" tvg-logo="" group-title="Germany",DEUTSCHES MUSIK FERNSEHEN |D
 https://oha.to/oha-iptv/play/3246643161416b4dde245d
 #EXTINF:-1 tvg-id="" tvg-name="DEUTSCHES MUSIK FERNSEHEN |E" tvg-logo="https://logo.huhu.to/logo?c=2195479735.png" group-title="Germany",DEUTSCHES MUSIK FERNSEHEN |E
@@ -768,8 +648,10 @@ https://oha.to/oha-iptv/play/2394939941ec6438a99c7e
 https://oha.to/oha-iptv/play/7015519751437571bacd5
 #EXTINF:-1 tvg-id="" tvg-name="DISNEY CHANNEL HD |D" tvg-logo="" group-title="Germany",DISNEY CHANNEL HD |D
 https://oha.to/oha-iptv/play/104400511337c6d613c453
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY CINEMAGIC |D" tvg-logo="" group-title="Germany",DISNEY CINEMAGIC |D
-https://oha.to/oha-iptv/play/2117081170ea804728ceed
+#EXTINF:-1 tvg-id="" tvg-name="DISNEY CHANNEL HEVC |D" tvg-logo="" group-title="Germany",DISNEY CHANNEL HEVC |D
+https://oha.to/oha-iptv/play/169693574009a73393026
+#EXTINF:-1 tvg-id="" tvg-name="DISNEY CINEMAGIC |H" tvg-logo="" group-title="Germany",DISNEY CINEMAGIC |H
+https://oha.to/oha-iptv/play/23783223591b550107113b
 #EXTINF:-1 tvg-id="" tvg-name="DISNEY JUNIOR (BACKUP) |D" tvg-logo="" group-title="Germany",DISNEY JUNIOR (BACKUP) |D
 https://oha.to/oha-iptv/play/352850238102111343aa66
 #EXTINF:-1 tvg-id="" tvg-name="DISNEY JUNIOR |D" tvg-logo="" group-title="Germany",DISNEY JUNIOR |D
@@ -782,6 +664,8 @@ https://oha.to/oha-iptv/play/2795912534beafa6719106
 https://oha.to/oha-iptv/play/1419294625cdc07cc8247e
 #EXTINF:-1 tvg-id="" tvg-name="DMAX |D" tvg-logo="" group-title="Germany",DMAX |D
 https://oha.to/oha-iptv/play/2498778663ce01d16f5cce
+#EXTINF:-1 tvg-id="" tvg-name="DMAX |E" tvg-logo="https://logo.huhu.to/logo?c=635686224.png" group-title="Germany",DMAX |E
+https://oha.to/oha-iptv/play/6356862246bf1ff2281dc
 #EXTINF:-1 tvg-id="" tvg-name="DMAX |H" tvg-logo="" group-title="Germany",DMAX |H
 https://oha.to/oha-iptv/play/15201004983c80acdafd94
 #EXTINF:-1 tvg-id="" tvg-name="DMAX HD (BACKUP) |D" tvg-logo="" group-title="Germany",DMAX HD (BACKUP) |D
@@ -792,18 +676,14 @@ https://oha.to/oha-iptv/play/17008001960542caed546e
 https://oha.to/oha-iptv/play/37003574095543fcf66529
 #EXTINF:-1 tvg-id="" tvg-name="DMAX HD+ |D" tvg-logo="" group-title="Germany",DMAX HD+ |D
 https://oha.to/oha-iptv/play/7940362780705ae46b3c6
+#EXTINF:-1 tvg-id="" tvg-name="DMAX HEVC |D" tvg-logo="https://logo.huhu.to/logo?c=3290727951.png" group-title="Germany",DMAX HEVC |D
+https://oha.to/oha-iptv/play/3290727951be21f253318b
 #EXTINF:-1 tvg-id="" tvg-name="DMAX RAW |D" tvg-logo="https://logo.huhu.to/logo?c=2148882379.png" group-title="Germany",DMAX RAW |D
 https://oha.to/oha-iptv/play/2148882379953ec1cc9dd0
-#EXTINF:-1 tvg-id="" tvg-name="DOKUMENTATION |D" tvg-logo="" group-title="Germany",DOKUMENTATION |D
-https://oha.to/oha-iptv/play/1964743431743f25d7cb87
-#EXTINF:-1 tvg-id="" tvg-name="DOKUSAT |E" tvg-logo="https://logo.huhu.to/logo?c=1325745142.png" group-title="Germany",DOKUSAT |E
-https://oha.to/oha-iptv/play/13257451429344818d77a5
 #EXTINF:-1 tvg-id="" tvg-name="DR RAMASJANG |D" tvg-logo="" group-title="Germany",DR RAMASJANG |D
 https://oha.to/oha-iptv/play/124912283411b505fea03e
 #EXTINF:-1 tvg-id="" tvg-name="DR1 |D" tvg-logo="" group-title="Germany",DR1 |D
 https://oha.to/oha-iptv/play/3097586562dcec5fed5949
-#EXTINF:-1 tvg-id="" tvg-name="DR2 |D" tvg-logo="" group-title="Germany",DR2 |D
-https://oha.to/oha-iptv/play/4278260050679471ee0fa0
 #EXTINF:-1 tvg-id="" tvg-name="DRESDEN FERNSEHEN |E" tvg-logo="" group-title="Germany",DRESDEN FERNSEHEN |E
 https://oha.to/oha-iptv/play/29034283674e4e56c68954
 #EXTINF:-1 tvg-id="" tvg-name="DW |D" tvg-logo="" group-title="Germany",DW |D
@@ -812,24 +692,16 @@ https://oha.to/oha-iptv/play/3047039556c9c3ace03e88
 https://oha.to/oha-iptv/play/268011118820b09557dae2
 #EXTINF:-1 tvg-id="" tvg-name="DW TV |H" tvg-logo="" group-title="Germany",DW TV |H
 https://oha.to/oha-iptv/play/1234064310bc2226b48e00
-#EXTINF:-1 tvg-id="" tvg-name="DYN EVENT INFO CHANNEL [] |E" tvg-logo="" group-title="Germany",DYN EVENT INFO CHANNEL [] |E
-https://oha.to/oha-iptv/play/2110172001c6e69999234c
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 1 |E" tvg-logo="" group-title="Germany",DYN SPORT 1 |E
 https://oha.to/oha-iptv/play/2947459557160e5460bbb7
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 1 |H" tvg-logo="" group-title="Germany",DYN SPORT 1 |H
 https://oha.to/oha-iptv/play/493970639e82c2a42ec9c
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 1 HD |D" tvg-logo="" group-title="Germany",DYN SPORT 1 HD |D
 https://oha.to/oha-iptv/play/10747086571bc5661fd6a
-#EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 10 |E" tvg-logo="" group-title="Germany",DYN SPORT 10 |E
-https://oha.to/oha-iptv/play/105342162270a38884fc42
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 11 |E" tvg-logo="" group-title="Germany",DYN SPORT 11 |E
 https://oha.to/oha-iptv/play/6146291845586b3afd5d
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 12 |E" tvg-logo="" group-title="Germany",DYN SPORT 12 |E
 https://oha.to/oha-iptv/play/11414823268a99c60e6c2c
-#EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 14 |E" tvg-logo="" group-title="Germany",DYN SPORT 14 |E
-https://oha.to/oha-iptv/play/341058123896f0d673dfbc
-#EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 18 |E" tvg-logo="" group-title="Germany",DYN SPORT 18 |E
-https://oha.to/oha-iptv/play/2470533037678e13cdd7a
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 19 |E" tvg-logo="" group-title="Germany",DYN SPORT 19 |E
 https://oha.to/oha-iptv/play/869896775e3b3f58c0672
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 2 |E" tvg-logo="" group-title="Germany",DYN SPORT 2 |E
@@ -840,8 +712,6 @@ https://oha.to/oha-iptv/play/1523654175abb48ec61bb0
 https://oha.to/oha-iptv/play/229696510654e9eefd159d
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 21 |E" tvg-logo="" group-title="Germany",DYN SPORT 21 |E
 https://oha.to/oha-iptv/play/2235411240c6cacd161d82
-#EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 22 |E" tvg-logo="" group-title="Germany",DYN SPORT 22 |E
-https://oha.to/oha-iptv/play/3265122808e5c3212e2846
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 23 |E" tvg-logo="" group-title="Germany",DYN SPORT 23 |E
 https://oha.to/oha-iptv/play/42948342486f484e9505ca
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 25 |E" tvg-logo="" group-title="Germany",DYN SPORT 25 |E
@@ -852,8 +722,6 @@ https://oha.to/oha-iptv/play/35808201019040f975e8ea
 https://oha.to/oha-iptv/play/1733174933355b6103cda4
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 4 |H" tvg-logo="" group-title="Germany",DYN SPORT 4 |H
 https://oha.to/oha-iptv/play/358311007962537e89732a
-#EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 5 |H" tvg-logo="" group-title="Germany",DYN SPORT 5 |H
-https://oha.to/oha-iptv/play/3908157967e974f0148313
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 6 |E" tvg-logo="" group-title="Germany",DYN SPORT 6 |E
 https://oha.to/oha-iptv/play/49587557314886d8fdf70
 #EXTINF:-1 tvg-id="" tvg-name="DYN SPORT 6 |H" tvg-logo="" group-title="Germany",DYN SPORT 6 |H
@@ -910,32 +778,18 @@ https://oha.to/oha-iptv/play/1435616799ab40ec9d6e4a
 https://oha.to/oha-iptv/play/1760685999118a1941051c
 #EXTINF:-1 tvg-id="" tvg-name="E! ENTERTAINMENT |H" tvg-logo="https://logo.huhu.to/logo?c=4141730817.png" group-title="Germany",E! ENTERTAINMENT |H
 https://oha.to/oha-iptv/play/41417308173d79365ce4ce
-#EXTINF:-1 tvg-id="" tvg-name="EAGLE BOLLYWOOD HD |D" tvg-logo="" group-title="Germany",EAGLE BOLLYWOOD HD |D
-https://oha.to/oha-iptv/play/10145176684da2d06846c8
-#EXTINF:-1 tvg-id="" tvg-name="EAGLE MASHA UND DER B HD |D" tvg-logo="" group-title="Germany",EAGLE MASHA UND DER B HD |D
-https://oha.to/oha-iptv/play/26941571288791e27053e5
 #EXTINF:-1 tvg-id="" tvg-name="EAGLE PEPPA WUTZ HD |D" tvg-logo="" group-title="Germany",EAGLE PEPPA WUTZ HD |D
 https://oha.to/oha-iptv/play/3346505044d1ea61da791b
 #EXTINF:-1 tvg-id="" tvg-name="EAGLE PJ MASKS HD |D" tvg-logo="" group-title="Germany",EAGLE PJ MASKS HD |D
 https://oha.to/oha-iptv/play/3498031805087c6e2fa5b
-#EXTINF:-1 tvg-id="" tvg-name="EB COLLECTION TERMINATOR |E" tvg-logo="" group-title="Germany",EB COLLECTION TERMINATOR |E
-https://oha.to/oha-iptv/play/761029313c6af2f863b79
-#EXTINF:-1 tvg-id="" tvg-name="EBS+ |E" tvg-logo="" group-title="Germany",EBS+ |E
-https://oha.to/oha-iptv/play/4016932008a48182b9ab7e
-#EXTINF:-1 tvg-id="" tvg-name="ECHT JETZT |E" tvg-logo="" group-title="Germany",ECHT JETZT |E
-https://oha.to/oha-iptv/play/1181669164fe36dda79004
 #EXTINF:-1 tvg-id="" tvg-name="EDGE SPORT |E" tvg-logo="https://logo.huhu.to/logo?c=2604913714.png" group-title="Germany",EDGE SPORT |E
 https://oha.to/oha-iptv/play/260491371473a774d6bdd7
 #EXTINF:-1 tvg-id="" tvg-name="EDGESPORT HD+ |D" tvg-logo="" group-title="Germany",EDGESPORT HD+ |D
 https://oha.to/oha-iptv/play/3469011566c32485b9cbb8
-#EXTINF:-1 tvg-id="" tvg-name="EGOFM |D" tvg-logo="" group-title="Germany",EGOFM |D
-https://oha.to/oha-iptv/play/40189771081db6cb813882
 #EXTINF:-1 tvg-id="" tvg-name="ELDO.TV |E" tvg-logo="https://logo.huhu.to/logo?c=4078613668.png" group-title="Germany",ELDO.TV |E
 https://oha.to/oha-iptv/play/4078613668f3de1cf5cf63
 #EXTINF:-1 tvg-id="" tvg-name="EMS TV LINGEN |E" tvg-logo="" group-title="Germany",EMS TV LINGEN |E
 https://oha.to/oha-iptv/play/1308622951c61522dfe53a
-#EXTINF:-1 tvg-id="" tvg-name="ENTERTAINMENT. HD |D" tvg-logo="" group-title="Germany",ENTERTAINMENT. HD |D
-https://oha.to/oha-iptv/play/1334680258b2fb3b07188c
 #EXTINF:-1 tvg-id="" tvg-name="ERZ TV STOLLBERG |E" tvg-logo="https://logo.huhu.to/logo?c=4007165023.png" group-title="Germany",ERZ TV STOLLBERG |E
 https://oha.to/oha-iptv/play/400716502329fe79cdf549
 #EXTINF:-1 tvg-id="" tvg-name="ESPORTS 1 |E" tvg-logo="https://logo.huhu.to/logo?c=2975640481.png" group-title="Germany",ESPORTS 1 |E
@@ -962,8 +816,6 @@ https://oha.to/oha-iptv/play/2924660569481703ec4b10
 https://oha.to/oha-iptv/play/2092513e474cc787d32
 #EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 1 HD (BACKUP 2) |D" tvg-logo="" group-title="Germany",EUROSPORT 1 HD (BACKUP 2) |D
 https://oha.to/oha-iptv/play/28764803475cf7de40d0de
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 1 HD (BACKUP 3) |D" tvg-logo="" group-title="Germany",EUROSPORT 1 HD (BACKUP 3) |D
-https://oha.to/oha-iptv/play/1613711614064e59e1c312
 #EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 1 HD (BACKUP) |D" tvg-logo="" group-title="Germany",EUROSPORT 1 HD (BACKUP) |D
 https://oha.to/oha-iptv/play/1988924073105a65195fc4
 #EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 1 HD |D" tvg-logo="" group-title="Germany",EUROSPORT 1 HD |D
@@ -978,8 +830,6 @@ https://oha.to/oha-iptv/play/2285278357363ff8ebfd72
 https://oha.to/oha-iptv/play/317895428298215fd08030
 #EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 |D" tvg-logo="" group-title="Germany",EUROSPORT 2 |D
 https://oha.to/oha-iptv/play/41730217424ca0c04bc9da
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 |E" tvg-logo="https://logo.huhu.to/logo?c=259749288.png" group-title="Germany",EUROSPORT 2 |E
-https://oha.to/oha-iptv/play/259749288517d31d04c67
 #EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 FHD |D" tvg-logo="" group-title="Germany",EUROSPORT 2 FHD |D
 https://oha.to/oha-iptv/play/57708853558cfcc144b27
 #EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 HD (BACKUP 2) |D" tvg-logo="" group-title="Germany",EUROSPORT 2 HD (BACKUP 2) |D
@@ -1002,38 +852,10 @@ https://oha.to/oha-iptv/play/14283251513e187d34c72c
 https://oha.to/oha-iptv/play/2674415975ef7b4d617cd5
 #EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 XTRA HD+ |D" tvg-logo="" group-title="Germany",EUROSPORT 2 XTRA HD+ |D
 https://oha.to/oha-iptv/play/16180802838260da4266fc
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 1 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 1 |D
-https://oha.to/oha-iptv/play/3348005553b99421d4aae
 #EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 10 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 10 |D
 https://oha.to/oha-iptv/play/3844032236eb71cb6fa3c6
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 11 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 11 |D
-https://oha.to/oha-iptv/play/3632230236bde2a8f562bd
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 12 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 12 |D
-https://oha.to/oha-iptv/play/2682197388c9fb8e0149d2
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 13 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 13 |D
-https://oha.to/oha-iptv/play/273044178892f204bb51dd
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 14 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 14 |D
-https://oha.to/oha-iptv/play/2789130680c22aa66c13d
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 15 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 15 |D
-https://oha.to/oha-iptv/play/7717380127b2951cebc6f
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 16 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 16 |D
-https://oha.to/oha-iptv/play/178465671636225a50d27c
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 2 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 2 |D
-https://oha.to/oha-iptv/play/1414847611ca7b579d33af
 #EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 3 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 3 |D
 https://oha.to/oha-iptv/play/17650784753c3ca56b7293
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 4 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 4 |D
-https://oha.to/oha-iptv/play/3675531739eed3d7824387
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 5 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 5 |D
-https://oha.to/oha-iptv/play/3866361963326b6495d344
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 6 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 6 |D
-https://oha.to/oha-iptv/play/2715056827fd44fd9449a8
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 7 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 7 |D
-https://oha.to/oha-iptv/play/2629063435bea0b8bf6321
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 8 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 8 |D
-https://oha.to/oha-iptv/play/518309082cd651dca0911
-#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 360 HD 9 |D" tvg-logo="" group-title="Germany",EUROSPORT 360 HD 9 |D
-https://oha.to/oha-iptv/play/595914090845166066a0b
 #EXTINF:-1 tvg-id="" tvg-name="FASHIONTV |E" tvg-logo="" group-title="Germany",FASHIONTV |E
 https://oha.to/oha-iptv/play/62751568189bdf26d2f43
 #EXTINF:-1 tvg-id="" tvg-name="FC BAYERN |E" tvg-logo="https://logo.huhu.to/logo?c=1014819477.png" group-title="Germany",FC BAYERN |E
@@ -1048,8 +870,6 @@ https://oha.to/oha-iptv/play/3534948376c51376b15a04
 https://oha.to/oha-iptv/play/400853079589908fd814d6
 #EXTINF:-1 tvg-id="" tvg-name="FC BAYERN TV HD |D" tvg-logo="" group-title="Germany",FC BAYERN TV HD |D
 https://oha.to/oha-iptv/play/2176509151998d1da7f523
-#EXTINF:-1 tvg-id="" tvg-name="FEUERWEHRMANN SAM TV |D" tvg-logo="" group-title="Germany",FEUERWEHRMANN SAM TV |D
-https://oha.to/oha-iptv/play/3117831607a0213a499669
 #EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 ACTION |D" tvg-logo="" group-title="Germany",FILM 24/7 ACTION |D
 https://oha.to/oha-iptv/play/1331714550f4e1c31410af
 #EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 ARNOLD SCHWARZENEGGER |D" tvg-logo="" group-title="Germany",FILM 24/7 ARNOLD SCHWARZENEGGER |D
@@ -1060,6 +880,10 @@ https://oha.to/oha-iptv/play/8529251273e71b5c1929f
 https://oha.to/oha-iptv/play/2582400574ce2d8b25ddd2
 #EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 FILME 2023 5.1 |D" tvg-logo="" group-title="Germany",FILM 24/7 FILME 2023 5.1 |D
 https://oha.to/oha-iptv/play/1154657426811336a949b0
+#EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 FINAL DESTINATION |D" tvg-logo="" group-title="Germany",FILM 24/7 FINAL DESTINATION |D
+https://oha.to/oha-iptv/play/646114151fbbb3a99bbbd
+#EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 JASON STATHAM |D" tvg-logo="" group-title="Germany",FILM 24/7 JASON STATHAM |D
+https://oha.to/oha-iptv/play/3948538405cfab1b0e5ced
 #EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 JURASSIC PARK |D" tvg-logo="" group-title="Germany",FILM 24/7 JURASSIC PARK |D
 https://oha.to/oha-iptv/play/3526614641377c3b5c96d1
 #EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 MATRIX |D" tvg-logo="" group-title="Germany",FILM 24/7 MATRIX |D
@@ -1068,6 +892,8 @@ https://oha.to/oha-iptv/play/6634109330c79dcf82b39
 https://oha.to/oha-iptv/play/2661323987c2211bdedc89
 #EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 NETFLIX 2 |D" tvg-logo="" group-title="Germany",FILM 24/7 NETFLIX 2 |D
 https://oha.to/oha-iptv/play/364071680394bb33ad28a0
+#EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 NETFLIX ACTION |D" tvg-logo="" group-title="Germany",FILM 24/7 NETFLIX ACTION |D
+https://oha.to/oha-iptv/play/24304315344959a8d77c57
 #EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 NETFLIX LOVE |D" tvg-logo="" group-title="Germany",FILM 24/7 NETFLIX LOVE |D
 https://oha.to/oha-iptv/play/186510316ff7e77d592d3
 #EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 NETFLIX SCI-FI |D" tvg-logo="" group-title="Germany",FILM 24/7 NETFLIX SCI-FI |D
@@ -1082,16 +908,20 @@ https://oha.to/oha-iptv/play/10358667742c9f2180c1ca
 https://oha.to/oha-iptv/play/420533628a20d7a9425fd
 #EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 STAR WARS |D" tvg-logo="" group-title="Germany",FILM 24/7 STAR WARS |D
 https://oha.to/oha-iptv/play/24145251008f55356caf03
-#EXTINF:-1 tvg-id="" tvg-name="FILM 24/7 X-MEN |D" tvg-logo="" group-title="Germany",FILM 24/7 X-MEN |D
-https://oha.to/oha-iptv/play/242648732718a78f603ce1
 #EXTINF:-1 tvg-id="" tvg-name="FILM GOLD |E" tvg-logo="" group-title="Germany",FILM GOLD |E
 https://oha.to/oha-iptv/play/229400972469dd1bbb7b25
 #EXTINF:-1 tvg-id="" tvg-name="FILMAX KIDS 1 |D" tvg-logo="" group-title="Germany",FILMAX KIDS 1 |D
 https://oha.to/oha-iptv/play/17235906448204539b88f6
+#EXTINF:-1 tvg-id="" tvg-name="FILMAX KIDS 2 |D" tvg-logo="" group-title="Germany",FILMAX KIDS 2 |D
+https://oha.to/oha-iptv/play/5554578285a0f1e05a2b7
 #EXTINF:-1 tvg-id="" tvg-name="FILMAX KIDS 3 |D" tvg-logo="" group-title="Germany",FILMAX KIDS 3 |D
 https://oha.to/oha-iptv/play/477869204c4e7e024d7db
+#EXTINF:-1 tvg-id="" tvg-name="FILSTALWELLE TV |E" tvg-logo="" group-title="Germany",FILSTALWELLE TV |E
+https://oha.to/oha-iptv/play/80782541198717bc81048
 #EXTINF:-1 tvg-id="" tvg-name="FIX & FOXI |D" tvg-logo="" group-title="Germany",FIX & FOXI |D
 https://oha.to/oha-iptv/play/34107407984c797be8e4f9
+#EXTINF:-1 tvg-id="" tvg-name="FIX & FOXI |E" tvg-logo="https://logo.huhu.to/logo?c=3087933134.png" group-title="Germany",FIX & FOXI |E
+https://oha.to/oha-iptv/play/30879331347bee0170a4a1
 #EXTINF:-1 tvg-id="" tvg-name="FIX&FOXI |D" tvg-logo="" group-title="Germany",FIX&FOXI |D
 https://oha.to/oha-iptv/play/3567855153e259194942c4
 #EXTINF:-1 tvg-id="" tvg-name="FOLX |E" tvg-logo="https://logo.huhu.to/logo?c=1288161498.png" group-title="Germany",FOLX |E
@@ -1114,10 +944,8 @@ https://oha.to/oha-iptv/play/2761231087f8d3b2a96118
 https://oha.to/oha-iptv/play/75851195392a2f6d04ed4
 #EXTINF:-1 tvg-id="" tvg-name="FUSSBALL TV |H" tvg-logo="" group-title="Germany",FUSSBALL TV |H
 https://oha.to/oha-iptv/play/18090023360562abcb1ef9
-#EXTINF:-1 tvg-id="" tvg-name="FUSSBALL TV 1 |E" tvg-logo="" group-title="Germany",FUSSBALL TV 1 |E
-https://oha.to/oha-iptv/play/3617943990f07ca9ac8532
-#EXTINF:-1 tvg-id="" tvg-name="FUSSBALL TV 2 UHD |E" tvg-logo="" group-title="Germany",FUSSBALL TV 2 UHD |E
-https://oha.to/oha-iptv/play/105402393048877fdb6f81
+#EXTINF:-1 tvg-id="" tvg-name="FUSSBALL TV 3 UHD |E" tvg-logo="" group-title="Germany",FUSSBALL TV 3 UHD |E
+https://oha.to/oha-iptv/play/698889401a5142ae89a04
 #EXTINF:-1 tvg-id="" tvg-name="GEO HD |D" tvg-logo="" group-title="Germany",GEO HD |D
 https://oha.to/oha-iptv/play/14446447749e71fbdc9bc1
 #EXTINF:-1 tvg-id="" tvg-name="GEO TELEVISION HD |D" tvg-logo="" group-title="Germany",GEO TELEVISION HD |D
@@ -1126,6 +954,8 @@ https://oha.to/oha-iptv/play/291693091089e9efcdfc09
 https://oha.to/oha-iptv/play/39779192843e77f00b04e4
 #EXTINF:-1 tvg-id="" tvg-name="GEO TV HD |D" tvg-logo="" group-title="Germany",GEO TV HD |D
 https://oha.to/oha-iptv/play/15774595009b8f91a9bf54
+#EXTINF:-1 tvg-id="" tvg-name="GERMANY BESONDERE 1 |E" tvg-logo="" group-title="Germany",GERMANY BESONDERE 1 |E
+https://oha.to/oha-iptv/play/28151133139a5cef6b6493
 #EXTINF:-1 tvg-id="" tvg-name="GERMANY BESONDERE 10 |E" tvg-logo="" group-title="Germany",GERMANY BESONDERE 10 |E
 https://oha.to/oha-iptv/play/3558134430822fb491a9ae
 #EXTINF:-1 tvg-id="" tvg-name="GERMANY BESONDERE 11 |E" tvg-logo="" group-title="Germany",GERMANY BESONDERE 11 |E
@@ -1170,6 +1000,8 @@ https://oha.to/oha-iptv/play/1339475252086d65ee0ec0
 https://oha.to/oha-iptv/play/3203155178dae87e053ea8
 #EXTINF:-1 tvg-id="" tvg-name="GERMANY BOX KRIEGS |E" tvg-logo="" group-title="Germany",GERMANY BOX KRIEGS |E
 https://oha.to/oha-iptv/play/2885025777d8eb4c010d24
+#EXTINF:-1 tvg-id="" tvg-name="GERMANY BOX LIBIES |E" tvg-logo="" group-title="Germany",GERMANY BOX LIBIES |E
+https://oha.to/oha-iptv/play/29653030538f50f2b5a581
 #EXTINF:-1 tvg-id="" tvg-name="GERMANY BOX NETFLIX |E" tvg-logo="" group-title="Germany",GERMANY BOX NETFLIX |E
 https://oha.to/oha-iptv/play/1245356672b0c897b463b2
 #EXTINF:-1 tvg-id="" tvg-name="GERMANY BOX SCIENCE |E" tvg-logo="" group-title="Germany",GERMANY BOX SCIENCE |E
@@ -1240,18 +1072,12 @@ https://oha.to/oha-iptv/play/40343131292ef89e3ce998
 https://oha.to/oha-iptv/play/3578764950277438c71588
 #EXTINF:-1 tvg-id="" tvg-name="HR-FERNSEHEN HD |D" tvg-logo="" group-title="Germany",HR-FERNSEHEN HD |D
 https://oha.to/oha-iptv/play/1583736075dc1c6c628dd3
-#EXTINF:-1 tvg-id="" tvg-name="HSE |E" tvg-logo="https://logo.huhu.to/logo?c=1901642755.png" group-title="Germany",HSE |E
-https://oha.to/oha-iptv/play/190164275597c54784a7c4
 #EXTINF:-1 tvg-id="" tvg-name="HSE |H" tvg-logo="" group-title="Germany",HSE |H
 https://oha.to/oha-iptv/play/20766632836165568a35c
 #EXTINF:-1 tvg-id="" tvg-name="HSE 24 EXTRA |H" tvg-logo="" group-title="Germany",HSE 24 EXTRA |H
 https://oha.to/oha-iptv/play/34373488767b20e2cfbf5f
 #EXTINF:-1 tvg-id="" tvg-name="HSE 24 TREND |H" tvg-logo="" group-title="Germany",HSE 24 TREND |H
 https://oha.to/oha-iptv/play/2613532700416ecd452508
-#EXTINF:-1 tvg-id="" tvg-name="HSE 24 TV |D" tvg-logo="" group-title="Germany",HSE 24 TV |D
-https://oha.to/oha-iptv/play/2877260651523295a707a2
-#EXTINF:-1 tvg-id="" tvg-name="HSE EXTRA |E" tvg-logo="https://logo.huhu.to/logo?c=3970741463.png" group-title="Germany",HSE EXTRA |E
-https://oha.to/oha-iptv/play/3970741463ebe41a689983
 #EXTINF:-1 tvg-id="" tvg-name="HSE24 EXTRA |D" tvg-logo="" group-title="Germany",HSE24 EXTRA |D
 https://oha.to/oha-iptv/play/4231462316d620571ced40
 #EXTINF:-1 tvg-id="" tvg-name="ID INVESTIGATION DISCOVERY |D" tvg-logo="" group-title="Germany",ID INVESTIGATION DISCOVERY |D
@@ -1272,18 +1098,12 @@ https://oha.to/oha-iptv/play/30340790103b89c63d8290
 https://oha.to/oha-iptv/play/2097907981160dc651700d
 #EXTINF:-1 tvg-id="" tvg-name="JUNIOR |D" tvg-logo="" group-title="Germany",JUNIOR |D
 https://oha.to/oha-iptv/play/788796757b8feb68b9013
-#EXTINF:-1 tvg-id="" tvg-name="JUNIOR HD |D" tvg-logo="" group-title="Germany",JUNIOR HD |D
-https://oha.to/oha-iptv/play/1402056834bbc73ea43adb
 #EXTINF:-1 tvg-id="" tvg-name="JUST FISHING |E" tvg-logo="https://logo.huhu.to/logo?c=2079679053.png" group-title="Germany",JUST FISHING |E
 https://oha.to/oha-iptv/play/2079679053d4d2734b77da
-#EXTINF:-1 tvg-id="" tvg-name="JUWELO |E" tvg-logo="https://logo.huhu.to/logo?c=1082248748.png" group-title="Germany",JUWELO |E
-https://oha.to/oha-iptv/play/1082248748c4fed5879a38
 #EXTINF:-1 tvg-id="" tvg-name="JUWELO TV |H" tvg-logo="" group-title="Germany",JUWELO TV |H
 https://oha.to/oha-iptv/play/172795993602d4bd5f1fb4
 #EXTINF:-1 tvg-id="" tvg-name="K-TV |D" tvg-logo="" group-title="Germany",K-TV |D
 https://oha.to/oha-iptv/play/709698855f95030421f7a
-#EXTINF:-1 tvg-id="" tvg-name="K-TV |E" tvg-logo="https://logo.huhu.to/logo?c=2606677584.png" group-title="Germany",K-TV |E
-https://oha.to/oha-iptv/play/2606677584dbad2cc2b10f
 #EXTINF:-1 tvg-id="" tvg-name="KABEL 1 CLASSICS |D" tvg-logo="" group-title="Germany",KABEL 1 CLASSICS |D
 https://oha.to/oha-iptv/play/393928354062b9b0f5ec8f
 #EXTINF:-1 tvg-id="" tvg-name="KABEL 1 CLASSICS |H" tvg-logo="" group-title="Germany",KABEL 1 CLASSICS |H
@@ -1320,30 +1140,26 @@ https://oha.to/oha-iptv/play/2812937414201f70727d53
 https://oha.to/oha-iptv/play/42072546861f2eeb25c628
 #EXTINF:-1 tvg-id="" tvg-name="KANAL 5 |D" tvg-logo="" group-title="Germany",KANAL 5 |D
 https://oha.to/oha-iptv/play/10220148520767e0f5d69a
-#EXTINF:-1 tvg-id="" tvg-name="KANAL12 SPREMBERG TV |E" tvg-logo="" group-title="Germany",KANAL12 SPREMBERG TV |E
-https://oha.to/oha-iptv/play/2298389338ec2029f963c7
 #EXTINF:-1 tvg-id="" tvg-name="KAUFBEI TV |E" tvg-logo="" group-title="Germany",KAUFBEI TV |E
 https://oha.to/oha-iptv/play/2355981828e8a7a2cad9c9
 #EXTINF:-1 tvg-id="" tvg-name="KIDS 24/7 WEIHNACHTSMANN UND CO.KG |D" tvg-logo="" group-title="Germany",KIDS 24/7 WEIHNACHTSMANN UND CO.KG |D
 https://oha.to/oha-iptv/play/2270686150d76de6d0632d
 #EXTINF:-1 tvg-id="" tvg-name="KIKA |D" tvg-logo="" group-title="Germany",KIKA |D
 https://oha.to/oha-iptv/play/197897166174d1fc44f773
+#EXTINF:-1 tvg-id="" tvg-name="KIKA |E" tvg-logo="https://logo.huhu.to/logo?c=3303484794.png" group-title="Germany",KIKA |E
+https://oha.to/oha-iptv/play/3303484794a1bddcce3ef0
 #EXTINF:-1 tvg-id="" tvg-name="KIKA |H" tvg-logo="" group-title="Germany",KIKA |H
 https://oha.to/oha-iptv/play/3147695288ef568dab5e16
 #EXTINF:-1 tvg-id="" tvg-name="KIKA HD |D" tvg-logo="" group-title="Germany",KIKA HD |D
 https://oha.to/oha-iptv/play/1621245184157fc52d0c2
+#EXTINF:-1 tvg-id="" tvg-name="KIKA HEVC |D" tvg-logo="" group-title="Germany",KIKA HEVC |D
+https://oha.to/oha-iptv/play/3645283043cf763e72c80c
 #EXTINF:-1 tvg-id="" tvg-name="KINDERM RCHEN 1 |D" tvg-logo="" group-title="Germany",KINDERM RCHEN 1 |D
 https://oha.to/oha-iptv/play/31301546171812bfc42afb
-#EXTINF:-1 tvg-id="" tvg-name="KINDERM RCHEN 2 |D" tvg-logo="" group-title="Germany",KINDERM RCHEN 2 |D
-https://oha.to/oha-iptv/play/4247921833c96200911463
 #EXTINF:-1 tvg-id="" tvg-name="KINOWELT TV |E" tvg-logo="https://logo.huhu.to/logo?c=3932731827.png" group-title="Germany",KINOWELT TV |E
 https://oha.to/oha-iptv/play/39327318272dd422a24ef9
 #EXTINF:-1 tvg-id="" tvg-name="KINOWELT TV |H" tvg-logo="" group-title="Germany",KINOWELT TV |H
 https://oha.to/oha-iptv/play/148841794569551dc43169
-#EXTINF:-1 tvg-id="" tvg-name="KINOWELTTV |D" tvg-logo="" group-title="Germany",KINOWELTTV |D
-https://oha.to/oha-iptv/play/8501744949967f2d7909b
-#EXTINF:-1 tvg-id="" tvg-name="KINOWELTTV HD |D" tvg-logo="" group-title="Germany",KINOWELTTV HD |D
-https://oha.to/oha-iptv/play/155764354730f8a784c35f
 #EXTINF:-1 tvg-id="" tvg-name="KRONE HIT TV |H" tvg-logo="" group-title="Germany",KRONE HIT TV |H
 https://oha.to/oha-iptv/play/1528334905f7bad3e82dc2
 #EXTINF:-1 tvg-id="" tvg-name="KULTUR MD |E" tvg-logo="https://logo.huhu.to/logo?c=636744481.png" group-title="Germany",KULTUR MD |E
@@ -1418,10 +1234,6 @@ https://oha.to/oha-iptv/play/2398423057cce5a579f71f
 https://oha.to/oha-iptv/play/175542991890a4eeb4de6e
 #EXTINF:-1 tvg-id="" tvg-name="MAGENTA SPORT 11 HD |D" tvg-logo="" group-title="Germany",MAGENTA SPORT 11 HD |D
 https://oha.to/oha-iptv/play/3048718386f650877c3a3b
-#EXTINF:-1 tvg-id="" tvg-name="MAGENTA SPORT 12 |E" tvg-logo="https://logo.huhu.to/logo?c=788645582.png" group-title="Germany",MAGENTA SPORT 12 |E
-https://oha.to/oha-iptv/play/788645582676b6cf17217
-#EXTINF:-1 tvg-id="" tvg-name="MAGENTA SPORT 12 |H" tvg-logo="" group-title="Germany",MAGENTA SPORT 12 |H
-https://oha.to/oha-iptv/play/3474801522b493b3bac741
 #EXTINF:-1 tvg-id="" tvg-name="MAGENTA SPORT 12 HD |D" tvg-logo="" group-title="Germany",MAGENTA SPORT 12 HD |D
 https://oha.to/oha-iptv/play/99357691322d2e11b614f
 #EXTINF:-1 tvg-id="" tvg-name="MAGENTA SPORT 13 |E" tvg-logo="https://logo.huhu.to/logo?c=308408190.png" group-title="Germany",MAGENTA SPORT 13 |E
@@ -1508,8 +1320,6 @@ https://oha.to/oha-iptv/play/2619195405b6c5eae0ba4f
 https://oha.to/oha-iptv/play/2616132465cd40449389da
 #EXTINF:-1 tvg-id="" tvg-name="MASCHA UND DER BAR |D" tvg-logo="" group-title="Germany",MASCHA UND DER BAR |D
 https://oha.to/oha-iptv/play/234577386367bbe3ee1f5
-#EXTINF:-1 tvg-id="" tvg-name="MASHA UND DER B R |D" tvg-logo="" group-title="Germany",MASHA UND DER B R |D
-https://oha.to/oha-iptv/play/240387588082e566e7137a
 #EXTINF:-1 tvg-id="" tvg-name="MAX KINO |D" tvg-logo="" group-title="Germany",MAX KINO |D
 https://oha.to/oha-iptv/play/3472371261deb5f4f1ae41
 #EXTINF:-1 tvg-id="" tvg-name="MAX KINO 2 |D" tvg-logo="" group-title="Germany",MAX KINO 2 |D
@@ -1524,8 +1334,6 @@ https://oha.to/oha-iptv/play/6890986753afc4385b99a
 https://oha.to/oha-iptv/play/639943242b1118f0ca8a5
 #EXTINF:-1 tvg-id="" tvg-name="MDR |H" tvg-logo="" group-title="Germany",MDR |H
 https://oha.to/oha-iptv/play/24544487820590acd219ef
-#EXTINF:-1 tvg-id="" tvg-name="MDR FERNSEHEN SACHSEN ANHALT |E" tvg-logo="https://logo.huhu.to/logo?c=3050571507.png" group-title="Germany",MDR FERNSEHEN SACHSEN ANHALT |E
-https://oha.to/oha-iptv/play/3050571507a2b8b1544cd8
 #EXTINF:-1 tvg-id="" tvg-name="MDR HD |D" tvg-logo="" group-title="Germany",MDR HD |D
 https://oha.to/oha-iptv/play/29860925027d85adc1b6d9
 #EXTINF:-1 tvg-id="" tvg-name="MIRACULOUS |D" tvg-logo="" group-title="Germany",MIRACULOUS |D
@@ -1550,8 +1358,6 @@ https://oha.to/oha-iptv/play/3305845415ab739400493
 https://oha.to/oha-iptv/play/925259f8f320bf65f8
 #EXTINF:-1 tvg-id="" tvg-name="MOTORVISION TV HD |D" tvg-logo="" group-title="Germany",MOTORVISION TV HD |D
 https://oha.to/oha-iptv/play/38212574830b7b3ee2f785
-#EXTINF:-1 tvg-id="" tvg-name="MOVIEDOME |E" tvg-logo="" group-title="Germany",MOVIEDOME |E
-https://oha.to/oha-iptv/play/28811469035eab8f53d2e6
 #EXTINF:-1 tvg-id="" tvg-name="MR BEAN |E" tvg-logo="" group-title="Germany",MR BEAN |E
 https://oha.to/oha-iptv/play/1611560631b43564aab80e
 #EXTINF:-1 tvg-id="" tvg-name="MR. BEAN |D" tvg-logo="" group-title="Germany",MR. BEAN |D
@@ -1582,12 +1388,6 @@ https://oha.to/oha-iptv/play/18252079116058c0a544ea
 https://oha.to/oha-iptv/play/2351226398fdace091e5a
 #EXTINF:-1 tvg-id="" tvg-name="MTV MUSIC 24 |D" tvg-logo="" group-title="Germany",MTV MUSIC 24 |D
 https://oha.to/oha-iptv/play/22548346648f1d9a13ceae
-#EXTINF:-1 tvg-id="" tvg-name="MUENCHEN |D" tvg-logo="" group-title="Germany",MUENCHEN |D
-https://oha.to/oha-iptv/play/3021144168a55c58741b76
-#EXTINF:-1 tvg-id="" tvg-name="MÜNCHEN TV |E" tvg-logo="https://logo.huhu.to/logo?c=1640371259.png" group-title="Germany",MÜNCHEN TV |E
-https://oha.to/oha-iptv/play/164037125936fd01dc9f3b
-#EXTINF:-1 tvg-id="" tvg-name="MUSIK |D" tvg-logo="" group-title="Germany",MUSIK |D
-https://oha.to/oha-iptv/play/3030555861c2262ab94d31
 #EXTINF:-1 tvg-id="" tvg-name="MYTEAMTV 1 |E" tvg-logo="" group-title="Germany",MYTEAMTV 1 |E
 https://oha.to/oha-iptv/play/4637506730070d440364a
 #EXTINF:-1 tvg-id="" tvg-name="MYTEAMTV 10 |E" tvg-logo="" group-title="Germany",MYTEAMTV 10 |E
@@ -1606,10 +1406,10 @@ https://oha.to/oha-iptv/play/128013201268cd547840ce
 https://oha.to/oha-iptv/play/200096124d959f99d44be
 #EXTINF:-1 tvg-id="" tvg-name="MYTEAMTV 17 |E" tvg-logo="" group-title="Germany",MYTEAMTV 17 |E
 https://oha.to/oha-iptv/play/9152145407c71730cb412
+#EXTINF:-1 tvg-id="" tvg-name="MYTEAMTV 18 |E" tvg-logo="" group-title="Germany",MYTEAMTV 18 |E
+https://oha.to/oha-iptv/play/3034416925a86fa2980c5b
 #EXTINF:-1 tvg-id="" tvg-name="MYTEAMTV 2 |E" tvg-logo="" group-title="Germany",MYTEAMTV 2 |E
 https://oha.to/oha-iptv/play/1543781569f61e7af3be93
-#EXTINF:-1 tvg-id="" tvg-name="MYTEAMTV 3 |E" tvg-logo="" group-title="Germany",MYTEAMTV 3 |E
-https://oha.to/oha-iptv/play/1633949041ef1e7b22c94d
 #EXTINF:-1 tvg-id="" tvg-name="MYTEAMTV 4 |E" tvg-logo="" group-title="Germany",MYTEAMTV 4 |E
 https://oha.to/oha-iptv/play/35445005777ec78d012ed8
 #EXTINF:-1 tvg-id="" tvg-name="MYTEAMTV 5 |E" tvg-logo="" group-title="Germany",MYTEAMTV 5 |E
@@ -1632,8 +1432,6 @@ https://oha.to/oha-iptv/play/3447272825fbcc1b3cbee9
 https://oha.to/oha-iptv/play/2633164625b86e34821755
 #EXTINF:-1 tvg-id="" tvg-name="N-TV RAW |D" tvg-logo="" group-title="Germany",N-TV RAW |D
 https://oha.to/oha-iptv/play/8674162366e5c479e0741
-#EXTINF:-1 tvg-id="" tvg-name="N24 DOKU |E" tvg-logo="https://logo.huhu.to/logo?c=1567866372.png" group-title="Germany",N24 DOKU |E
-https://oha.to/oha-iptv/play/156786637268eec1417dba
 #EXTINF:-1 tvg-id="" tvg-name="N24 DOKU |H" tvg-logo="" group-title="Germany",N24 DOKU |H
 https://oha.to/oha-iptv/play/1521199376324ca05a8f42
 #EXTINF:-1 tvg-id="" tvg-name="NACHRICHTEN |D" tvg-logo="" group-title="Germany",NACHRICHTEN |D
@@ -1666,6 +1464,8 @@ https://oha.to/oha-iptv/play/17751615241a5488a6995f
 https://oha.to/oha-iptv/play/3075234147a3057fde7e36
 #EXTINF:-1 tvg-id="" tvg-name="NAT GEO WILD HD+ |D" tvg-logo="" group-title="Germany",NAT GEO WILD HD+ |D
 https://oha.to/oha-iptv/play/21368565724b789450567b
+#EXTINF:-1 tvg-id="" tvg-name="NAT GEO WILD HEVC |D" tvg-logo="https://logo.huhu.to/logo?c=3217400958.png" group-title="Germany",NAT GEO WILD HEVC |D
+https://oha.to/oha-iptv/play/32174009580a4b5c86fda3
 #EXTINF:-1 tvg-id="" tvg-name="NAT GEO WILD RAW |D" tvg-logo="https://logo.huhu.to/logo?c=3491530753.png" group-title="Germany",NAT GEO WILD RAW |D
 https://oha.to/oha-iptv/play/3491530753d8d0e7a66b04
 #EXTINF:-1 tvg-id="" tvg-name="NATGEO HD |D" tvg-logo="" group-title="Germany",NATGEO HD |D
@@ -1690,8 +1490,6 @@ https://oha.to/oha-iptv/play/403583881339c67175bec2
 https://oha.to/oha-iptv/play/2442471730e29de8968117
 #EXTINF:-1 tvg-id="" tvg-name="NICK JR. HD |D" tvg-logo="" group-title="Germany",NICK JR. HD |D
 https://oha.to/oha-iptv/play/20752235477d0fff8e34c0
-#EXTINF:-1 tvg-id="" tvg-name="NICK JUNIOR |E" tvg-logo="https://logo.huhu.to/logo?c=3564160163.png" group-title="Germany",NICK JUNIOR |E
-https://oha.to/oha-iptv/play/35641601637671a3ba5422
 #EXTINF:-1 tvg-id="" tvg-name="NICK.JR. |D" tvg-logo="" group-title="Germany",NICK.JR. |D
 https://oha.to/oha-iptv/play/207148254512d4184bbd7b
 #EXTINF:-1 tvg-id="" tvg-name="NICK/COMEDY CENTRAL+1 |D" tvg-logo="" group-title="Germany",NICK/COMEDY CENTRAL+1 |D
@@ -1726,12 +1524,12 @@ https://oha.to/oha-iptv/play/855045177d296751765cc
 https://oha.to/oha-iptv/play/20774648683e63fd5b19fc
 #EXTINF:-1 tvg-id="" tvg-name="NITRO |H" tvg-logo="" group-title="Germany",NITRO |H
 https://oha.to/oha-iptv/play/3711367433692ab3f9593
+#EXTINF:-1 tvg-id="" tvg-name="NITRO HD |D" tvg-logo="" group-title="Germany",NITRO HD |D
+https://oha.to/oha-iptv/play/4230071189d9c364b8611e
 #EXTINF:-1 tvg-id="" tvg-name="NITRO HD+ |D" tvg-logo="" group-title="Germany",NITRO HD+ |D
 https://oha.to/oha-iptv/play/866199729ff892c12ce58
 #EXTINF:-1 tvg-id="" tvg-name="NITRO HEVC (BACKUP) |D" tvg-logo="" group-title="Germany",NITRO HEVC (BACKUP) |D
 https://oha.to/oha-iptv/play/429612901cbb33c9b68e4
-#EXTINF:-1 tvg-id="" tvg-name="NITRO HEVC |D" tvg-logo="" group-title="Germany",NITRO HEVC |D
-https://oha.to/oha-iptv/play/30851987648920527e11c1
 #EXTINF:-1 tvg-id="" tvg-name="NITRO RAW |D" tvg-logo="" group-title="Germany",NITRO RAW |D
 https://oha.to/oha-iptv/play/26319563001fbbf3b5e228
 #EXTINF:-1 tvg-id="" tvg-name="NOA 4 HAMBURG |E" tvg-logo="https://logo.huhu.to/logo?c=2741142705.png" group-title="Germany",NOA 4 HAMBURG |E
@@ -1750,6 +1548,8 @@ https://oha.to/oha-iptv/play/15891356774342e9421b30
 https://oha.to/oha-iptv/play/1499487785137b607a4794
 #EXTINF:-1 tvg-id="" tvg-name="NTV (BACKUP) |D" tvg-logo="" group-title="Germany",NTV (BACKUP) |D
 https://oha.to/oha-iptv/play/26528131462c29c42b17c2
+#EXTINF:-1 tvg-id="" tvg-name="NTV |D" tvg-logo="" group-title="Germany",NTV |D
+https://oha.to/oha-iptv/play/3784998028ac3492e1b4c2
 #EXTINF:-1 tvg-id="" tvg-name="NTV HD (BACKUP) |D" tvg-logo="" group-title="Germany",NTV HD (BACKUP) |D
 https://oha.to/oha-iptv/play/17990367881db5fe6089e2
 #EXTINF:-1 tvg-id="" tvg-name="NTV HD |D" tvg-logo="" group-title="Germany",NTV HD |D
@@ -1760,22 +1560,14 @@ https://oha.to/oha-iptv/play/636855243d0b167c4db30
 https://oha.to/oha-iptv/play/207640448663f427f12c91
 #EXTINF:-1 tvg-id="" tvg-name="OBERPFALZ TV |H" tvg-logo="" group-title="Germany",OBERPFALZ TV |H
 https://oha.to/oha-iptv/play/3088262763c8e7e74598b8
-#EXTINF:-1 tvg-id="" tvg-name="OF TV OFFENBACH |E" tvg-logo="https://logo.huhu.to/logo?c=1027321034.png" group-title="Germany",OF TV OFFENBACH |E
-https://oha.to/oha-iptv/play/10273210347f7e0c22499f
 #EXTINF:-1 tvg-id="" tvg-name="OFFENER KANAL MAGDEBURG |E" tvg-logo="https://logo.huhu.to/logo?c=934282597.png" group-title="Germany",OFFENER KANAL MAGDEBURG |E
 https://oha.to/oha-iptv/play/934282597b196cbc9af1e
-#EXTINF:-1 tvg-id="" tvg-name="OK 54 |E" tvg-logo="https://logo.huhu.to/logo?c=2908327966.png" group-title="Germany",OK 54 |E
-https://oha.to/oha-iptv/play/2908327966f7b68288a241
 #EXTINF:-1 tvg-id="" tvg-name="OK DESSAU |E" tvg-logo="" group-title="Germany",OK DESSAU |E
 https://oha.to/oha-iptv/play/3937129554038bf72e14e1
 #EXTINF:-1 tvg-id="" tvg-name="OK DESSAU |H" tvg-logo="" group-title="Germany",OK DESSAU |H
 https://oha.to/oha-iptv/play/3903816526f0c5b2b024b0
 #EXTINF:-1 tvg-id="" tvg-name="OK FLENSBURG |E" tvg-logo="" group-title="Germany",OK FLENSBURG |E
 https://oha.to/oha-iptv/play/41799375491bd42740fd08
-#EXTINF:-1 tvg-id="" tvg-name="OK KAISERSLAUTERN |E" tvg-logo="https://logo.huhu.to/logo?c=1122893142.png" group-title="Germany",OK KAISERSLAUTERN |E
-https://oha.to/oha-iptv/play/1122893142aa38b54c3985
-#EXTINF:-1 tvg-id="" tvg-name="OK KASSEL |E" tvg-logo="https://logo.huhu.to/logo?c=2955766070.png" group-title="Germany",OK KASSEL |E
-https://oha.to/oha-iptv/play/2955766070b1e83d2e80ba
 #EXTINF:-1 tvg-id="" tvg-name="OK KIEL |E" tvg-logo="https://logo.huhu.to/logo?c=3664184701.png" group-title="Germany",OK KIEL |E
 https://oha.to/oha-iptv/play/3664184701a528f4cf061f
 #EXTINF:-1 tvg-id="" tvg-name="OK LUDWIGSHAFEN |E" tvg-logo="https://logo.huhu.to/logo?c=3375184456.png" group-title="Germany",OK LUDWIGSHAFEN |E
@@ -1826,18 +1618,16 @@ https://oha.to/oha-iptv/play/420378349719952e3dcb15
 https://oha.to/oha-iptv/play/2539398282e66dd8b5e1a1
 #EXTINF:-1 tvg-id="" tvg-name="ORF 2 HD |D" tvg-logo="" group-title="Germany",ORF 2 HD |D
 https://oha.to/oha-iptv/play/5374573308a0f20e13e72
-#EXTINF:-1 tvg-id="" tvg-name="ORF 2 HEVC |D" tvg-logo="" group-title="Germany",ORF 2 HEVC |D
-https://oha.to/oha-iptv/play/1023347674f33bc38e32b0
 #EXTINF:-1 tvg-id="" tvg-name="ORF 3 |E" tvg-logo="https://logo.huhu.to/logo?c=3354430713.png" group-title="Germany",ORF 3 |E
 https://oha.to/oha-iptv/play/3354430713b0f1d4585078
-#EXTINF:-1 tvg-id="" tvg-name="ORF 3 HEVC |D" tvg-logo="" group-title="Germany",ORF 3 HEVC |D
-https://oha.to/oha-iptv/play/3544015076549b1785307c
 #EXTINF:-1 tvg-id="" tvg-name="ORF III |D" tvg-logo="" group-title="Germany",ORF III |D
 https://oha.to/oha-iptv/play/27988137393180baa9babd
 #EXTINF:-1 tvg-id="" tvg-name="ORF SPORT |D" tvg-logo="" group-title="Germany",ORF SPORT |D
 https://oha.to/oha-iptv/play/4459787626a967f96f832
 #EXTINF:-1 tvg-id="" tvg-name="ORF SPORT+ |E" tvg-logo="https://logo.huhu.to/logo?c=3440003439.png" group-title="Germany",ORF SPORT+ |E
 https://oha.to/oha-iptv/play/34400034394e0e35ae0368
+#EXTINF:-1 tvg-id="" tvg-name="ORF SPORT+ |H" tvg-logo="" group-title="Germany",ORF SPORT+ |H
+https://oha.to/oha-iptv/play/32516531212c30a938210d
 #EXTINF:-1 tvg-id="" tvg-name="ORF SPORT+ RAW |D" tvg-logo="" group-title="Germany",ORF SPORT+ RAW |D
 https://oha.to/oha-iptv/play/19601681543bc92b4c88e9
 #EXTINF:-1 tvg-id="" tvg-name="ORF1 RAW |D" tvg-logo="" group-title="Germany",ORF1 RAW |D
@@ -1862,8 +1652,6 @@ https://oha.to/oha-iptv/play/31716222750724bb03e712
 https://oha.to/oha-iptv/play/1724125520e201081f4b12
 #EXTINF:-1 tvg-id="" tvg-name="PHOENIX HD |D" tvg-logo="" group-title="Germany",PHOENIX HD |D
 https://oha.to/oha-iptv/play/215481388dd383119b8de
-#EXTINF:-1 tvg-id="" tvg-name="PJ MASKS |D" tvg-logo="" group-title="Germany",PJ MASKS |D
-https://oha.to/oha-iptv/play/242324750054b16e6677c8
 #EXTINF:-1 tvg-id="" tvg-name="PLANET |E" tvg-logo="" group-title="Germany",PLANET |E
 https://oha.to/oha-iptv/play/41693143469c145d170956
 #EXTINF:-1 tvg-id="" tvg-name="PLANET |H" tvg-logo="" group-title="Germany",PLANET |H
@@ -1876,16 +1664,12 @@ https://oha.to/oha-iptv/play/9531979595b4787addf47
 https://oha.to/oha-iptv/play/2331015575505c4e422509
 #EXTINF:-1 tvg-id="" tvg-name="POPCORN SELECT 5 |E" tvg-logo="" group-title="Germany",POPCORN SELECT 5 |E
 https://oha.to/oha-iptv/play/307968823120dec598cb3c
-#EXTINF:-1 tvg-id="" tvg-name="POPCORN SELECT 6 |E" tvg-logo="" group-title="Germany",POPCORN SELECT 6 |E
-https://oha.to/oha-iptv/play/402968856789092ba8e1f3
 #EXTINF:-1 tvg-id="" tvg-name="POPCORN SELECT 7 |E" tvg-logo="" group-title="Germany",POPCORN SELECT 7 |E
 https://oha.to/oha-iptv/play/34445729993f310e4065ed
-#EXTINF:-1 tvg-id="" tvg-name="POPCORN SELECT 9 |E" tvg-logo="" group-title="Germany",POPCORN SELECT 9 |E
-https://oha.to/oha-iptv/play/1918942502049e991a6d6d
-#EXTINF:-1 tvg-id="" tvg-name="PRIME |E" tvg-logo="" group-title="Germany",PRIME |E
-https://oha.to/oha-iptv/play/215125001141bbd45a6c18
 #EXTINF:-1 tvg-id="" tvg-name="PRIME EVENT INFO |E" tvg-logo="" group-title="Germany",PRIME EVENT INFO |E
 https://oha.to/oha-iptv/play/3591704346fb023ddb4093
+#EXTINF:-1 tvg-id="" tvg-name="PRO 7 |H" tvg-logo="" group-title="Germany",PRO 7 |H
+https://oha.to/oha-iptv/play/31099052894d1b1422ed69
 #EXTINF:-1 tvg-id="" tvg-name="PRO 7 FUN |H" tvg-logo="" group-title="Germany",PRO 7 FUN |H
 https://oha.to/oha-iptv/play/3075656047512167da8984
 #EXTINF:-1 tvg-id="" tvg-name="PRO 7 FUN HD |D" tvg-logo="" group-title="Germany",PRO 7 FUN HD |D
@@ -1944,30 +1728,20 @@ https://oha.to/oha-iptv/play/191365330409a857cc1075
 https://oha.to/oha-iptv/play/28499652911ba6fa093be0
 #EXTINF:-1 tvg-id="" tvg-name="QVC |H" tvg-logo="" group-title="Germany",QVC |H
 https://oha.to/oha-iptv/play/5648551909fc4772cd8e6
-#EXTINF:-1 tvg-id="" tvg-name="QVC 2 HD |D" tvg-logo="" group-title="Germany",QVC 2 HD |D
-https://oha.to/oha-iptv/play/2479977622da51bd1fd8e6
+#EXTINF:-1 tvg-id="" tvg-name="QVC GERMANY |E" tvg-logo="" group-title="Germany",QVC GERMANY |E
+https://oha.to/oha-iptv/play/1075168802bbdcf28aab84
 #EXTINF:-1 tvg-id="" tvg-name="QVC LIVE |E" tvg-logo="https://logo.huhu.to/logo?c=3103399834.png" group-title="Germany",QVC LIVE |E
 https://oha.to/oha-iptv/play/3103399834962e70d5260a
 #EXTINF:-1 tvg-id="" tvg-name="QVC LIVE HD |D" tvg-logo="" group-title="Germany",QVC LIVE HD |D
 https://oha.to/oha-iptv/play/1663642536c82f9affb49e
-#EXTINF:-1 tvg-id="" tvg-name="QVC STYLE |E" tvg-logo="https://logo.huhu.to/logo?c=2329292777.png" group-title="Germany",QVC STYLE |E
-https://oha.to/oha-iptv/play/23292927771537f34bc72c
 #EXTINF:-1 tvg-id="" tvg-name="QVC ZWEI |H" tvg-logo="" group-title="Germany",QVC ZWEI |H
 https://oha.to/oha-iptv/play/19234351419f9c1d8454ec
 #EXTINF:-1 tvg-id="" tvg-name="RADIO BREMEN FERNSEHEN |E" tvg-logo="" group-title="Germany",RADIO BREMEN FERNSEHEN |E
 https://oha.to/oha-iptv/play/7276554422f266e19f431
-#EXTINF:-1 tvg-id="" tvg-name="RADIO WASER TV BREMEN |E" tvg-logo="https://logo.huhu.to/logo?c=2733668870.png" group-title="Germany",RADIO WASER TV BREMEN |E
-https://oha.to/oha-iptv/play/273366887092fa23dc13e1
 #EXTINF:-1 tvg-id="" tvg-name="RAKUTEN TV ACTION MOVIES GERMANY |E" tvg-logo="" group-title="Germany",RAKUTEN TV ACTION MOVIES GERMANY |E
 https://oha.to/oha-iptv/play/233231403136d369b10e8
-#EXTINF:-1 tvg-id="" tvg-name="RAKUTEN TV COMEDY MOVIES GERMANY |E" tvg-logo="" group-title="Germany",RAKUTEN TV COMEDY MOVIES GERMANY |E
-https://oha.to/oha-iptv/play/1132001382755ddbfcad6
-#EXTINF:-1 tvg-id="" tvg-name="RAKUTEN TV CRIME SERIES GERMANY |E" tvg-logo="" group-title="Germany",RAKUTEN TV CRIME SERIES GERMANY |E
-https://oha.to/oha-iptv/play/328936121381719a309add
 #EXTINF:-1 tvg-id="" tvg-name="RAKUTEN TV DRAMA MOVIES GERMANY |E" tvg-logo="" group-title="Germany",RAKUTEN TV DRAMA MOVIES GERMANY |E
 https://oha.to/oha-iptv/play/3542781020fee6837079fc
-#EXTINF:-1 tvg-id="" tvg-name="RAKUTEN TV FAMILY MOVIES GERMANY |E" tvg-logo="" group-title="Germany",RAKUTEN TV FAMILY MOVIES GERMANY |E
-https://oha.to/oha-iptv/play/4205397095679abdb436b7
 #EXTINF:-1 tvg-id="" tvg-name="RAKUTEN TV ROMANCE MOVIES GERMANY |E" tvg-logo="" group-title="Germany",RAKUTEN TV ROMANCE MOVIES GERMANY |E
 https://oha.to/oha-iptv/play/14900319017000b6b3fde7
 #EXTINF:-1 tvg-id="" tvg-name="RAKUTEN TV THRILLERS GERMANY |E" tvg-logo="" group-title="Germany",RAKUTEN TV THRILLERS GERMANY |E
@@ -1976,8 +1750,6 @@ https://oha.to/oha-iptv/play/3307243857d1589f8f450
 https://oha.to/oha-iptv/play/1574848913bc5d9ccfd4e1
 #EXTINF:-1 tvg-id="" tvg-name="RAN 1 |E" tvg-logo="https://logo.huhu.to/logo?c=560202256.png" group-title="Germany",RAN 1 |E
 https://oha.to/oha-iptv/play/5602022568a84f0f3f5fd
-#EXTINF:-1 tvg-id="" tvg-name="RBB |H" tvg-logo="" group-title="Germany",RBB |H
-https://oha.to/oha-iptv/play/304325893489395c43063b
 #EXTINF:-1 tvg-id="" tvg-name="RBB HD |D" tvg-logo="" group-title="Germany",RBB HD |D
 https://oha.to/oha-iptv/play/176112974652e9be4bdb5a
 #EXTINF:-1 tvg-id="" tvg-name="RBW |H" tvg-logo="" group-title="Germany",RBW |H
@@ -2002,16 +1774,12 @@ https://oha.to/oha-iptv/play/846890814125c9d25a41
 https://oha.to/oha-iptv/play/3597005969ed77b482490d
 #EXTINF:-1 tvg-id="" tvg-name="RFO ROSENHEIM |E" tvg-logo="https://logo.huhu.to/logo?c=2382176259.png" group-title="Germany",RFO ROSENHEIM |E
 https://oha.to/oha-iptv/play/2382176259a8e66ce178ac
-#EXTINF:-1 tvg-id="" tvg-name="RHEINLOKAL |E" tvg-logo="" group-title="Germany",RHEINLOKAL |E
-https://oha.to/oha-iptv/play/3707168188b2ec142d81b1
-#EXTINF:-1 tvg-id="" tvg-name="RHEINMAIN TV |E" tvg-logo="https://logo.huhu.to/logo?c=3556880534.png" group-title="Germany",RHEINMAIN TV |E
-https://oha.to/oha-iptv/play/35568805341f6d11c8b127
 #EXTINF:-1 tvg-id="" tvg-name="RIC |E" tvg-logo="https://logo.huhu.to/logo?c=2684081118.png" group-title="Germany",RIC |E
 https://oha.to/oha-iptv/play/26840811180deaf6e0e932
 #EXTINF:-1 tvg-id="" tvg-name="RIVER MONSTERS |E" tvg-logo="" group-title="Germany",RIVER MONSTERS |E
 https://oha.to/oha-iptv/play/2698399676b73fafcb1ec8
-#EXTINF:-1 tvg-id="" tvg-name="ROCK ANTENNE |D" tvg-logo="" group-title="Germany",ROCK ANTENNE |D
-https://oha.to/oha-iptv/play/4256109354d942e51d8021
+#EXTINF:-1 tvg-id="" tvg-name="RNF |D" tvg-logo="" group-title="Germany",RNF |D
+https://oha.to/oha-iptv/play/2202614857caced6aca314
 #EXTINF:-1 tvg-id="" tvg-name="ROCKY CHANNEL |E" tvg-logo="" group-title="Germany",ROCKY CHANNEL |E
 https://oha.to/oha-iptv/play/16422203470e1a25576136
 #EXTINF:-1 tvg-id="" tvg-name="ROMANCE TV (BACKUP) |D" tvg-logo="" group-title="Germany",ROMANCE TV (BACKUP) |D
@@ -2026,6 +1794,18 @@ https://oha.to/oha-iptv/play/29372990042454c4a14c4e
 https://oha.to/oha-iptv/play/421157889976acbc7aaa20
 #EXTINF:-1 tvg-id="" tvg-name="RT DE |E" tvg-logo="https://logo.huhu.to/logo?c=1367409060.png" group-title="Germany",RT DE |E
 https://oha.to/oha-iptv/play/1367409060fba47d6e0604
+#EXTINF:-1 tvg-id="" tvg-name="RTL 2 HD |D" tvg-logo="" group-title="Germany",RTL 2 HD |D
+https://oha.to/oha-iptv/play/12944845223bf68bc37f5c
+#EXTINF:-1 tvg-id="" tvg-name="RTL 2 HD+ (BACKUP) |D" tvg-logo="" group-title="Germany",RTL 2 HD+ (BACKUP) |D
+https://oha.to/oha-iptv/play/21660148183b9607a6e002
+#EXTINF:-1 tvg-id="" tvg-name="RTL 2 HD+ |D" tvg-logo="" group-title="Germany",RTL 2 HD+ |D
+https://oha.to/oha-iptv/play/1758367531e11a109c088a
+#EXTINF:-1 tvg-id="" tvg-name="RTL 2 RAW |D" tvg-logo="" group-title="Germany",RTL 2 RAW |D
+https://oha.to/oha-iptv/play/3348091094cffa114cfe19
+#EXTINF:-1 tvg-id="" tvg-name="RTL AUSTRIA |D" tvg-logo="" group-title="Germany",RTL AUSTRIA |D
+https://oha.to/oha-iptv/play/3229717765952efbe012b9
+#EXTINF:-1 tvg-id="" tvg-name="RTL COMEDY |E" tvg-logo="" group-title="Germany",RTL COMEDY |E
+https://oha.to/oha-iptv/play/165879261365822dd18630
 #EXTINF:-1 tvg-id="" tvg-name="RTL CRIME |D" tvg-logo="" group-title="Germany",RTL CRIME |D
 https://oha.to/oha-iptv/play/3323550976c0b7e0049288
 #EXTINF:-1 tvg-id="" tvg-name="RTL CRIME |E" tvg-logo="https://logo.huhu.to/logo?c=2398236131.png" group-title="Germany",RTL CRIME |E
@@ -2042,6 +1822,8 @@ https://oha.to/oha-iptv/play/339544109838464776c78
 https://oha.to/oha-iptv/play/50888639688be160b0dd0
 #EXTINF:-1 tvg-id="" tvg-name="RTL HD (BACKUP) |D" tvg-logo="" group-title="Germany",RTL HD (BACKUP) |D
 https://oha.to/oha-iptv/play/31843579493afa821d4285
+#EXTINF:-1 tvg-id="" tvg-name="RTL HD |D" tvg-logo="" group-title="Germany",RTL HD |D
+https://oha.to/oha-iptv/play/272895919520a1e29576cf
 #EXTINF:-1 tvg-id="" tvg-name="RTL HD+ (BACKUP) |D" tvg-logo="" group-title="Germany",RTL HD+ (BACKUP) |D
 https://oha.to/oha-iptv/play/20064882561083b7b7ef75
 #EXTINF:-1 tvg-id="" tvg-name="RTL HD+ |D" tvg-logo="" group-title="Germany",RTL HD+ |D
@@ -2086,8 +1868,6 @@ https://oha.to/oha-iptv/play/2324281648ecbafcb271a
 https://oha.to/oha-iptv/play/1239232735690622dad633
 #EXTINF:-1 tvg-id="" tvg-name="RTL SHOPPING QUEEN |E" tvg-logo="" group-title="Germany",RTL SHOPPING QUEEN |E
 https://oha.to/oha-iptv/play/1414581667791d53b5be71
-#EXTINF:-1 tvg-id="" tvg-name="RTL UP |E" tvg-logo="https://logo.huhu.to/logo?c=1572144716.png" group-title="Germany",RTL UP |E
-https://oha.to/oha-iptv/play/1572144716b570ccab91d6
 #EXTINF:-1 tvg-id="" tvg-name="RTL UP |H" tvg-logo="" group-title="Germany",RTL UP |H
 https://oha.to/oha-iptv/play/11982609134d425b9d1e0d
 #EXTINF:-1 tvg-id="" tvg-name="RTL UP HD |D" tvg-logo="" group-title="Germany",RTL UP HD |D
@@ -2104,16 +1884,14 @@ https://oha.to/oha-iptv/play/3993973004188e123c233e
 https://oha.to/oha-iptv/play/38817002103d30f8cd3938
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ EVENT 2 |E" tvg-logo="" group-title="Germany",RTL+ EVENT 2 |E
 https://oha.to/oha-iptv/play/28468377241edc1accb09c
-#EXTINF:-1 tvg-id="" tvg-name="RTL+ EVENT 4 |E" tvg-logo="" group-title="Germany",RTL+ EVENT 4 |E
-https://oha.to/oha-iptv/play/65324607679c502f87af4
-#EXTINF:-1 tvg-id="" tvg-name="RTL+ EVENT 5 |E" tvg-logo="" group-title="Germany",RTL+ EVENT 5 |E
-https://oha.to/oha-iptv/play/462395340d4e934473456
-#EXTINF:-1 tvg-id="" tvg-name="RTL+ EVENT 6 |E" tvg-logo="" group-title="Germany",RTL+ EVENT 6 |E
-https://oha.to/oha-iptv/play/1546644764c033e409051d
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ EVENT 3 |E" tvg-logo="" group-title="Germany",RTL+ EVENT 3 |E
+https://oha.to/oha-iptv/play/2496619116046633f6caf3
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ EVENT 7 |E" tvg-logo="" group-title="Germany",RTL+ EVENT 7 |E
 https://oha.to/oha-iptv/play/1632617644dae9e6d09df2
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ EVENT 8 |E" tvg-logo="" group-title="Germany",RTL+ EVENT 8 |E
 https://oha.to/oha-iptv/play/3810481021a6b543bbc799
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ EVENT 9 |E" tvg-logo="" group-title="Germany",RTL+ EVENT 9 |E
+https://oha.to/oha-iptv/play/373289646144e9fd38e331
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ HUNDKATZEMAUS |E" tvg-logo="" group-title="Germany",RTL+ HUNDKATZEMAUS |E
 https://oha.to/oha-iptv/play/3976101539880e9f633f33
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ LIVE 1 |D" tvg-logo="" group-title="Germany",RTL+ LIVE 1 |D
@@ -2134,14 +1912,14 @@ https://oha.to/oha-iptv/play/840010332c7630ccb1fb7
 https://oha.to/oha-iptv/play/3689230926e053c9d0e788
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 1 |D" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 1 |D
 https://oha.to/oha-iptv/play/18535514061f986cece28c
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 1 |E" tvg-logo="https://logo.huhu.to/logo?c=1162290744.png" group-title="Germany",RTL+ SPORT EVENT 1 |E
+https://oha.to/oha-iptv/play/11622907441dca82a18952
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 10 |D" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 10 |D
 https://oha.to/oha-iptv/play/2024849174cdde5218f980
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 10 |E" tvg-logo="https://logo.huhu.to/logo?c=3326195664.png" group-title="Germany",RTL+ SPORT EVENT 10 |E
 https://oha.to/oha-iptv/play/3326195664a6d5a566857c
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 2 (BACKUP) |D" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 2 (BACKUP) |D
 https://oha.to/oha-iptv/play/13160078159b56abf5f661
-#EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 2 [LIVE DURING EVENTS ONLY] |H" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 2 [LIVE DURING EVENTS ONLY] |H
-https://oha.to/oha-iptv/play/336888095726d61c6b72d3
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 2 |D" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 2 |D
 https://oha.to/oha-iptv/play/702188030d3b6ee07230c
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 2 |E" tvg-logo="https://logo.huhu.to/logo?c=48717032.png" group-title="Germany",RTL+ SPORT EVENT 2 |E
@@ -2154,6 +1932,16 @@ https://oha.to/oha-iptv/play/347775054d96345e793f8
 https://oha.to/oha-iptv/play/1065842008cb280f0b4718
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 4 (BACKUP) |D" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 4 (BACKUP) |D
 https://oha.to/oha-iptv/play/3065177137fa1b85eabc4e
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 4 [LIVE DURING EVENTS ONLY] |H" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 4 [LIVE DURING EVENTS ONLY] |H
+https://oha.to/oha-iptv/play/4003297755702a4d0e0660
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 4 |D" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 4 |D
+https://oha.to/oha-iptv/play/27951422382b6eae453c28
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 4 |E" tvg-logo="https://logo.huhu.to/logo?c=2376575304.png" group-title="Germany",RTL+ SPORT EVENT 4 |E
+https://oha.to/oha-iptv/play/237657530450045e5f875b
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 5 (BACKUP) |D" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 5 (BACKUP) |D
+https://oha.to/oha-iptv/play/7338079431064e35f6c48
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 5 [LIVE DURING EVENTS ONLY] |H" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 5 [LIVE DURING EVENTS ONLY] |H
+https://oha.to/oha-iptv/play/37661289062b1feae112e5
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 5 |D" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 5 |D
 https://oha.to/oha-iptv/play/2616874478fa4f7b819284
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 5 |E" tvg-logo="https://logo.huhu.to/logo?c=2965864696.png" group-title="Germany",RTL+ SPORT EVENT 5 |E
@@ -2166,8 +1954,12 @@ https://oha.to/oha-iptv/play/4082280569e920f287ccfb
 https://oha.to/oha-iptv/play/3696897854a9f3a20d6817
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 6 |E" tvg-logo="https://logo.huhu.to/logo?c=4150786600.png" group-title="Germany",RTL+ SPORT EVENT 6 |E
 https://oha.to/oha-iptv/play/41507866008cda3e2dbe9a
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 7 [LIVE DURING EVENTS ONLY] |H" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 7 [LIVE DURING EVENTS ONLY] |H
+https://oha.to/oha-iptv/play/4256514216503f7704bd97
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 7 |D" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 7 |D
 https://oha.to/oha-iptv/play/37786763662a420f44f851
+#EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 7 |E" tvg-logo="https://logo.huhu.to/logo?c=3389510552.png" group-title="Germany",RTL+ SPORT EVENT 7 |E
+https://oha.to/oha-iptv/play/338951055299a4a8f18a93
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 8 [LIVE DURING EVENTS ONLY] |H" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 8 [LIVE DURING EVENTS ONLY] |H
 https://oha.to/oha-iptv/play/272194664726c392df1c6b
 #EXTINF:-1 tvg-id="" tvg-name="RTL+ SPORT EVENT 8 |D" tvg-logo="" group-title="Germany",RTL+ SPORT EVENT 8 |D
@@ -2198,10 +1990,8 @@ https://oha.to/oha-iptv/play/92671028df90e08cc6f0
 https://oha.to/oha-iptv/play/4242909772b20da62e24f4
 #EXTINF:-1 tvg-id="" tvg-name="S. SPORT 10 HD |D" tvg-logo="" group-title="Germany",S. SPORT 10 HD |D
 https://oha.to/oha-iptv/play/265983091908b13f330f83
-#EXTINF:-1 tvg-id="" tvg-name="S. SPORT 11 HD |D" tvg-logo="" group-title="Germany",S. SPORT 11 HD |D
-https://oha.to/oha-iptv/play/1378077721b6fcc9427527
-#EXTINF:-1 tvg-id="" tvg-name="S. SPORT 2 HD |D" tvg-logo="" group-title="Germany",S. SPORT 2 HD |D
-https://oha.to/oha-iptv/play/403615665f37a0e2aaaca
+#EXTINF:-1 tvg-id="" tvg-name="S. SPORT 2 FHD |D" tvg-logo="" group-title="Germany",S. SPORT 2 FHD |D
+https://oha.to/oha-iptv/play/869906614c884922c767e
 #EXTINF:-1 tvg-id="" tvg-name="S. SPORT 3 FHD (MATCH TIME) |D" tvg-logo="" group-title="Germany",S. SPORT 3 FHD (MATCH TIME) |D
 https://oha.to/oha-iptv/play/199419299704454dc341d8
 #EXTINF:-1 tvg-id="" tvg-name="S. SPORT 3 HD |D" tvg-logo="" group-title="Germany",S. SPORT 3 HD |D
@@ -2214,8 +2004,6 @@ https://oha.to/oha-iptv/play/1471731071a4e522958d9e
 https://oha.to/oha-iptv/play/3153363601ac60a044911
 #EXTINF:-1 tvg-id="" tvg-name="S. SPORT 6 FHD |D" tvg-logo="" group-title="Germany",S. SPORT 6 FHD |D
 https://oha.to/oha-iptv/play/18490270025f45903b5e51
-#EXTINF:-1 tvg-id="" tvg-name="S. SPORT 6 HD |D" tvg-logo="" group-title="Germany",S. SPORT 6 HD |D
-https://oha.to/oha-iptv/play/2621743435e043979e9086
 #EXTINF:-1 tvg-id="" tvg-name="S. SPORT 7 FHD |D" tvg-logo="" group-title="Germany",S. SPORT 7 FHD |D
 https://oha.to/oha-iptv/play/203521996160ae4e1a85f2
 #EXTINF:-1 tvg-id="" tvg-name="S. SPORT 7 HD |D" tvg-logo="" group-title="Germany",S. SPORT 7 HD |D
@@ -2228,8 +2016,10 @@ https://oha.to/oha-iptv/play/2312024953f7bcf80f1793
 https://oha.to/oha-iptv/play/297875210738b5b20c0526
 #EXTINF:-1 tvg-id="" tvg-name="S. SPORT 9 HD |D" tvg-logo="" group-title="Germany",S. SPORT 9 HD |D
 https://oha.to/oha-iptv/play/1164227559ea7e09df0e6d
-#EXTINF:-1 tvg-id="" tvg-name="S. SPORT F1 HD |D" tvg-logo="" group-title="Germany",S. SPORT F1 HD |D
-https://oha.to/oha-iptv/play/33366594611fec6fa04b43
+#EXTINF:-1 tvg-id="" tvg-name="S. SPORT GOLF FHD |D" tvg-logo="" group-title="Germany",S. SPORT GOLF FHD |D
+https://oha.to/oha-iptv/play/1193232538623c1a536ce
+#EXTINF:-1 tvg-id="" tvg-name="S. SPORT LIGA UHD |D" tvg-logo="" group-title="Germany",S. SPORT LIGA UHD |D
+https://oha.to/oha-iptv/play/1418511445e41adf00a54d
 #EXTINF:-1 tvg-id="" tvg-name="S. SPORT MIX FHD |D" tvg-logo="" group-title="Germany",S. SPORT MIX FHD |D
 https://oha.to/oha-iptv/play/140368166911c9b737894d
 #EXTINF:-1 tvg-id="" tvg-name="S. SPORT MIX HD |D" tvg-logo="" group-title="Germany",S. SPORT MIX HD |D
@@ -2254,8 +2044,6 @@ https://oha.to/oha-iptv/play/1030945536f8e90794c931
 https://oha.to/oha-iptv/play/2060616144f28cc0626148
 #EXTINF:-1 tvg-id="" tvg-name="SACHSEN EINS |E" tvg-logo="https://logo.huhu.to/logo?c=689536659.png" group-title="Germany",SACHSEN EINS |E
 https://oha.to/oha-iptv/play/68953665939af1c20d49b
-#EXTINF:-1 tvg-id="" tvg-name="SACHSEN FERNSEHEN |E" tvg-logo="https://logo.huhu.to/logo?c=3104407047.png" group-title="Germany",SACHSEN FERNSEHEN |E
-https://oha.to/oha-iptv/play/3104407047f697b0eddad7
 #EXTINF:-1 tvg-id="" tvg-name="SACHSEN FERNSEHEN |H" tvg-logo="" group-title="Germany",SACHSEN FERNSEHEN |H
 https://oha.to/oha-iptv/play/167613397113c064580983
 #EXTINF:-1 tvg-id="" tvg-name="SACHSENEINS |H" tvg-logo="https://logo.huhu.to/logo?c=2299297180.png" group-title="Germany",SACHSENEINS |H
@@ -2394,6 +2182,8 @@ https://oha.to/oha-iptv/play/6890719930249fa6911dc
 https://oha.to/oha-iptv/play/21693010327e75a485517a
 #EXTINF:-1 tvg-id="" tvg-name="SERVUSTV OESTERREICH HD |D" tvg-logo="" group-title="Germany",SERVUSTV OESTERREICH HD |D
 https://oha.to/oha-iptv/play/40390133318e2d2cab7eb1
+#EXTINF:-1 tvg-id="" tvg-name="SILVERLINE |D" tvg-logo="" group-title="Germany",SILVERLINE |D
+https://oha.to/oha-iptv/play/909749081352862854570
 #EXTINF:-1 tvg-id="" tvg-name="SILVERLINE |E" tvg-logo="https://logo.huhu.to/logo?c=1165783977.png" group-title="Germany",SILVERLINE |E
 https://oha.to/oha-iptv/play/11657839775994cab0fefd
 #EXTINF:-1 tvg-id="" tvg-name="SILVERLINE |H" tvg-logo="" group-title="Germany",SILVERLINE |H
@@ -2414,6 +2204,8 @@ https://oha.to/oha-iptv/play/2103517211a586d3cd25fa
 https://oha.to/oha-iptv/play/101861526906eafae6d6e2
 #EXTINF:-1 tvg-id="" tvg-name="SIXX HEVC |D" tvg-logo="" group-title="Germany",SIXX HEVC |D
 https://oha.to/oha-iptv/play/3689801660ff8ebc7d874d
+#EXTINF:-1 tvg-id="" tvg-name="SIXX RAW |D" tvg-logo="" group-title="Germany",SIXX RAW |D
+https://oha.to/oha-iptv/play/2482473496194bb4a5141d
 #EXTINF:-1 tvg-id="" tvg-name="SKY 1 |H" tvg-logo="" group-title="Germany",SKY 1 |H
 https://oha.to/oha-iptv/play/17517878000b1c9651143b
 #EXTINF:-1 tvg-id="" tvg-name="SKY 1 HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY 1 HD (BACKUP) |D
@@ -2432,12 +2224,12 @@ https://oha.to/oha-iptv/play/149550166656cf9346b6ea
 https://oha.to/oha-iptv/play/1976246828f6fa190b1a2f
 #EXTINF:-1 tvg-id="" tvg-name="SKY ACTION |H" tvg-logo="" group-title="Germany",SKY ACTION |H
 https://oha.to/oha-iptv/play/173341106b2e998b13c5a
+#EXTINF:-1 tvg-id="" tvg-name="SKY ACTION HD |D" tvg-logo="" group-title="Germany",SKY ACTION HD |D
+https://oha.to/oha-iptv/play/24734341306b29add8ee8c
 #EXTINF:-1 tvg-id="" tvg-name="SKY ACTION HD+ |D" tvg-logo="" group-title="Germany",SKY ACTION HD+ |D
 https://oha.to/oha-iptv/play/1074950765825b15960db1
 #EXTINF:-1 tvg-id="" tvg-name="SKY ARTS |E" tvg-logo="https://logo.huhu.to/logo?c=1570440996.png" group-title="Germany",SKY ARTS |E
 https://oha.to/oha-iptv/play/1570440996576969e0d442
-#EXTINF:-1 tvg-id="" tvg-name="SKY ATLANTIC |E" tvg-logo="https://logo.huhu.to/logo?c=1213433745.png" group-title="Germany",SKY ATLANTIC |E
-https://oha.to/oha-iptv/play/1213433745087de2fc4bbc
 #EXTINF:-1 tvg-id="" tvg-name="SKY ATLANTIC |H" tvg-logo="" group-title="Germany",SKY ATLANTIC |H
 https://oha.to/oha-iptv/play/2340670204002678010160
 #EXTINF:-1 tvg-id="" tvg-name="SKY ATLANTIC HD (BACKUP 2) |D" tvg-logo="" group-title="Germany",SKY ATLANTIC HD (BACKUP 2) |D
@@ -2466,6 +2258,10 @@ https://oha.to/oha-iptv/play/276661904852d60c975563
 https://oha.to/oha-iptv/play/32399726430b170fd606bf
 #EXTINF:-1 tvg-id="" tvg-name="SKY BOX ACTION HD |D" tvg-logo="" group-title="Germany",SKY BOX ACTION HD |D
 https://oha.to/oha-iptv/play/3949554214f45e4ad5c33e
+#EXTINF:-1 tvg-id="" tvg-name="SKY BOX BOLLYWOOD |E" tvg-logo="" group-title="Germany",SKY BOX BOLLYWOOD |E
+https://oha.to/oha-iptv/play/634011442cf8d5f5570eb
+#EXTINF:-1 tvg-id="" tvg-name="SKY BOX BOLLYWOOD HD |D" tvg-logo="" group-title="Germany",SKY BOX BOLLYWOOD HD |D
+https://oha.to/oha-iptv/play/33622637227d1112da57c8
 #EXTINF:-1 tvg-id="" tvg-name="SKY BOX DOCU |E" tvg-logo="" group-title="Germany",SKY BOX DOCU |E
 https://oha.to/oha-iptv/play/1835349795da5725aee034
 #EXTINF:-1 tvg-id="" tvg-name="SKY BOX DOCU HD |D" tvg-logo="" group-title="Germany",SKY BOX DOCU HD |D
@@ -2498,8 +2294,6 @@ https://oha.to/oha-iptv/play/3046168786c9e872663f99
 https://oha.to/oha-iptv/play/15445138712064f152e8c8
 #EXTINF:-1 tvg-id="" tvg-name="SKY BOX KOMODIE HD |D" tvg-logo="" group-title="Germany",SKY BOX KOMODIE HD |D
 https://oha.to/oha-iptv/play/21499020526fc0c503c395
-#EXTINF:-1 tvg-id="" tvg-name="SKY BOX KRIEGSFILM |E" tvg-logo="" group-title="Germany",SKY BOX KRIEGSFILM |E
-https://oha.to/oha-iptv/play/1835191283d26f813eb859
 #EXTINF:-1 tvg-id="" tvg-name="SKY BOX KRIEGSFILM HD |D" tvg-logo="" group-title="Germany",SKY BOX KRIEGSFILM HD |D
 https://oha.to/oha-iptv/play/23070062841a5e09f0c970
 #EXTINF:-1 tvg-id="" tvg-name="SKY BOX KRIMI |E" tvg-logo="" group-title="Germany",SKY BOX KRIMI |E
@@ -2570,16 +2364,6 @@ https://oha.to/oha-iptv/play/2131167186448f610e8e27
 https://oha.to/oha-iptv/play/30144612604b96f1c2af66
 #EXTINF:-1 tvg-id="" tvg-name="SKY BOX SCI-FI |E" tvg-logo="" group-title="Germany",SKY BOX SCI-FI |E
 https://oha.to/oha-iptv/play/40127444823c6e55f41cbd
-#EXTINF:-1 tvg-id="" tvg-name="SKY BOX PREMIEREN 7 |E" tvg-logo="" group-title="Germany",SKY BOX PREMIEREN 7 |E
-https://oha.to/oha-iptv/play/220511912717b61a919b50
-#EXTINF:-1 tvg-id="" tvg-name="SKY BOX PREMIEREN 7 HD |D" tvg-logo="" group-title="Germany",SKY BOX PREMIEREN 7 HD |D
-https://oha.to/oha-iptv/play/27875792628555fcee7683
-#EXTINF:-1 tvg-id="" tvg-name="SKY BOX PREMIEREN 8 HD |D" tvg-logo="" group-title="Germany",SKY BOX PREMIEREN 8 HD |D
-https://oha.to/oha-iptv/play/2131167186448f610e8e27
-#EXTINF:-1 tvg-id="" tvg-name="SKY BOX PREMIEREN 9 HD |D" tvg-logo="" group-title="Germany",SKY BOX PREMIEREN 9 HD |D
-https://oha.to/oha-iptv/play/30144612604b96f1c2af66
-#EXTINF:-1 tvg-id="" tvg-name="SKY BOX SCI-FI |E" tvg-logo="" group-title="Germany",SKY BOX SCI-FI |E
-https://oha.to/oha-iptv/play/40127444823c6e55f41cbd
 #EXTINF:-1 tvg-id="" tvg-name="SKY BOX SCI-FI HD |D" tvg-logo="" group-title="Germany",SKY BOX SCI-FI HD |D
 https://oha.to/oha-iptv/play/6078410753200472b349b
 #EXTINF:-1 tvg-id="" tvg-name="SKY BOX THRILLER |E" tvg-logo="" group-title="Germany",SKY BOX THRILLER |E
@@ -2616,8 +2400,6 @@ https://oha.to/oha-iptv/play/11397806009e7431919160
 https://oha.to/oha-iptv/play/272897243487dbcedc5047
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 10 HD (BACKUP 2) |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 10 HD (BACKUP 2) |D
 https://oha.to/oha-iptv/play/3934518884b274334baaeb
-#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 10 HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 10 HD (BACKUP) |D
-https://oha.to/oha-iptv/play/3177605311102cadb8b02f
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 10 HD |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 10 HD |D
 https://oha.to/oha-iptv/play/41052549111afbd1770cb8
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 10 HD+ |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 10 HD+ |D
@@ -2638,8 +2420,6 @@ https://oha.to/oha-iptv/play/32642145161c13c2301c10
 https://oha.to/oha-iptv/play/242988790491210b49b83d
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 2 HD+ |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 2 HD+ |D
 https://oha.to/oha-iptv/play/1702762612cca9312c8c1d
-#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 2 RAW |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 2 RAW |D
-https://oha.to/oha-iptv/play/339314471322684a2836eb
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 3 (MATCH TIME) |H" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 3 (MATCH TIME) |H
 https://oha.to/oha-iptv/play/15008435307e595b82bb20
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 3 (ONLY DURING EVENTS) |H" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 3 (ONLY DURING EVENTS) |H
@@ -2648,8 +2428,6 @@ https://oha.to/oha-iptv/play/1343287387e2e2fb902a48
 https://oha.to/oha-iptv/play/10796323088c5c066ccb38
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 3 |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 3 |D
 https://oha.to/oha-iptv/play/46116250551e5591843f0
-#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 3 HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 3 HD (BACKUP) |D
-https://oha.to/oha-iptv/play/1160330935942980307226
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 3 HD |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 3 HD |D
 https://oha.to/oha-iptv/play/1551836478466f00867496
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 3 HD+ |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 3 HD+ |D
@@ -2662,8 +2440,6 @@ https://oha.to/oha-iptv/play/2295565181c77520364dff
 https://oha.to/oha-iptv/play/2841383961999551c62049
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 4 HD (BACKUP 2) |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 4 HD (BACKUP 2) |D
 https://oha.to/oha-iptv/play/3933008809ec5cefa173c7
-#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 4 HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 4 HD (BACKUP) |D
-https://oha.to/oha-iptv/play/170677119650ed8e550157
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 4 HD |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 4 HD |D
 https://oha.to/oha-iptv/play/1455041575077aeb32e0aa
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 4 HD+ |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 4 HD+ |D
@@ -2674,14 +2450,10 @@ https://oha.to/oha-iptv/play/31062256673186d40ffd34
 https://oha.to/oha-iptv/play/1460253327d9f08dd932da
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 5 (ONLY DURING EVENTS) |H" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 5 (ONLY DURING EVENTS) |H
 https://oha.to/oha-iptv/play/187578314666e94d6ba42b
-#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 5 [SPIELTAG] |E" tvg-logo="https://logo.huhu.to/logo?c=331909200.png" group-title="Germany",SKY BUNDESLIGA 5 [SPIELTAG] |E
-https://oha.to/oha-iptv/play/33190920014905e84c14b
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 5 |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 5 |D
 https://oha.to/oha-iptv/play/2486975913834a283db77d
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 5 HD (BACKUP 2) |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 5 HD (BACKUP 2) |D
 https://oha.to/oha-iptv/play/10327459693113316a235e
-#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 5 HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 5 HD (BACKUP) |D
-https://oha.to/oha-iptv/play/379358662363f4ed8f9242
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 5 HD |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 5 HD |D
 https://oha.to/oha-iptv/play/2584751289c7fc2da9fa31
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 5 HD+ |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 5 HD+ |D
@@ -2720,8 +2492,6 @@ https://oha.to/oha-iptv/play/908138872552476184425
 https://oha.to/oha-iptv/play/36273632687b8f482c2710
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 7 HD+ |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 7 HD+ |D
 https://oha.to/oha-iptv/play/803822907f0594e1e21ed
-#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 7 RAW |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 7 RAW |D
-https://oha.to/oha-iptv/play/21584944068a64f80d2911
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 8 (MATCH TIME) |H" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 8 (MATCH TIME) |H
 https://oha.to/oha-iptv/play/276211235605425f61ad24
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 8 (ONLY DURING EVENTS) |H" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 8 (ONLY DURING EVENTS) |H
@@ -2736,14 +2506,10 @@ https://oha.to/oha-iptv/play/4037225133f5bbafc00fed
 https://oha.to/oha-iptv/play/1816816815609526081d
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 8 HD+ |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 8 HD+ |D
 https://oha.to/oha-iptv/play/403181233019afeb7df07b
-#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 8 RAW |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 8 RAW |D
-https://oha.to/oha-iptv/play/159500213510c8377ab029
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 9 (MATCH TIME) |H" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 9 (MATCH TIME) |H
 https://oha.to/oha-iptv/play/1274071941b548df318ea2
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 9 [SPIELTAG] |E" tvg-logo="https://logo.huhu.to/logo?c=3035257752.png" group-title="Germany",SKY BUNDESLIGA 9 [SPIELTAG] |E
 https://oha.to/oha-iptv/play/3035257752efa99b1eb4e3
-#EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 9 HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 9 HD (BACKUP) |D
-https://oha.to/oha-iptv/play/1996874222e0df1ab51ba8
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 9 HD |D" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 9 HD |D
 https://oha.to/oha-iptv/play/3451861494349ce5ace739
 #EXTINF:-1 tvg-id="" tvg-name="SKY BUNDESLIGA 9 HD |H" tvg-logo="" group-title="Germany",SKY BUNDESLIGA 9 HD |H
@@ -2764,20 +2530,18 @@ https://oha.to/oha-iptv/play/394816023981e627c466cb
 https://oha.to/oha-iptv/play/19140979703732f29322d3
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA 1 |H" tvg-logo="" group-title="Germany",SKY CINEMA 1 |H
 https://oha.to/oha-iptv/play/12794606490a770671d3c0
-#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA 1+ |H" tvg-logo="" group-title="Germany",SKY CINEMA 1+ |H
-https://oha.to/oha-iptv/play/2735828708d502fcf9ba63
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA 24 |E" tvg-logo="https://logo.huhu.to/logo?c=3962342087.png" group-title="Germany",SKY CINEMA 24 |E
 https://oha.to/oha-iptv/play/3962342087033eacf3db89
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA ACTION |E" tvg-logo="https://logo.huhu.to/logo?c=1617648799.png" group-title="Germany",SKY CINEMA ACTION |E
 https://oha.to/oha-iptv/play/16176487992587754a44b2
-#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA ACTION |H" tvg-logo="" group-title="Germany",SKY CINEMA ACTION |H
-https://oha.to/oha-iptv/play/3129337035ccde6eef7dc2
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA ACTION HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY CINEMA ACTION HD (BACKUP) |D
 https://oha.to/oha-iptv/play/221714114817177020bd35
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA ACTION HD |D" tvg-logo="" group-title="Germany",SKY CINEMA ACTION HD |D
 https://oha.to/oha-iptv/play/4140398534332585ff3cfd
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA ACTION HD+ |D" tvg-logo="" group-title="Germany",SKY CINEMA ACTION HD+ |D
 https://oha.to/oha-iptv/play/32512246513092d3b097b5
+#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA ACTION HEVC |D" tvg-logo="" group-title="Germany",SKY CINEMA ACTION HEVC |D
+https://oha.to/oha-iptv/play/3934131782affbc738a7d2
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA BEST OF |E" tvg-logo="https://logo.huhu.to/logo?c=1506084946.png" group-title="Germany",SKY CINEMA BEST OF |E
 https://oha.to/oha-iptv/play/1506084946639cfa40c9ee
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA BEST OF |H" tvg-logo="" group-title="Germany",SKY CINEMA BEST OF |H
@@ -2788,8 +2552,6 @@ https://oha.to/oha-iptv/play/728399524b890ed304ba9
 https://oha.to/oha-iptv/play/418366128948980e2a8b49
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA BEST OF HD+ |D" tvg-logo="" group-title="Germany",SKY CINEMA BEST OF HD+ |D
 https://oha.to/oha-iptv/play/1779919359a4647afbe756
-#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA BEST OF HEVC |D" tvg-logo="" group-title="Germany",SKY CINEMA BEST OF HEVC |D
-https://oha.to/oha-iptv/play/65180453842c2183c45b9
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA BEST OF RAW |D" tvg-logo="" group-title="Germany",SKY CINEMA BEST OF RAW |D
 https://oha.to/oha-iptv/play/3310761474fbb4a0a7e616
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA BLOCKBUSTER |E" tvg-logo="" group-title="Germany",SKY CINEMA BLOCKBUSTER |E
@@ -2808,8 +2570,6 @@ https://oha.to/oha-iptv/play/361705436bd8661901b9c
 https://oha.to/oha-iptv/play/40564741162db046fa59fd
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA DOCUMENTARIES |H" tvg-logo="" group-title="Germany",SKY CINEMA DOCUMENTARIES |H
 https://oha.to/oha-iptv/play/7584313471acca88c9e3d
-#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA EMOTION |D" tvg-logo="" group-title="Germany",SKY CINEMA EMOTION |D
-https://oha.to/oha-iptv/play/75068099357ea49c349bb
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA EMOTION |E" tvg-logo="" group-title="Germany",SKY CINEMA EMOTION |E
 https://oha.to/oha-iptv/play/126070455a17e6dc7761e
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA EMOTION |H" tvg-logo="" group-title="Germany",SKY CINEMA EMOTION |H
@@ -2822,6 +2582,8 @@ https://oha.to/oha-iptv/play/2615245916375e7853f4cc
 https://oha.to/oha-iptv/play/109155226493b247e3a4e8
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA FAMILY HD+ |D" tvg-logo="" group-title="Germany",SKY CINEMA FAMILY HD+ |D
 https://oha.to/oha-iptv/play/19880745182eed2876e284
+#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA FAMILY HEVC (BACKUP) |D" tvg-logo="" group-title="Germany",SKY CINEMA FAMILY HEVC (BACKUP) |D
+https://oha.to/oha-iptv/play/11106963642abc3e8876df
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA FAMILY HEVC |D" tvg-logo="" group-title="Germany",SKY CINEMA FAMILY HEVC |D
 https://oha.to/oha-iptv/play/4279471443717d90e7a02f
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA FAMILY RAW |D" tvg-logo="" group-title="Germany",SKY CINEMA FAMILY RAW |D
@@ -2834,8 +2596,6 @@ https://oha.to/oha-iptv/play/1988576664296cdaebdf0e
 https://oha.to/oha-iptv/play/25368797965fe12ade71a
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA FUN HD |D" tvg-logo="" group-title="Germany",SKY CINEMA FUN HD |D
 https://oha.to/oha-iptv/play/27037509271c705436a05c
-#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA HITS |D" tvg-logo="" group-title="Germany",SKY CINEMA HITS |D
-https://oha.to/oha-iptv/play/2331906255e084966f5802
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA HITS |E" tvg-logo="https://logo.huhu.to/logo?c=3650034867.png" group-title="Germany",SKY CINEMA HITS |E
 https://oha.to/oha-iptv/play/36500348672de13c8c864d
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA HITS |H" tvg-logo="" group-title="Germany",SKY CINEMA HITS |H
@@ -2892,16 +2652,10 @@ https://oha.to/oha-iptv/play/2563154037503e705b32d4
 https://oha.to/oha-iptv/play/1185697855a700be46a09a
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA THRILLER HD+ |D" tvg-logo="" group-title="Germany",SKY CINEMA THRILLER HD+ |D
 https://oha.to/oha-iptv/play/85520340a52e2d67d6e4
-#EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA THRILLER HEVC |D" tvg-logo="" group-title="Germany",SKY CINEMA THRILLER HEVC |D
-https://oha.to/oha-iptv/play/2315930044b5f41bf894c4
 #EXTINF:-1 tvg-id="" tvg-name="SKY CINEMA THRILLER RAW |D" tvg-logo="" group-title="Germany",SKY CINEMA THRILLER RAW |D
 https://oha.to/oha-iptv/play/2858004521fe8a0b8ba71c
-#EXTINF:-1 tvg-id="" tvg-name="SKY CLASSICS |D" tvg-logo="" group-title="Germany",SKY CLASSICS |D
-https://oha.to/oha-iptv/play/2843465399f3b30100f1a4
 #EXTINF:-1 tvg-id="" tvg-name="SKY COMEDY |D" tvg-logo="" group-title="Germany",SKY COMEDY |D
 https://oha.to/oha-iptv/play/23379297601b2a8fbb41cf
-#EXTINF:-1 tvg-id="" tvg-name="SKY COMEDY HD RAW |D" tvg-logo="" group-title="Germany",SKY COMEDY HD RAW |D
-https://oha.to/oha-iptv/play/19777323288b1296e76b4c
 #EXTINF:-1 tvg-id="" tvg-name="SKY COMEDY HEVC |D" tvg-logo="" group-title="Germany",SKY COMEDY HEVC |D
 https://oha.to/oha-iptv/play/17832726594b871caf79ba
 #EXTINF:-1 tvg-id="" tvg-name="SKY CRIME HD |D" tvg-logo="" group-title="Germany",SKY CRIME HD |D
@@ -2960,8 +2714,6 @@ https://oha.to/oha-iptv/play/76250691681283a46b99a
 https://oha.to/oha-iptv/play/141538772662666239a2fc
 #EXTINF:-1 tvg-id="" tvg-name="SKY ONE |E" tvg-logo="https://logo.huhu.to/logo?c=2869771674.png" group-title="Germany",SKY ONE |E
 https://oha.to/oha-iptv/play/2869771674ae34944a6ea5
-#EXTINF:-1 tvg-id="" tvg-name="SKY ONE HD |D" tvg-logo="" group-title="Germany",SKY ONE HD |D
-https://oha.to/oha-iptv/play/1674044754546f94252e13
 #EXTINF:-1 tvg-id="" tvg-name="SKY POPCORN SELECT 1 |H" tvg-logo="" group-title="Germany",SKY POPCORN SELECT 1 |H
 https://oha.to/oha-iptv/play/28245845919bdb72ca0a82
 #EXTINF:-1 tvg-id="" tvg-name="SKY POPCORN SELECT 2 |H" tvg-logo="" group-title="Germany",SKY POPCORN SELECT 2 |H
@@ -2982,12 +2734,8 @@ https://oha.to/oha-iptv/play/8673470577cf37b48f48f
 https://oha.to/oha-iptv/play/680919359fa3c1abf6c54
 #EXTINF:-1 tvg-id="" tvg-name="SKY PREMIEREN HD+ |D" tvg-logo="" group-title="Germany",SKY PREMIEREN HD+ |D
 https://oha.to/oha-iptv/play/91673989a26f2294483a
-#EXTINF:-1 tvg-id="" tvg-name="SKY REPLAY |E" tvg-logo="https://logo.huhu.to/logo?c=2276831746.png" group-title="Germany",SKY REPLAY |E
-https://oha.to/oha-iptv/play/22768317469e966c692fff
 #EXTINF:-1 tvg-id="" tvg-name="SKY REPLAY |H" tvg-logo="" group-title="Germany",SKY REPLAY |H
 https://oha.to/oha-iptv/play/23393529403b08f4e8454a
-#EXTINF:-1 tvg-id="" tvg-name="SKY REPLAY HD (FOX) |D" tvg-logo="" group-title="Germany",SKY REPLAY HD (FOX) |D
-https://oha.to/oha-iptv/play/4101674354ce4f774b36fe
 #EXTINF:-1 tvg-id="" tvg-name="SKY REPLAY HEVC |D" tvg-logo="" group-title="Germany",SKY REPLAY HEVC |D
 https://oha.to/oha-iptv/play/1513183896261e00a206bb
 #EXTINF:-1 tvg-id="" tvg-name="SKY REPLAY RAW (FOX) |D" tvg-logo="" group-title="Germany",SKY REPLAY RAW (FOX) |D
@@ -3090,28 +2838,16 @@ https://oha.to/oha-iptv/play/3485784838b555f4a0a9ff
 https://oha.to/oha-iptv/play/31801142661cf382c46b48
 #EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 10 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 10 |E
 https://oha.to/oha-iptv/play/16948582912060f3cb4329
-#EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 11 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 11 |E
-https://oha.to/oha-iptv/play/148303603518393088652d
-#EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 12 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 12 |E
-https://oha.to/oha-iptv/play/5330164033c882e061b0b
 #EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 13 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 13 |E
 https://oha.to/oha-iptv/play/581240547ea803c2e7475
-#EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 14 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 14 |E
-https://oha.to/oha-iptv/play/242469144300655c5809ff
-#EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 15 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 15 |E
-https://oha.to/oha-iptv/play/291752838797b229fee77b
 #EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 16 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 16 |E
 https://oha.to/oha-iptv/play/39304257479d2441286d4c
-#EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 17 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 17 |E
-https://oha.to/oha-iptv/play/3609567267bd30a76a5c0e
 #EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 18 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 18 |E
 https://oha.to/oha-iptv/play/14337453946c76f9dd9139
 #EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 19 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 19 |E
 https://oha.to/oha-iptv/play/17462144662a7d8ac56b44
 #EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 2 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 2 |E
 https://oha.to/oha-iptv/play/41972396905778b2cd4e40
-#EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 20 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 20 |E
-https://oha.to/oha-iptv/play/3817934493458e1a40de43
 #EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 3 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 3 |E
 https://oha.to/oha-iptv/play/3343704634f4a8fe5841f2
 #EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 4 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 4 |E
@@ -3122,26 +2858,14 @@ https://oha.to/oha-iptv/play/120875202627000961d4d3
 https://oha.to/oha-iptv/play/26295841003d1ca8634ee
 #EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 7 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 7 |E
 https://oha.to/oha-iptv/play/852247802b674c16e2c2e
-#EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 8 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 8 |E
-https://oha.to/oha-iptv/play/2963067691ba43e89cedd1
 #EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE 9 |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE 9 |E
 https://oha.to/oha-iptv/play/2382166683be3ffb5553ae
-#EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PREMIERE VITRINE |E" tvg-logo="" group-title="Germany",SKY SELECT PREMIERE VITRINE |E
-https://oha.to/oha-iptv/play/10469858328ed20a23ee56
-#EXTINF:-1 tvg-id="" tvg-name="SKY SELECT PROGRAMM BERSICHT |D" tvg-logo="" group-title="Germany",SKY SELECT PROGRAMM BERSICHT |D
-https://oha.to/oha-iptv/play/2777266633649aad0e28a5
-#EXTINF:-1 tvg-id="" tvg-name="SKY SERIEN & SHOWS |E" tvg-logo="https://logo.huhu.to/logo?c=873142600.png" group-title="Germany",SKY SERIEN & SHOWS |E
-https://oha.to/oha-iptv/play/873142600f1c5e6a39075
-#EXTINF:-1 tvg-id="" tvg-name="SKY SERIEN & SHOWS FHD |D" tvg-logo="" group-title="Germany",SKY SERIEN & SHOWS FHD |D
-https://oha.to/oha-iptv/play/3136992927e5f6103ccb1
 #EXTINF:-1 tvg-id="" tvg-name="SKY SERIEN & SHOWS HD |D" tvg-logo="" group-title="Germany",SKY SERIEN & SHOWS HD |D
 https://oha.to/oha-iptv/play/335396467764a437cd896c
 #EXTINF:-1 tvg-id="" tvg-name="SKY SERIEN&SHOWS HD+ |D" tvg-logo="" group-title="Germany",SKY SERIEN&SHOWS HD+ |D
 https://oha.to/oha-iptv/play/330150358560f15d047941
 #EXTINF:-1 tvg-id="" tvg-name="SKY SHOWCASE |E" tvg-logo="https://logo.huhu.to/logo?c=3147780323.png" group-title="Germany",SKY SHOWCASE |E
 https://oha.to/oha-iptv/play/31477803234cd72542a390
-#EXTINF:-1 tvg-id="" tvg-name="SKY SHOWCASE HD |D" tvg-logo="" group-title="Germany",SKY SHOWCASE HD |D
-https://oha.to/oha-iptv/play/35988125633205af2f1d53
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPECIAL HD |D" tvg-logo="" group-title="Germany",SKY SPECIAL HD |D
 https://oha.to/oha-iptv/play/973836712928f6504b7c0
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPECIAL HD+ |D" tvg-logo="" group-title="Germany",SKY SPECIAL HD+ |D
@@ -3172,22 +2896,16 @@ https://oha.to/oha-iptv/play/3398209199ad6aa69e4932
 https://oha.to/oha-iptv/play/872699913242135b6e2e7
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 11 [LIVE DURING EVENTS ONLY] |H" tvg-logo="" group-title="Germany",SKY SPORT 11 [LIVE DURING EVENTS ONLY] |H
 https://oha.to/oha-iptv/play/222236022cd36ce1d294d
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 11 HD |D" tvg-logo="" group-title="Germany",SKY SPORT 11 HD |D
-https://oha.to/oha-iptv/play/41721755113423e6d167af
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 2 (MATCH TIME) |H" tvg-logo="" group-title="Germany",SKY SPORT 2 (MATCH TIME) |H
 https://oha.to/oha-iptv/play/187097391066446e02909d
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 2 |D" tvg-logo="" group-title="Germany",SKY SPORT 2 |D
 https://oha.to/oha-iptv/play/23827037818278bbba73cb
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 2 |E" tvg-logo="https://logo.huhu.to/logo?c=2042960675.png" group-title="Germany",SKY SPORT 2 |E
 https://oha.to/oha-iptv/play/204296067554ae83f6e839
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 2 HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY SPORT 2 HD (BACKUP) |D
-https://oha.to/oha-iptv/play/627555880dd35e09bd413
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 2 HD |D" tvg-logo="" group-title="Germany",SKY SPORT 2 HD |D
 https://oha.to/oha-iptv/play/2681634527a363d81b192f
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 2 HD+ |D" tvg-logo="" group-title="Germany",SKY SPORT 2 HD+ |D
 https://oha.to/oha-iptv/play/278157504215e9d791a48e
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 2 HEVC |D" tvg-logo="" group-title="Germany",SKY SPORT 2 HEVC |D
-https://oha.to/oha-iptv/play/14486294920a6c088f5f7
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 2 RAW |D" tvg-logo="" group-title="Germany",SKY SPORT 2 RAW |D
 https://oha.to/oha-iptv/play/176826495a369a9c18da2
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 3 (MATCH TIME) |H" tvg-logo="" group-title="Germany",SKY SPORT 3 (MATCH TIME) |H
@@ -3234,14 +2952,10 @@ https://oha.to/oha-iptv/play/13816956752aa02caafa20
 https://oha.to/oha-iptv/play/14501544717917965ad4e1
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 6 HD |D" tvg-logo="" group-title="Germany",SKY SPORT 6 HD |D
 https://oha.to/oha-iptv/play/46323715768db569b193b
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 6 HD+ |D" tvg-logo="" group-title="Germany",SKY SPORT 6 HD+ |D
-https://oha.to/oha-iptv/play/4163315342a6c3d5b7cc3a
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 7 (MATCH TIME) |H" tvg-logo="" group-title="Germany",SKY SPORT 7 (MATCH TIME) |H
 https://oha.to/oha-iptv/play/2340334129c24e8af72d55
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 7 |E" tvg-logo="https://logo.huhu.to/logo?c=2972030035.png" group-title="Germany",SKY SPORT 7 |E
 https://oha.to/oha-iptv/play/297203003544ca51fff29d
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 7 HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY SPORT 7 HD (BACKUP) |D
-https://oha.to/oha-iptv/play/3519632036f2c671d83f62
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 7 HD |D" tvg-logo="" group-title="Germany",SKY SPORT 7 HD |D
 https://oha.to/oha-iptv/play/36106692434682bf8e3b82
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 7 HD+ |D" tvg-logo="" group-title="Germany",SKY SPORT 7 HD+ |D
@@ -3260,6 +2974,8 @@ https://oha.to/oha-iptv/play/2454960312439245fc9085
 https://oha.to/oha-iptv/play/23626808213e23a4d3c1b
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 9 HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY SPORT 9 HD (BACKUP) |D
 https://oha.to/oha-iptv/play/243149470637128c972449
+#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT 9 HD |D" tvg-logo="" group-title="Germany",SKY SPORT 9 HD |D
+https://oha.to/oha-iptv/play/326712589726aeabc68fa5
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT AUSTRIA 1 |D" tvg-logo="" group-title="Germany",SKY SPORT AUSTRIA 1 |D
 https://oha.to/oha-iptv/play/294684665506c88c56b454
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT AUSTRIA 1 HD |D" tvg-logo="" group-title="Germany",SKY SPORT AUSTRIA 1 HD |D
@@ -3278,8 +2994,6 @@ https://oha.to/oha-iptv/play/1864595063ddee9de77dc
 https://oha.to/oha-iptv/play/1413792937782e345f06bf
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT AUSTRIA 3 HD+ |D" tvg-logo="" group-title="Germany",SKY SPORT AUSTRIA 3 HD+ |D
 https://oha.to/oha-iptv/play/4764593131b795c9d3289
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT EXTREME SPORTS |D" tvg-logo="" group-title="Germany",SKY SPORT EXTREME SPORTS |D
-https://oha.to/oha-iptv/play/41685412389f591ec43fb6
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT F1 |E" tvg-logo="https://logo.huhu.to/logo?c=3788216934.png" group-title="Germany",SKY SPORT F1 |E
 https://oha.to/oha-iptv/play/378821693420bb46382aef
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT F1 |H" tvg-logo="" group-title="Germany",SKY SPORT F1 |H
@@ -3302,8 +3016,6 @@ https://oha.to/oha-iptv/play/3799248107f24facfd4323
 https://oha.to/oha-iptv/play/4101211079a468bd12fa1d
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT GOLF HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY SPORT GOLF HD (BACKUP) |D
 https://oha.to/oha-iptv/play/3617198388d009329a001b
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT GOLF HD |D" tvg-logo="" group-title="Germany",SKY SPORT GOLF HD |D
-https://oha.to/oha-iptv/play/3786922189365e6ae1da60
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT MIX |E" tvg-logo="" group-title="Germany",SKY SPORT MIX |E
 https://oha.to/oha-iptv/play/100835397e6ebc18f66b9
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT MIX |H" tvg-logo="" group-title="Germany",SKY SPORT MIX |H
@@ -3322,8 +3034,6 @@ https://oha.to/oha-iptv/play/23884710487cc6c7ba97fe
 https://oha.to/oha-iptv/play/4156854331832c8bbe46e0
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT NEWS HD (BACKUP 2) |D" tvg-logo="" group-title="Germany",SKY SPORT NEWS HD (BACKUP 2) |D
 https://oha.to/oha-iptv/play/23328728701d327a107544
-#EXTINF:-1 tvg-id="" tvg-name="SKY SPORT NEWS HD (BACKUP) |D" tvg-logo="" group-title="Germany",SKY SPORT NEWS HD (BACKUP) |D
-https://oha.to/oha-iptv/play/165627422716b7894822a1
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT NEWS HD |D" tvg-logo="" group-title="Germany",SKY SPORT NEWS HD |D
 https://oha.to/oha-iptv/play/2534839650b39dd1457990
 #EXTINF:-1 tvg-id="" tvg-name="SKY SPORT NEWS HEVC |D" tvg-logo="" group-title="Germany",SKY SPORT NEWS HEVC |D
@@ -3372,8 +3082,6 @@ https://oha.to/oha-iptv/play/3819519883c507fb3e1f3a
 https://oha.to/oha-iptv/play/241854275430b68fb2e385
 #EXTINF:-1 tvg-id="" tvg-name="SONNENKLAR TV |D" tvg-logo="" group-title="Germany",SONNENKLAR TV |D
 https://oha.to/oha-iptv/play/3618304940167ea058bf65
-#EXTINF:-1 tvg-id="" tvg-name="SONNENKLAR TV |E" tvg-logo="https://logo.huhu.to/logo?c=3495440592.png" group-title="Germany",SONNENKLAR TV |E
-https://oha.to/oha-iptv/play/34954405927cc4d78191c8
 #EXTINF:-1 tvg-id="" tvg-name="SONNENKLAR TV |H" tvg-logo="" group-title="Germany",SONNENKLAR TV |H
 https://oha.to/oha-iptv/play/4215383566cf8a47904fa2
 #EXTINF:-1 tvg-id="" tvg-name="SONY ANIXE |D" tvg-logo="" group-title="Germany",SONY ANIXE |D
@@ -3420,8 +3128,6 @@ https://oha.to/oha-iptv/play/1241669666711972996e6c
 https://oha.to/oha-iptv/play/2094185132f8642928f30a
 #EXTINF:-1 tvg-id="" tvg-name="SPIEGEL WISSEN |H" tvg-logo="" group-title="Germany",SPIEGEL WISSEN |H
 https://oha.to/oha-iptv/play/3947804295bc1120b2df75
-#EXTINF:-1 tvg-id="" tvg-name="SPONGEBOB HD |D" tvg-logo="" group-title="Germany",SPONGEBOB HD |D
-https://oha.to/oha-iptv/play/25203022048eb78d7e3923
 #EXTINF:-1 tvg-id="" tvg-name="SPORT 1 |E" tvg-logo="https://logo.huhu.to/logo?c=513346178.png" group-title="Germany",SPORT 1 |E
 https://oha.to/oha-iptv/play/5133461789daf50455696
 #EXTINF:-1 tvg-id="" tvg-name="SPORT DIGITAL |H" tvg-logo="" group-title="Germany",SPORT DIGITAL |H
@@ -3472,6 +3178,8 @@ https://oha.to/oha-iptv/play/110305782818c598652465
 https://oha.to/oha-iptv/play/2095020564d88ceed3fe6c
 #EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 14 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 14 |D
 https://oha.to/oha-iptv/play/347286067642a4f6164971
+#EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 15 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 15 |D
+https://oha.to/oha-iptv/play/408732050085acc8c73bf6
 #EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 16 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 16 |D
 https://oha.to/oha-iptv/play/3024090468565d140336b2
 #EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 17 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 17 |D
@@ -3480,8 +3188,6 @@ https://oha.to/oha-iptv/play/230476104437f895b3cdc0
 https://oha.to/oha-iptv/play/185551621206620b9c642
 #EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 19 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 19 |D
 https://oha.to/oha-iptv/play/913269429b11f91bab390
-#EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 2 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 2 |D
-https://oha.to/oha-iptv/play/240832962283792757512c
 #EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 20 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 20 |D
 https://oha.to/oha-iptv/play/3186324074e27003962a4f
 #EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 21 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 21 |D
@@ -3520,6 +3226,8 @@ https://oha.to/oha-iptv/play/419373579180392622b40a
 https://oha.to/oha-iptv/play/3298262495129195e0229a
 #EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 38 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 38 |D
 https://oha.to/oha-iptv/play/1187506702c9a45ae81d96
+#EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 39 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 39 |D
+https://oha.to/oha-iptv/play/20745921908b6cc8b494ab
 #EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 4 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 4 |D
 https://oha.to/oha-iptv/play/13419574ded01a7831a0
 #EXTINF:-1 tvg-id="" tvg-name="SPORTDEUTSCHLAND EVENT 40 |D" tvg-logo="" group-title="Germany",SPORTDEUTSCHLAND EVENT 40 |D
@@ -3558,8 +3266,6 @@ https://oha.to/oha-iptv/play/25583711381e3c082769f9
 https://oha.to/oha-iptv/play/238268141018a1c0fbbb56
 #EXTINF:-1 tvg-id="" tvg-name="STINGRAY CLASSICA |H" tvg-logo="" group-title="Germany",STINGRAY CLASSICA |H
 https://oha.to/oha-iptv/play/29694849748961556ac99c
-#EXTINF:-1 tvg-id="" tvg-name="STINGRAY CLASSICA FHD |D" tvg-logo="" group-title="Germany",STINGRAY CLASSICA FHD |D
-https://oha.to/oha-iptv/play/3164307077f6ec08b55028
 #EXTINF:-1 tvg-id="" tvg-name="STINGRAY DJAZZ |E" tvg-logo="" group-title="Germany",STINGRAY DJAZZ |E
 https://oha.to/oha-iptv/play/4228913346874e86ad9659
 #EXTINF:-1 tvg-id="" tvg-name="STINGRAY ICONCERTS |E" tvg-logo="" group-title="Germany",STINGRAY ICONCERTS |E
@@ -3574,8 +3280,6 @@ https://oha.to/oha-iptv/play/1818235154d7cf1a7f0f9
 https://oha.to/oha-iptv/play/11113003449bf695b5f752
 #EXTINF:-1 tvg-id="" tvg-name="SUPER RTL |H" tvg-logo="" group-title="Germany",SUPER RTL |H
 https://oha.to/oha-iptv/play/107749782830925f798789
-#EXTINF:-1 tvg-id="" tvg-name="SUPER RTL HD |D" tvg-logo="" group-title="Germany",SUPER RTL HD |D
-https://oha.to/oha-iptv/play/3688473646e4d8aa185acd
 #EXTINF:-1 tvg-id="" tvg-name="SUPER RTL HD+ |D" tvg-logo="" group-title="Germany",SUPER RTL HD+ |D
 https://oha.to/oha-iptv/play/1865792210fa78900177d0
 #EXTINF:-1 tvg-id="" tvg-name="SUPER RTL HEVC |D" tvg-logo="" group-title="Germany",SUPER RTL HEVC |D
@@ -3616,6 +3320,8 @@ https://oha.to/oha-iptv/play/323774597316c27e46f678
 https://oha.to/oha-iptv/play/18669014424f7021c4344
 #EXTINF:-1 tvg-id="" tvg-name="TAGESSCHAU24 HD+ |D" tvg-logo="" group-title="Germany",TAGESSCHAU24 HD+ |D
 https://oha.to/oha-iptv/play/426987911519975c53622a
+#EXTINF:-1 tvg-id="" tvg-name="TASTEMADE |E" tvg-logo="" group-title="Germany",TASTEMADE |E
+https://oha.to/oha-iptv/play/3126933663849f4337bd38
 #EXTINF:-1 tvg-id="" tvg-name="TEEN |E" tvg-logo="https://logo.huhu.to/logo?c=512135720.png" group-title="Germany",TEEN |E
 https://oha.to/oha-iptv/play/512135720200bf2e76eac
 #EXTINF:-1 tvg-id="" tvg-name="TELE 5 |H" tvg-logo="" group-title="Germany",TELE 5 |H
@@ -3624,16 +3330,6 @@ https://oha.to/oha-iptv/play/57842989764db5d13b9a7
 https://oha.to/oha-iptv/play/1811603320cadd8300ccf
 #EXTINF:-1 tvg-id="" tvg-name="TELE 5 TV |D" tvg-logo="" group-title="Germany",TELE 5 TV |D
 https://oha.to/oha-iptv/play/1693994894617c956cdfb3
-#EXTINF:-1 tvg-id="" tvg-name="TELEKOM 3 BUNDESLIGA 1 |D" tvg-logo="" group-title="Germany",TELEKOM 3 BUNDESLIGA 1 |D
-https://oha.to/oha-iptv/play/31230013674c477e78bc1d
-#EXTINF:-1 tvg-id="" tvg-name="TELEKOM 3 BUNDESLIGA 2 |D" tvg-logo="" group-title="Germany",TELEKOM 3 BUNDESLIGA 2 |D
-https://oha.to/oha-iptv/play/425336903163853581de0c
-#EXTINF:-1 tvg-id="" tvg-name="TELEKOM 3 BUNDESLIGA 3 |D" tvg-logo="" group-title="Germany",TELEKOM 3 BUNDESLIGA 3 |D
-https://oha.to/oha-iptv/play/3236260727722ef07a7203
-#EXTINF:-1 tvg-id="" tvg-name="TELEKOM 3 BUNDESLIGA 4 |D" tvg-logo="" group-title="Germany",TELEKOM 3 BUNDESLIGA 4 |D
-https://oha.to/oha-iptv/play/1925560167e7f95f07fce1
-#EXTINF:-1 tvg-id="" tvg-name="TELEKOM 3 BUNDESLIGA 5 |D" tvg-logo="" group-title="Germany",TELEKOM 3 BUNDESLIGA 5 |D
-https://oha.to/oha-iptv/play/1336254167de24a342dca9
 #EXTINF:-1 tvg-id="" tvg-name="TELEKOM 3 BUNDESLIGA 1 |D" tvg-logo="" group-title="Germany",TELEKOM 3 BUNDESLIGA 1 |D
 https://oha.to/oha-iptv/play/31230013674c477e78bc1d
 #EXTINF:-1 tvg-id="" tvg-name="TELEKOM 3 BUNDESLIGA 2 |D" tvg-logo="" group-title="Germany",TELEKOM 3 BUNDESLIGA 2 |D
@@ -3714,10 +3410,6 @@ https://oha.to/oha-iptv/play/3149136766ab272e1e32c1
 https://oha.to/oha-iptv/play/3849335329fdb5fa7daf37
 #EXTINF:-1 tvg-id="" tvg-name="TLC |D" tvg-logo="" group-title="Germany",TLC |D
 https://oha.to/oha-iptv/play/170610868024b6af21f1fe
-#EXTINF:-1 tvg-id="" tvg-name="TLC |E" tvg-logo="https://logo.huhu.to/logo?c=2900784983.png" group-title="Germany",TLC |E
-https://oha.to/oha-iptv/play/29007849837e9523f6f830
-#EXTINF:-1 tvg-id="" tvg-name="TLC HEVC |D" tvg-logo="" group-title="Germany",TLC HEVC |D
-https://oha.to/oha-iptv/play/684314152999f007a8128
 #EXTINF:-1 tvg-id="" tvg-name="TNT FILM HD |D" tvg-logo="" group-title="Germany",TNT FILM HD |D
 https://oha.to/oha-iptv/play/3298139173e00fae026f43
 #EXTINF:-1 tvg-id="" tvg-name="TNT FILM HD+ |D" tvg-logo="" group-title="Germany",TNT FILM HD+ |D
@@ -3754,8 +3446,6 @@ https://oha.to/oha-iptv/play/10685964230b9de4296ce8
 https://oha.to/oha-iptv/play/937818566841c35520ba0
 #EXTINF:-1 tvg-id="" tvg-name="TV 2 SPORT |D" tvg-logo="" group-title="Germany",TV 2 SPORT |D
 https://oha.to/oha-iptv/play/1278410942d182b6943983
-#EXTINF:-1 tvg-id="" tvg-name="TV 2 ZULU |D" tvg-logo="" group-title="Germany",TV 2 ZULU |D
-https://oha.to/oha-iptv/play/131880476933b9a3ecf229
 #EXTINF:-1 tvg-id="" tvg-name="TV INGOLSTADT |E" tvg-logo="" group-title="Germany",TV INGOLSTADT |E
 https://oha.to/oha-iptv/play/36763752718d7eb59b7f75
 #EXTINF:-1 tvg-id="" tvg-name="TV INGOLSTADT |H" tvg-logo="" group-title="Germany",TV INGOLSTADT |H
@@ -3774,8 +3464,6 @@ https://oha.to/oha-iptv/play/37124175446f9ca443d355
 https://oha.to/oha-iptv/play/2566182864d0a1946ae143
 #EXTINF:-1 tvg-id="" tvg-name="TV3 SPORT |D" tvg-logo="" group-title="Germany",TV3 SPORT |D
 https://oha.to/oha-iptv/play/330778322952f0bd5ac2fe
-#EXTINF:-1 tvg-id="" tvg-name="TV3+ HD |D" tvg-logo="" group-title="Germany",TV3+ HD |D
-https://oha.to/oha-iptv/play/3897746736b694c84f0931
 #EXTINF:-1 tvg-id="" tvg-name="TVA OSTBAYERN |E" tvg-logo="" group-title="Germany",TVA OSTBAYERN |E
 https://oha.to/oha-iptv/play/136489758386893b4bec09
 #EXTINF:-1 tvg-id="" tvg-name="UHD1 BY ASTRA |E" tvg-logo="" group-title="Germany",UHD1 BY ASTRA |E
@@ -3794,8 +3482,6 @@ https://oha.to/oha-iptv/play/3611544303fc1e7ee8a318
 https://oha.to/oha-iptv/play/2013435154c80c876004e6
 #EXTINF:-1 tvg-id="" tvg-name="V FILM ACTION |D" tvg-logo="" group-title="Germany",V FILM ACTION |D
 https://oha.to/oha-iptv/play/2279462690d9705287aaed
-#EXTINF:-1 tvg-id="" tvg-name="V FILM FAMILY |D" tvg-logo="" group-title="Germany",V FILM FAMILY |D
-https://oha.to/oha-iptv/play/208613987318852e40937b
 #EXTINF:-1 tvg-id="" tvg-name="V FILM HITS |D" tvg-logo="" group-title="Germany",V FILM HITS |D
 https://oha.to/oha-iptv/play/39592075472764876e66ab
 #EXTINF:-1 tvg-id="" tvg-name="V FILM PREMIERE |D" tvg-logo="" group-title="Germany",V FILM PREMIERE |D
@@ -3810,8 +3496,6 @@ https://oha.to/oha-iptv/play/853065461c1ddff5e0f24
 https://oha.to/oha-iptv/play/7712930448bc341d0c4a8
 #EXTINF:-1 tvg-id="" tvg-name="VF: DE: NATGEO WILD HD |D" tvg-logo="" group-title="Germany",VF: DE: NATGEO WILD HD |D
 https://oha.to/oha-iptv/play/3348767017b40ebeb910c0
-#EXTINF:-1 tvg-id="" tvg-name="VH1 CLASSIC (BACKUP) |D" tvg-logo="" group-title="Germany",VH1 CLASSIC (BACKUP) |D
-https://oha.to/oha-iptv/play/1393508151748880248811
 #EXTINF:-1 tvg-id="" tvg-name="VH1 CLASSIC |D" tvg-logo="" group-title="Germany",VH1 CLASSIC |D
 https://oha.to/oha-iptv/play/7540185644c9e5cf706d7
 #EXTINF:-1 tvg-id="" tvg-name="VIASAT HISTORY |D" tvg-logo="" group-title="Germany",VIASAT HISTORY |D
@@ -3820,6 +3504,8 @@ https://oha.to/oha-iptv/play/91897476473c6e66ba1fa
 https://oha.to/oha-iptv/play/77002736078585fee4d58
 #EXTINF:-1 tvg-id="" tvg-name="VOLKSMUSIK TV |E" tvg-logo="https://logo.huhu.to/logo?c=2577798631.png" group-title="Germany",VOLKSMUSIK TV |E
 https://oha.to/oha-iptv/play/25777986312fda1000b0c4
+#EXTINF:-1 tvg-id="" tvg-name="VOX |D" tvg-logo="" group-title="Germany",VOX |D
+https://oha.to/oha-iptv/play/1670046236764c1ada9eca
 #EXTINF:-1 tvg-id="" tvg-name="VOX |E" tvg-logo="https://logo.huhu.to/logo?c=2866655811.png" group-title="Germany",VOX |E
 https://oha.to/oha-iptv/play/2866655811aef91e7850cf
 #EXTINF:-1 tvg-id="" tvg-name="VOX |H" tvg-logo="" group-title="Germany",VOX |H
@@ -3830,6 +3516,8 @@ https://oha.to/oha-iptv/play/399063979681bfed62c0d
 https://oha.to/oha-iptv/play/6073875065dcbc71512e5
 #EXTINF:-1 tvg-id="" tvg-name="VOX HD (BACKUP) |D" tvg-logo="" group-title="Germany",VOX HD (BACKUP) |D
 https://oha.to/oha-iptv/play/3817401883a32cbafe8245
+#EXTINF:-1 tvg-id="" tvg-name="VOX HD |D" tvg-logo="" group-title="Germany",VOX HD |D
+https://oha.to/oha-iptv/play/209976521200ac6aba7ff3
 #EXTINF:-1 tvg-id="" tvg-name="VOX HD+ (BACKUP) |D" tvg-logo="" group-title="Germany",VOX HD+ (BACKUP) |D
 https://oha.to/oha-iptv/play/2781566113c7ffaace7ead
 #EXTINF:-1 tvg-id="" tvg-name="VOX RAW |D" tvg-logo="" group-title="Germany",VOX RAW |D
@@ -3878,22 +3566,6 @@ https://oha.to/oha-iptv/play/7527018451d155403c016
 https://oha.to/oha-iptv/play/1373972750193af29bf4b6
 #EXTINF:-1 tvg-id="" tvg-name="WDR 1 LIVE |E" tvg-logo="" group-title="Germany",WDR 1 LIVE |E
 https://oha.to/oha-iptv/play/640709849cbc0da71f3f5
-#EXTINF:-1 tvg-id="" tvg-name="WDR FERNSEHEN BIELEFELD |E" tvg-logo="" group-title="Germany",WDR FERNSEHEN BIELEFELD |E
-https://oha.to/oha-iptv/play/640496589438f63b166f7
-#EXTINF:-1 tvg-id="" tvg-name="WDR FERNSEHEN BONN |E" tvg-logo="" group-title="Germany",WDR FERNSEHEN BONN |E
-https://oha.to/oha-iptv/play/406305823028349476b725
-#EXTINF:-1 tvg-id="" tvg-name="WDR FERNSEHEN DORTMUND |E" tvg-logo="" group-title="Germany",WDR FERNSEHEN DORTMUND |E
-https://oha.to/oha-iptv/play/3177925823925ffc51925
-#EXTINF:-1 tvg-id="" tvg-name="WDR FERNSEHEN DUISBURG |E" tvg-logo="" group-title="Germany",WDR FERNSEHEN DUISBURG |E
-https://oha.to/oha-iptv/play/2529034911d38f3d3973f
-#EXTINF:-1 tvg-id="" tvg-name="WDR FERNSEHEN DÜSSELDORF |E" tvg-logo="" group-title="Germany",WDR FERNSEHEN DÜSSELDORF |E
-https://oha.to/oha-iptv/play/2899916123dcd36efb6937
-#EXTINF:-1 tvg-id="" tvg-name="WDR FERNSEHEN ESSEN |E" tvg-logo="" group-title="Germany",WDR FERNSEHEN ESSEN |E
-https://oha.to/oha-iptv/play/11424180225de55545eaf2
-#EXTINF:-1 tvg-id="" tvg-name="WDR FERNSEHEN SIEGEN |E" tvg-logo="" group-title="Germany",WDR FERNSEHEN SIEGEN |E
-https://oha.to/oha-iptv/play/1487086919984628486035
-#EXTINF:-1 tvg-id="" tvg-name="WDR FERNSEHEN WUPPERTAL |E" tvg-logo="https://logo.huhu.to/logo?c=3516038946.png" group-title="Germany",WDR FERNSEHEN WUPPERTAL |E
-https://oha.to/oha-iptv/play/351603894689888c908707
 #EXTINF:-1 tvg-id="" tvg-name="WDR HD (BACKUP) |D" tvg-logo="" group-title="Germany",WDR HD (BACKUP) |D
 https://oha.to/oha-iptv/play/4220633716b6c418c17c85
 #EXTINF:-1 tvg-id="" tvg-name="WDR HD |D" tvg-logo="" group-title="Germany",WDR HD |D
@@ -3930,18 +3602,34 @@ https://oha.to/oha-iptv/play/19593011227c1180037694
 https://oha.to/oha-iptv/play/128307373037af9a3974e3
 #EXTINF:-1 tvg-id="" tvg-name="WICKED TUNA |E" tvg-logo="" group-title="Germany",WICKED TUNA |E
 https://oha.to/oha-iptv/play/3255248254d015dcf32492
-#EXTINF:-1 tvg-id="" tvg-name="WORLD POKER TOUR |D" tvg-logo="" group-title="Germany",WORLD POKER TOUR |D
-https://oha.to/oha-iptv/play/2954521895a05e06ead581
 #EXTINF:-1 tvg-id="" tvg-name="WWE HD |D" tvg-logo="" group-title="Germany",WWE HD |D
 https://oha.to/oha-iptv/play/164858686596226244f849
 #EXTINF:-1 tvg-id="" tvg-name="XITE |E" tvg-logo="https://logo.huhu.to/logo?c=835915068.png" group-title="Germany",XITE |E
 https://oha.to/oha-iptv/play/83591506809b055f5f8cd
 #EXTINF:-1 tvg-id="" tvg-name="XITE HD |D" tvg-logo="" group-title="Germany",XITE HD |D
 https://oha.to/oha-iptv/play/33815888545c40cdd4cad5
-#EXTINF:-1 tvg-id="" tvg-name="YAKARI TV |D" tvg-logo="" group-title="Germany",YAKARI TV |D
-https://oha.to/oha-iptv/play/6318200269ed7fb8d8d36
+#EXTINF:-1 tvg-id="" tvg-name="XPLORE |E" tvg-logo="https://logo.huhu.to/logo?c=3749761999.png" group-title="Germany",XPLORE |E
+https://oha.to/oha-iptv/play/37497619997e5c44fb8574
 #EXTINF:-1 tvg-id="" tvg-name="YU-GI-OH! |E" tvg-logo="" group-title="Germany",YU-GI-OH! |E
 https://oha.to/oha-iptv/play/4010734712619220d83bef
+#EXTINF:-1 tvg-id="" tvg-name="ZDF |E" tvg-logo="https://logo.huhu.to/logo?c=3630825751.png" group-title="Germany",ZDF |E
+https://oha.to/oha-iptv/play/36308257519490236eb6b4
+#EXTINF:-1 tvg-id="" tvg-name="ZDF |H" tvg-logo="" group-title="Germany",ZDF |H
+https://oha.to/oha-iptv/play/2773645708667fa9a95f8c
+#EXTINF:-1 tvg-id="" tvg-name="ZDF FHD |D" tvg-logo="" group-title="Germany",ZDF FHD |D
+https://oha.to/oha-iptv/play/2521267440c08bc725612a
+#EXTINF:-1 tvg-id="" tvg-name="ZDF HD (BACKUP) |D" tvg-logo="" group-title="Germany",ZDF HD (BACKUP) |D
+https://oha.to/oha-iptv/play/283350962575d60ce916f3
+#EXTINF:-1 tvg-id="" tvg-name="ZDF HD |D" tvg-logo="" group-title="Germany",ZDF HD |D
+https://oha.to/oha-iptv/play/235716674205c4f8770ab0
+#EXTINF:-1 tvg-id="" tvg-name="ZDF HD+ |D" tvg-logo="" group-title="Germany",ZDF HD+ |D
+https://oha.to/oha-iptv/play/2866292554d5d2d119d05c
+#EXTINF:-1 tvg-id="" tvg-name="ZDF INFO |E" tvg-logo="https://logo.huhu.to/logo?c=502933258.png" group-title="Germany",ZDF INFO |E
+https://oha.to/oha-iptv/play/50293325865ec8e7ec597
+#EXTINF:-1 tvg-id="" tvg-name="ZDF INFO |H" tvg-logo="" group-title="Germany",ZDF INFO |H
+https://oha.to/oha-iptv/play/43844815883862c9f2627
+#EXTINF:-1 tvg-id="" tvg-name="ZDF INFO HD (BACKUP) |D" tvg-logo="" group-title="Germany",ZDF INFO HD (BACKUP) |D
+https://oha.to/oha-iptv/play/20555805014fc88b6fbf4
 #EXTINF:-1 tvg-id="" tvg-name="ZDF INFO HD |D" tvg-logo="" group-title="Germany",ZDF INFO HD |D
 https://oha.to/oha-iptv/play/23093040701850beafb26e
 #EXTINF:-1 tvg-id="" tvg-name="ZDF NEO |D" tvg-logo="" group-title="Germany",ZDF NEO |D
