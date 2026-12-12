@@ -2,7 +2,7 @@
 Fastchannels &amp; VAV
 
 - VAV playlists without token
-  (VAV Lists cannot be used directly, as
+  (VAV lists cannot be used directly, as
   they lack the auth-token and the actual
   domain cannot be resolved directly)
 
