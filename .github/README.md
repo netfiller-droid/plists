@@ -1,8 +1,7 @@
 # playlists for germany
-Fastchannels &amp; VAV without tokens
+Fastchannels &amp; VAV
 
-- fastchannels are ready to use
-- all other VAV playlists without token
+- VAV playlists without token
   (VAV Lists cannot be used directly, as
   they lack the auth-token and the actual
   domain cannot be resolved directly)
