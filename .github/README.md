@@ -5,6 +5,9 @@ Fastchannels &amp; VAV
   (VAV lists cannot be used directly, as
   they lack the auth-token and the actual
   domain cannot be resolved directly)
+- some streams in fastchannels are drm
+  protected and cannot play with some
+  players
 
 For VAV playlists use your own extractor or reverse proxy (like easyproxy or mediaflow)
 
