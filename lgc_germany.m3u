@@ -335,10 +335,6 @@ https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
 https://amg00771-amg00771c22-amgplt0031.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00771-amg00771c22-amgplt0031/playlist.m3u8
 #EXTINF:-1 tvg-id="mmmdk6000000009_DE" tvg-logo="https://lge-static.ottera.tv/prod/mmm/linear_channel/anamorphic-logo/ducktv-name-white_transp_200x400.png",905 - ducktv
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13167&avod=1&coppa=0&td=6&custom_targeting=html5&custom_4=lg_channels_de&content_dist_name=lg_channels&livestream=1&keep_scte=1
-#EXTINF:-1 tvg-id="99992522" tvg-logo="https://image.xumo.com/v1/channels/channel/99992522/400x200.png?type=white_cropped",906 - Teletubbies
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992522&ads.xumo_streamId=99992522&ads.channelId=99992522&ads.ad_tag_id=103693&ads.csid=lgchannels_de_teletubbies_ssai&ads.channelName=WildbrainGermany&ads.content_language=de
-#EXTINF:-1 tvg-id="99992523" tvg-logo="https://image.xumo.com/v1/channels/channel/99992523/400x200.png?type=white_cropped",908 - Emily Erdbeer
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992523&ads.xumo_streamId=99992523&ads.channelId=99992523&ads.ad_tag_id=49510&ads.csid=lgchannels_de_strawberryshortcake_ssai&ads.channelName=WildbrainGermany&ads.content_language=de
 #EXTINF:-1 tvg-id="99992131" tvg-logo="https://image.xumo.com/v1/channels/channel/99992131/400x200.png?type=white_cropped",911 - Baby Einstein
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992131&ads.xumo_streamId=99992131&ads.channelId=99992131&ads.csid=lgchannels_de_babyeinstein_ssai&ads.channelName=BabyEinstein&ads.content_language=en
 #EXTINF:-1 tvg-id="kartoonchannel_kartoon_DE" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/KARTOON_CHANNEl400x200.png",915 - Kartoon Channel
@@ -351,8 +347,6 @@ https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8
 https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
 #EXTINF:-1 tvg-id="5f0d668b872e4400073acc68" tvg-logo="https://images.pluto.tv/channels/5f0d668b872e4400073acc68/logo_1750753618352.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png",922 - Nickelodeon Teen
 https://jmp2.uk/plu-5f0d668b872e4400073acc68.m3u8
-#EXTINF:-1 tvg-id="99982011" tvg-logo="https://image.xumo.com/v1/channels/channel/99982011/400x200.png?type=white_cropped",924 - Inspector Gadget
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99982011&ads.xumo_streamId=99982011&ads.channelId=99982011&ads.ad_tag_id=49512&ads.csid=lgchannels_de_inspectorgadget_ssai&ads.channelName=inspectorgadget&ads.content_language=de
 #EXTINF:-1 tvg-id="622f40c901d4b70007ad7609" tvg-logo="https://images.pluto.tv/channels/622f40c901d4b70007ad7609/logo.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png",927 - Sabrina - Total verhext!
 https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8
 #EXTINF:-1 tvg-id="5e8b580a233dc90007f0cb9d" tvg-logo="https://images.pluto.tv/channels/5e8b580a233dc90007f0cb9d/logo.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png",931 - iCarly
