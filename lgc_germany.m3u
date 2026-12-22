@@ -83,6 +83,8 @@ https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992167&ads.xumo_streamId=99992167&ads.channelId=99992167&ads.csid=lgchannels_de_filmrisebingewatch_ssai&ads.channelName=FilmRiseBingeWatchGermany&ads.content_language=en
 #EXTINF:-1 tvg-id="de-plaion_pictures_gmbh_savinghope_1" tvg-logo="http://img.platform.wurl.dev/channel/2127/lg/1b151a/LG-Logo-PNG-100x100_v1.png",313 - Saving Hope
 https://fe39954e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZGVfU2F2aW5nSG9wZVd1cmxfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="beverlyhills90210_amg00069c9_de",315 - Beverly Hills 90210
+https://amg00069-amg00069c9-amgplt0031.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00069-amg00069c9-amgplt0031/playlist.m3u8
 #EXTINF:-1 tvg-id="All_Romance_de" tvg-logo="https://de-fra-1.linodeobjects.com/pegasus-static-content-prod/channel-images/01a04890-b388-7bee-8cc0-9c634e932c0a/5c4d3f8d-f822-4183-9c62-c03aa71fb3d5-source.png",316 - All Romance
 https://playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f7-c63a-740f-b572-31cecc032bc6/platformChannels/01a05911-00c0-777a-b8fe-abac0ed58f49/master.m3u8?country=DE
 #EXTINF:-1 tvg-id="Schlosshotel_Orth_de" tvg-logo="https://de-fra-1.linodeobjects.com/pegasus-static-content-prod/channel-images/01a06682-2d89-786d-ae9d-d003a6a14f48/afe919ea-6749-4d14-a6ca-a0c6782be408-source.png",317 - Schlosshotel Orth
@@ -197,6 +199,8 @@ https://jmp2.uk/plu-64eddce19001910008df22b8.m3u8
 https://jmp2.uk/plu-67ed0c86f7c5d70b90889a51.m3u8
 #EXTINF:-1 tvg-id="5ede45d077746000072be0fe" tvg-logo="https://images.pluto.tv/channels/5ede45d077746000072be0fe/logo.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png",520 - Auction Hunters
 https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8
+#EXTINF:-1 tvg-id="luckydogderhundetrainer_amg00069c7_de",522 - Lucky Dog - Der Hundetrainer
+https://amg00069-amg00069c7-amgplt0031.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00069-amg00069c7-amgplt0031/playlist.m3u8
 #EXTINF:-1 tvg-id="Dating_hinter_Gittern_de" tvg-logo="https://de-fra-1.linodeobjects.com/pegasus-static-content-prod/channel-images/01a048a1-62b4-7804-a32a-e7fe6abe9868/a64f58d9-fe8a-41ae-a570-3fdf909f78b7-source.png",523 - Dating hinter Gittern
 https://playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f7-c63a-740f-b572-31cecc032bc6/platformChannels/01a0590e-58c6-7396-9fe1-5553ed4401c7/master.m3u8?country=DE
 #EXTINF:-1 tvg-id="99982003" tvg-logo="https://image.xumo.com/v1/channels/channel/99982003/400x200.png?type=white_cropped",525 - The Real Housewives
@@ -267,6 +271,8 @@ https://playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f7-c63a-740f-b57
 https://linear-1224.frequency.stream/dist/lg-de/1224/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="lovetheplanetgermany_planetde_DE" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/PLANET_default_LG_400x200.png",680 - Love the Planet
 https://amg01821-lovetv-amg01821c12-lg-de-743.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-lovetheplanetde-lgde/playlist.m3u8
+#EXTINF:-1 tvg-id="de-ard_plus_ardpluszoo_1",681 - ARD Plus Zoo
+https://379285ec.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZGVfQVJEUGx1c1pvb19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="99993073" tvg-logo="https://image.xumo.com/v1/channels/channel/99993073/400x200.png?type=white_cropped",682 - Natur
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99993073&ads.xumo_streamId=99993073&ads.channelId=99993073&ads.ad_tag_id=158604&ads.csid=lgchannels_de_naturgermany_ssai&ads.channelName=NaturDE&ads.content_language=de
 #EXTINF:-1 tvg-id="wildearthde_wildearthde_DE" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/wildearthlogo.png",684 - wildearth
