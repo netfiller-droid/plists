@@ -81,6 +81,8 @@ https://playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f7-c63a-740f-b57
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992166&ads.xumo_streamId=99992166&ads.channelId=99992166&ads.csid=lgchannels_de_filmriseserien_ssai&ads.channelName=FilmRiseGerman&ads.content_language=en
 #EXTINF:-1 tvg-id="99992167" tvg-logo="https://image.xumo.com/v1/channels/channel/99992167/400x200.png?type=white_cropped",311 - FilmRise Binge Watch
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992167&ads.xumo_streamId=99992167&ads.channelId=99992167&ads.csid=lgchannels_de_filmrisebingewatch_ssai&ads.channelName=FilmRiseBingeWatchGermany&ads.content_language=en
+#EXTINF:-1 tvg-id="akibaanime_amg01866c13_de",312 - Akiba Anime
+https://amg01866-amg01866c13-amgplt0031.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01866-amg01866c13-amgplt0031/playlist.m3u8
 #EXTINF:-1 tvg-id="de-plaion_pictures_gmbh_savinghope_1" tvg-logo="http://img.platform.wurl.dev/channel/2127/lg/1b151a/LG-Logo-PNG-100x100_v1.png",313 - Saving Hope
 https://fe39954e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZGVfU2F2aW5nSG9wZVd1cmxfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="beverlyhills90210_amg00069c9_de",315 - Beverly Hills 90210
@@ -155,6 +157,8 @@ https://amg02631-amg02631c4-amgplt0031.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://amg01866-mmagfast-amg01866c6-lg-de-8630.playouts.now.amagi.tv/playlist/amg01866-mainstreammediaagfast-telenovelazdf-lgde/playlist.m3u8
 #EXTINF:-1 tvg-id="638f2983dcd9100008c2374d" tvg-logo="https://images.pluto.tv/channels/638f2983dcd9100008c2374d/logo.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png",401 - Rawhide - Tausend Meilen Staub
 https://jmp2.uk/plu-638f2983dcd9100008c2374d.m3u8
+#EXTINF:-1 tvg-id="rauchendecolts_amg00069c8_de",402 - Rauchende Colts
+https://amg00069-amg00069c8-amgplt0031.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00069-amg00069c8-amgplt0031/playlist.m3u8
 #EXTINF:-1 tvg-id="de-lighthouse_home_entertainment_horrorcomedy_1" tvg-logo="http://img.platform.wurl.dev/channel/2044/lg/f705b8/LG-Logo-PNG-100x100_v1.png",404 - Horror-Comedy
 https://a8b7506379d34db3bef7f6fab753a9a1.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-de_HorrorComedy/playlist.m3u8
 #EXTINF:-1 tvg-id="topgeargermany_tgdeu_DE" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/topgear_400x200.png",405 - Top Gear
@@ -237,6 +241,8 @@ https://33e72894.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZG
 https://amg01546-fashiontv-amg01546c1-lg-de-9562.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01546-fashiontv-fashiontv-lgde/playlist.m3u8
 #EXTINF:-1 tvg-id="kochmediazdfzuhause_zdfzu_DE" tvg-logo="https://dnhhigda1s5yb.cloudfront.net/ZDFZU/Channel_Logo_ZDF_zu_Hause.png",638 - ZDF Zuhause
 https://amg00771-amg00771c21-amgplt0031.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00771-amg00771c21-amgplt0031/playlist.m3u8
+#EXTINF:-1 tvg-id="daystartv_amg22111c2_de",645 - Daystar TV
+https://amg22111-amg22111c2-amgplt0031.playout.now3.amagi.tv/playlist_cmaf.m3u8
 #EXTINF:-1 tvg-id="bbcearthgermany_eadeu_DE" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/Images/BBC_EARTH_White_Logo.png",657 - BBC Earth
 https://amg22077-amg22077c6-amgplt0031.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg22077-amg22077c6-amgplt0031/playlist.m3u8
 #EXTINF:-1 tvg-id="bbchistorygermany_histde_DE" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/FAST_EPG_BBC_HISTORY_400X200.png",658 - BBC History
@@ -323,8 +329,12 @@ https://playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f7-c63a-740f-b57
 https://hncfree-lg-de.amagi.tv/hls/amagi_hls_data_hncAAAAAA-hncfree-lg-de/CDN/master.m3u8
 #EXTINF:-1 tvg-id="64b67f0424ade50008a3be17" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/logo.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png",739 - DAZN Darts x Pluto TV
 https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
+#EXTINF:-1 tvg-id="66337e6ba0a74e000889563b",740 - MODUS Super Series Darts
+https://jmp2.uk/plu-66337e6ba0a74e000889563b.m3u8
 #EXTINF:-1 tvg-id="newid_003" tvg-logo="http://accio.its-newid.net/channel/newid_003/lg_channels/img/default/channel_logo/channel_logo.png",741 - World Billiards TV
 https://ads.its-newid.net/api/manifest.m3u8
+#EXTINF:-1 tvg-id="68ac5543a1ac0c90f2c8943e",742 - Pluto TV Snooker 900
+https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8
 #EXTINF:-1 tvg-id="unbeatenlgde_unbtnlgde_DE" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/unbeaten/lg/Unbeaten_logo.png",745 - Unbeaten
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeaten-lgde/playlist.m3u8
 #EXTINF:-1 tvg-id="eclutchaccess_amg01715c4_de" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/eCLUTCHAccess_400x200.png",748 - eClutch Access
