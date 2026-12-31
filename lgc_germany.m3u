@@ -391,7 +391,7 @@ https://playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f7-c63a-740f-b57
 https://playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f7-c63a-740f-b572-31cecc032bc6/platformChannels/01a0590c-2b0a-7f65-b27a-b3074531330c/master.m3u8?country=DE
 #EXTINF:-1 tvg-id="99992468" tvg-logo="https://image.xumo.com/v1/channels/channel/99992468/400x200.png?type=white_cropped",955 - Stingray Hit List
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992468&ads.xumo_streamId=99992468&ads.channelId=99992468&ads.ad_tag_id=15712&ads.csid=lgchannels_de_stingrayhitlist_ssai&ads.channelName=StingrayHitlist&ads.content_language=en
-#EXTINF:-1 tvg-id="99992469",956 - Stingray Greatest Holiday Hits
+#EXTINF:-1 tvg-id="99992469" tvg-logo="https://image.xumo.com/v1/channels/channel/99992469/400x200.png?type=white_cropped",956 - Stingray Greatest Hits
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992469&ads.xumo_streamId=99992469&ads.channelId=99992469&ads.ad_tag_id=15713&ads.csid=lgchannels_de_stingraygreatesthits_ssai&ads.channelName=StingrayGreatestHits&ads.content_language=en
 #EXTINF:-1 tvg-id="99992473" tvg-logo="https://image.xumo.com/v1/channels/channel/99992473/400x200.png?type=white_cropped",957 - Stingray Remember the 80s
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992473&ads.xumo_streamId=99992473&ads.channelId=99992473&ads.ad_tag_id=15707&ads.csid=lgchannels_de_stingrayeverything80s_ssai&ads.channelName=StingrayEverything80s&ads.content_language=en
@@ -403,9 +403,9 @@ https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992466&ads.xumo_streamId=99992466&ads.channelId=99992466&ads.ad_tag_id=15715&ads.csid=lgchannels_de_stingrayhiphop_ssai&ads.channelName=StingrayHipHop&ads.content_language=en
 #EXTINF:-1 tvg-id="99992077" tvg-logo="https://image.xumo.com/v1/channels/channel/99992077/400x200.png?type=white_cropped",961 - Stingray Karaoke
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992077&ads.xumo_streamId=99992077&ads.channelId=99992077&ads.ad_tag_id=15718&ads.csid=lgchannels_de_stingraykaraokeeu_ssai&ads.channelName=StingrayKaraokeEU&ads.content_language=en
-#EXTINF:-1 tvg-id="99992472",962 - Stingray Soul Storm Christmas
+#EXTINF:-1 tvg-id="99992472" tvg-logo="https://image.xumo.com/v1/channels/channel/99992472/400x200.png?type=white_cropped",962 - Stingray Soul Storm
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992472&ads.xumo_streamId=99992472&ads.channelId=99992472&ads.ad_tag_id=15720&ads.csid=lgchannels_mx_stingraysoulstorm_ssai&ads.channelName=StingraySoulStorm&ads.content_language=en
-#EXTINF:-1 tvg-id="99992470",963 - Stingray Hot Country Christmas
+#EXTINF:-1 tvg-id="99992470" tvg-logo="https://image.xumo.com/v1/channels/channel/99992470/400x200.png?type=white_cropped",963 - Stingray Hot Country
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992470&ads.xumo_streamId=99992470&ads.channelId=99992470&ads.ad_tag_id=15711&ads.csid=lgchannels_de_stingrayhotcountry_ssai&ads.channelName=StingrayHotCountry&ads.content_language=en
 #EXTINF:-1 tvg-id="99992073" tvg-logo="https://image.xumo.com/v1/channels/channel/99992073/400x200.png?type=white_cropped",964 - Qello Concerts by Stingray
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992073&ads.xumo_streamId=99992073&ads.channelId=99992073&ads.ad_tag_id=15708&ads.csid=lgchannels_de_stingrayqelloeu_ssai&ads.channelName=StingrayQelloEU&ads.content_language=en
