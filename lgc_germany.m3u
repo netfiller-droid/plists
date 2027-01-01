@@ -43,7 +43,7 @@ https://top-movies-rakuten-tv-de.fast.rakuten.tv/v1/master/0547f18649bd788bec7b6
 https://action-rakuten-tv-de.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6066-playout/master.m3u8
 #EXTINF:-1 tvg-id="rtv_de_6182" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/logo-2-1/a3721bdf-4e5e-4d81-8aaf-edc51b2ad5db-width400-height200.png",233 - Komödien - Rakuten TV
 https://comedy-rakuten-tv-de.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6182-playout/master.m3u8
-#EXTINF:-1 tvg-id="rtv_de_6209" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/logo-2-1/3818eb44-6c2b-451b-837e-1c85a57ab6e4-width400-height200.png",234 - Weihnachten - Rakuten TV
+#EXTINF:-1 tvg-id="rtv_de_6209",234 - Family - Rakuten TV
 https://family-rakuten-tv-de.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6209-playout/master.m3u8
 #EXTINF:-1 tvg-id="rtv_de_6475" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/logo-2-1/516a5945-b065-4762-aba9-c5a3e87e8d8f-width400-height200.png",235 - Romantische Filme - Rakuten TV
 https://romance-rakuten-tv-de.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6475-playout/master.m3u8
